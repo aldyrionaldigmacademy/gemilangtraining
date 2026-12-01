@@ -1,0 +1,602 @@
+---
+// src/pages/blog/program-pkl-magang-digital-marketing-malang.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Program PKL dan Magang Digital Marketing di Malang";
+const pageDesc = "Ikuti PKL dan magang digital marketing di Malang dengan praktik SEO dan konten organik. Konsultasi jadwal dan pendaftaran lewat WhatsApp sekarang juga.";
+const publishDate = "2026-11-30";
+const publishIsoDate = "2026-11-30T08:00:00+07:00";
+const pageSlug = "/blog/program-pkl-magang-digital-marketing-malang";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const ogImageUrl = "https://infomagangmalang.web.id/assets/img/magang-digital-marketing-malang-siswa-membantu-siswa.webp";
+const secondImageUrl = "https://infomagangmalang.web.id/assets/img/magang-digital-marketing-malang-bekerja-di-kantor.webp";
+const authorName = "Sholikhatun Nikmah";
+const reviewerName = "Aldi Rionaldi Simanullang";
+const keywordsList = "magang digital marketing Malang, PKL digital marketing Malang, praktik SEO dan konten organik, program PKL siswa SMK Malang, magang mahasiswa digital marketing, belajar SEO Malang";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": pageTitle,
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": reviewerName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah program ini cocok untuk siswa SMK yang belum pernah belajar SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya, program ini dirancang untuk peserta yang masih berada di tahap belajar. Peserta dibimbing secara bertahap mulai dari dasar, sehingga tidak perlu sudah mahir sebelum mulai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi program magang atau PKL digital marketing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi standar umumnya berkisar 3 sampai 6 bulan. Pastikan kembali ketentuan sekolah atau kampus, karena jadwal dapat menyesuaikan kalender masing-masing lembaga."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah peserta mendapatkan sertifikat setelah selesai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta yang menyelesaikan program dengan baik dapat menerima sertifikat resmi kelulusan beserta penilaian dan bukti portofolio atau pengalaman praktik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah program bisa dijalankan secara online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skema WFH tersedia untuk sebagian kegiatan. Pilihan Hybrid dan Onsite di Malang juga tersedia, sehingga pelaksanaan dapat disesuaikan dengan kondisi peserta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa yang bisa dibawa setelah menyelesaikan program?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta dapat membawa portofolio berupa artikel, hasil riset kata kunci, contoh optimasi halaman, serta pengalaman bekerja dalam tim. Semua itu dapat dijelaskan saat melamar pekerjaan atau mengikuti seleksi lanjutan."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image="/assets/img/magang-digital-marketing-malang-siswa-membantu-siswa.webp"
+  imageAlt="Siswa SMK bekerja di laptop bersama mentor dalam sesi bimbingan magang digital marketing di Malang"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Siswa SMK bekerja di laptop bersama mentor dalam sesi bimbingan magang digital marketing di Malang" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Digital Marketing" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Artikel Pilar • Digital Marketing</span>
+            <time datetime={publishIsoDate}>30 November 2026 • 08:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Program PKL dan Magang Digital Marketing di Malang Praktik Langsung SEO dan Konten Organik
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Magang digital marketing Malang berbasis proyek nyata melatih SEO, konten organik, dan analisis performa website bersama mentor praktisi untuk siswa SMK dan mahasiswa.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src="/assets/img/magang-digital-marketing-malang-siswa-membantu-siswa.webp" 
+            alt="Siswa SMK bekerja di laptop bersama mentor dalam sesi bimbingan magang digital marketing di Malang" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Siswa SMK bekerja di laptop bersama mentor dalam sesi bimbingan magang digital marketing di Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#apa-itu-magang-dm" class="hover:text-tc-accent transition-colors">1. Apa Itu Magang Digital Marketing dan PKL Digital Marketing?</a></li>
+              <li><a href="#untuk-siapa" class="hover:text-tc-accent transition-colors">2. Untuk Siapa Program Magang Digital Marketing Ini Dibuka?</a></li>
+              <li><a href="#perbedaan-jalur" class="hover:text-tc-accent transition-colors">3. Apa Perbedaan Jalur PKL SMK dan Magang Mahasiswa?</a></li>
+              <li><a href="#cara-belajar-bekerja" class="hover:text-tc-accent transition-colors">4. Bagaimana Peserta Belajar dan Bekerja Setiap Minggu?</a></li>
+              <li><a href="#mengapa-seo-penting" class="hover:text-tc-accent transition-colors">5. Mengapa SEO dan Konten Organik Penting untuk Bisnis Lokal di Malang?</a></li>
+              <li><a href="#manfaat-program" class="hover:text-tc-accent transition-colors">6. Apa Manfaat Program Ini bagi Siswa dan Mahasiswa?</a></li>
+              <li><a href="#faktor-keberhasilan" class="hover:text-tc-accent transition-colors">7. Apa Saja Faktor yang Menentukan Keberhasilan Magang?</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">8. Apa Saja Kesalahan Umum saat Menjalani PKL Digital Marketing?</a></li>
+              <li><a href="#tips-memilih" class="hover:text-tc-accent transition-colors">9. Tips Memilih Program Magang dan PKL Digital Marketing</a></li>
+              <li><a href="#keterhubungan-topik" class="hover:text-tc-accent transition-colors">10. Bagaimana Topik SEO, Local GEO, dan AEO Saling Terhubung?</a></li>
+              <li><a href="#praktik-sehari-hari" class="hover:text-tc-accent transition-colors">11. Bagaimana Program Ini Dijalankan dalam Praktik Sehari-hari?</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">12. FAQ Program PKL & Magang Digital Marketing</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Program PKL dan magang digital marketing di Malang dirancang agar peserta langsung mempraktikkan SEO dan konten organik pada proyek website nyata.</li>
+              <li>Peserta dibimbing mentor praktisi dan mendapat review mingguan, sehingga progres kerja bisa dipantau secara rutin.</li>
+              <li>Hasil kerja dikumpulkan menjadi portofolio yang bisa ditunjukkan saat melamar kerja atau melengkapi kebutuhan sekolah dan kampus.</li>
+              <li>Pelaksanaan dapat berbentuk WFH, Hybrid, atau Onsite di Malang, dengan durasi umumnya 3 sampai 6 bulan.</li>
+            </ul>
+          </div>
+
+          <section id="apa-itu-magang-dm" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu Magang Digital Marketing dan PKL Digital Marketing?</h2>
+            <p>
+              PKL dan magang digital marketing adalah program praktik yang melatih peserta mengelola kanal digital, mulai dari riset kata kunci hingga penulisan artikel yang siap diterbitkan.
+            </p>
+            <p>
+              Istilah PKL digunakan untuk siswa SMK yang menjalankan praktik kerja lapangan sesuai ketentuan sekolah, sedangkan magang biasanya dipakai untuk mahasiswa yang mengerjakan program praktik sesuai kalender kampus. Keduanya sama-sama menempatkan peserta di lingkungan kerja yang nyata, bukan sekadar mengerjakan tugas teori di kelas.
+            </p>
+            <p>
+              Dalam konteks digital marketing, peserta belajar bagaimana sebuah website ditemukan oleh calon pembaca atau pelanggan di mesin pencari. Pengetahuan ini mencakup riset kata kunci, struktur halaman, penulisan konten, serta cara membaca data performa. Untuk siswa SMK, jalur ini dijelaskan lebih lengkap pada halaman <a href="/program/pkl-smk" class="text-tc-accent hover:underline font-medium">Program PKL Siswa SMK</a>.
+            </p>
+            <p>
+              Setiap program memiliki batasan dan ketentuannya masing-masing. Karena itu, detail jadwal, durasi, dan kebutuhan administrasi sebaiknya dikonfirmasi langsung kepada tim sebelum mendaftar.
+            </p>
+          </section>
+
+          <section id="untuk-siapa" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Untuk Siapa Program Magang Digital Marketing Ini Dibuka?</h2>
+            <p>
+              Program ini ditujukan untuk siswa SMK jurusan Digital Marketing, Bisnis Digital, dan Pemasaran, serta mahasiswa yang ingin memperdalam praktik SEO dan pemasaran digital.
+            </p>
+            <p>
+              Siswa SMK dari jurusan Digital Marketing, Bisnis Digital, dan Pemasaran biasanya sudah memiliki dasar tentang pemasaran. Program ini membantu mereka menerjemahkan teori tersebut menjadi pekerjaan yang hasilnya bisa dilihat, misalnya artikel yang terindeks di mesin pencari atau laporan performa konten.
+            </p>
+            <p>
+              Mahasiswa dari jurusan yang relevan, seperti bisnis, komunikasi, atau informatika, juga dapat mengambil manfaat besar. Mereka belajar memahami sisi pemasaran sebuah produk digital, termasuk bagaimana konten dan struktur website memengaruhi keputusan pengunjung.
+            </p>
+            <p>
+              Tidak ada prasyarat keahlian SEO yang mendalam. Yang dibutuhkan adalah kemauan belajar, kedisiplinan, dan kemampuan menulis dasar dalam bahasa Indonesia.
+            </p>
+          </section>
+
+          <section id="perbedaan-jalur" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Perbedaan Jalur PKL SMK dan Magang Mahasiswa?</h2>
+            <p>
+              Jalur PKL SMK dan magang mahasiswa memakai pola bimbingan yang sama dalam praktik digital, tetapi berbeda pada dokumen dan pendampingan administratif yang menyertainya.
+            </p>
+            <p>
+              Untuk siswa SMK, pendampingan dilakukan bertahap mulai dari dasar, dengan monitoring dari guru serta pengisian jurnal PKL sesuai ketentuan sekolah. Materi awal biasanya difokuskan pada pemahaman alur kerja tim dan kemampuan menulis serta riset sederhana.
+            </p>
+            <p>
+              Untuk mahasiswa, program berfokus pada praktik kuliah dengan proyek nyata, pendampingan logbook harian, serta kemungkinan konversi nilai SKS sesuai kebijakan kampus. Durasi keduanya umumnya berada di kisaran 3 sampai 6 bulan, namun jadwal final mengikuti kalender masing-masing lembaga.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src="/assets/img/magang-digital-marketing-malang-bekerja-di-kantor.webp" 
+              alt="Tim peserta magang mengerjakan konten dan meninjau hasil kerja dalam review mingguan" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Tim peserta magang mengerjakan konten dan meninjau hasil kerja dalam sesi review mingguan.
+            </figcaption>
+          </figure>
+
+          <section id="cara-belajar-bekerja" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Peserta Belajar dan Bekerja Setiap Minggu?</h2>
+            <p>
+              Setiap minggu, peserta mengerjakan tugas bertahap yang terhubung dengan proyek website nyata, lalu hasilnya dibahas bersama mentor pada sesi review.
+            </p>
+            <p>
+              Alur kerja dimulai dari pemahaman tujuan proyek. Peserta mempelajari siapa audiens yang dituju, apa yang mereka cari, dan halaman mana yang perlu diperkuat. Setelah itu, peserta menyusun daftar kata kunci, memetakan topik, lalu mulai menulis atau memperbarui konten.
+            </p>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Apa saja kegiatan utama dalam proyek digital marketing?</h3>
+              <p>
+                Kegiatan utama meliputi riset kata kunci, penulisan artikel, optimasi judul dan deskripsi halaman, pengaturan tautan internal, serta pelaporan sederhana tentang hasil kerja. Setiap kegiatan dibuat agar peserta memahami alasan di balik keputusan, bukan hanya mengikuti contoh.
+              </p>
+              <p>
+                Kegiatan dapat disesuaikan dengan kebutuhan proyek dan arahan mentor. Karena itu, peserta perlu aktif bertanya dan mencatat setiap perubahan yang diminta.
+              </p>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Bagaimana review mingguan dari mentor dilakukan?</h3>
+              <p>
+                Mentor meninjau hasil kerja peserta secara berkala, biasanya dalam sesi yang membahas apa yang sudah berjalan baik, apa yang perlu diperbaiki, dan langkah berikutnya. Review ini membantu peserta melihat kemajuan mereka secara objektif.
+              </p>
+              <p>
+                Dalam sesi tersebut, peserta juga belajar menjelaskan alasan di balik keputusan kerja mereka. Kemampuan ini penting ketika nanti harus mempresentasikan hasil kerja di depan tim atau dosen pembimbing.
+              </p>
+            </div>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/belajar-seo-on-page-google-search-console-saat-magang" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA MATERI PRAKTIK SEO</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Belajar SEO On-Page dan Google Search Console Langsung dari Proyek Website Saat Magang &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="mengapa-seo-penting" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa SEO dan Konten Organik Penting untuk Bisnis Lokal di Malang?</h2>
+            <p>
+              SEO dan konten organik membantu bisnis lokal di Malang ditemukan calon pelanggan melalui pencarian Google tanpa selalu bergantung pada iklan berbayar.
+            </p>
+            <p>
+              Banyak calon pelanggan mencari layanan atau produk dengan menambahkan nama kota dalam pencarian mereka. Konten yang ditulis dengan baik dan terstruktur dapat menjawab pertanyaan tersebut, sehingga bisnis lebih mudah dipahami oleh mesin pencari maupun pembaca.
+            </p>
+            <p>
+              Konten organik juga bekerja dalam jangka panjang. Artikel yang sudah terbit dapat terus dibaca selama topiknya masih relevan, berbeda dengan iklan yang berhenti ketika anggaran habis.
+            </p>
+            <p>
+              Namun, hasil SEO tidak instan dan dapat bervariasi tergantung persaingan, kualitas konten, dan kondisi website. Karena itu, peserta magang belajar memahami proses secara realistis, termasuk pentingnya pemantauan berkala.
+            </p>
+          </section>
+
+          <section id="manfaat-program" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Manfaat Program Ini bagi Siswa dan Mahasiswa?</h2>
+            <p>
+              Manfaat utama program ini adalah pengalaman kerja nyata, portofolio yang terdokumentasi, dan kemampuan teknis yang bisa diceritakan saat wawancara kerja.
+            </p>
+            <p>
+              Pengalaman paling berharga adalah bekerja pada situasi yang mendekati dunia kerja. Peserta belajar berkoordinasi, memenuhi tenggat waktu, dan menerima masukan secara profesional.
+            </p>
+            <p>
+              Hasil kerja dapat dikumpulkan menjadi portofolio. Portofolio yang berisi artikel, hasil riset, atau contoh optimasi halaman membuat peserta lebih siap menjelaskan kemampuan mereka. Program juga menyebutkan adanya sertifikat resmi kelulusan bagi peserta yang menyelesaikan program dengan baik.
+            </p>
+            <p>
+              Bagi siswa SMK, pengalaman ini membantu mengenal alur kerja tim digital secara langsung, sesuatu yang sulit didapat hanya dari materi di dalam kelas.
+            </p>
+          </section>
+
+          <section id="faktor-keberhasilan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Saja Faktor yang Menentukan Keberhasilan Magang?</h2>
+            <p>
+              Keberhasilan magang bergantung pada kedisiplinan, komunikasi dengan mentor, kemampuan riset, dan konsistensi menyelesaikan tugas sesuai tenggat yang disepakati.
+            </p>
+            <p>
+              Kedisiplinan terlihat dari ketepatan waktu mengumpulkan tugas dan kehadiran pada sesi review. Peserta yang menyampaikan kendala sejak awal biasanya lebih cepat mendapat solusi dibanding yang diam sampai tenggat hampir habis.
+            </p>
+            <p>
+              Kemampuan riset juga menentukan kualitas hasil. Peserta yang terbiasa membaca sumber terpercaya, membandingkan informasi, dan mencatat temuannya akan lebih mudah menghasilkan konten yang akurat.
+            </p>
+            <p>
+              Terakhir, kemampuan komunikasi tertulis sangat penting. Pesan kepada mentor atau tim yang jelas dan singkat membuat kolaborasi berjalan lebih lancar.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Saja Kesalahan Umum saat Menjalani PKL Digital Marketing?</h2>
+            <p>
+              Kesalahan umum peserta PKL digital marketing mencakup menulis tanpa riset kata kunci, mengabaikan struktur judul, dan mengejar jumlah artikel tanpa memperhatikan kualitas.
+            </p>
+            <p>
+              Banyak peserta baru langsung menulis tanpa memahami apa yang dicari pembaca. Akibatnya, artikel terlihat rapi tetapi tidak menjawab kebutuhan utama. Riset kata kunci sebaiknya dilakukan sebelum penulisan dimulai.
+            </p>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Mengapa penggunaan kata kunci yang berlebihan perlu dihindari?</h3>
+              <p>
+                Mengulang kata kunci secara berlebihan membuat tulisan terasa kaku dan sulit dibaca. Mesin pencari dan pembaca lebih menghargai konten yang alami, jelas, dan langsung menjawab pertanyaan.
+              </p>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Apakah artikel harus selalu panjang agar berkualitas?</h3>
+              <p>
+                Panjang artikel mengikuti kebutuhan topik. Artikel yang panjang tetapi berisi pengulangan justru kurang bernilai. Yang lebih penting adalah kelengkapan jawaban, kejelasan struktur, dan kemudahan dipindai.
+              </p>
+            </div>
+          </section>
+
+          <section id="tips-memilih" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Tips Memilih Program Magang dan PKL Digital Marketing</h2>
+            <p>
+              Pilih program yang menawarkan proyek nyata, bimbingan mentor yang jelas, dan hasil kerja berupa portofolio atau sertifikat sebelum mendaftar.
+            </p>
+            <p>
+              Cek apakah program menjelaskan alur kerja secara terbuka, termasuk bagaimana peserta dibimbing dan dinilai. Program yang transparan biasanya lebih mudah dipahami sejak awal.
+            </p>
+            <p>
+              Panduan lebih lengkap tentang memilih tempat magang di Malang dibahas pada artikel <a href="/blog/tempat-magang-malang" class="text-tc-accent hover:underline font-medium">Tempat Magang di Malang 2027 dan Cara Memilihnya</a>, yang juga memuat checklist verifikasi sederhana.
+            </p>
+            <p>
+              Pastikan juga skema pelaksanaan sesuai kondisi kamu, apakah WFH, Hybrid, atau Onsite, serta durasinya sesuai ketentuan sekolah atau kampus.
+            </p>
+          </section>
+
+          <section id="keterhubungan-topik" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Topik SEO, Local GEO, dan AEO Saling Terhubung?</h2>
+            <p>
+              Topik SEO on-page, strategi local GEO, dan AEO saling melengkapi sehingga peserta memahami konten dari sisi mesin pencari, pembaca lokal, dan jawaban berbasis AI.
+            </p>
+            <p>
+              Peserta yang baru belajar biasanya mulai dari fondasi SEO on-page, yaitu cara menyusun judul, deskripsi, dan struktur halaman. Pemahaman ini dibahas lebih detail pada artikel <a href="/blog/belajar-seo-on-page-google-search-console-saat-magang" class="text-tc-accent hover:underline font-medium">Belajar SEO On-Page dan Google Search Console Saat Magang</a>.
+            </p>
+            <p>
+              Setelah itu, peserta dapat melangkah ke strategi lokal dan konversi halaman, seperti pada materi <em class="text-white/90">Strategi Local GEO dan Landing Page Magang Bisnis Digital</em>.
+            </p>
+            <p>
+              Pada tahap berikutnya, peserta belajar menyusun konten yang mudah dikutip mesin jawaban melalui pembahasan <em class="text-white/90">Praktik AEO dan Schema dalam Magang Konten Digital</em>.
+            </p>
+          </section>
+
+          <section id="praktik-sehari-hari" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Program Ini Dijalankan dalam Praktik Sehari-hari?</h2>
+            <p>
+              Program dijalankan dengan pilihan WFH, Hybrid, atau Onsite di Malang, sehingga peserta dapat menyesuaikan dengan jadwal sekolah atau kampus.
+            </p>
+            <p>
+              Untuk program digital marketing, skema WFH, Hybrid, atau Onsite Malang dapat dipilih sesuai ketentuan. Peserta yang bekerja secara hybrid tetap mendapat koordinasi melalui pertemuan daring maupun tatap muka.
+            </p>
+            <p>
+              Lokasi kantor berada di kawasan Mojolangu, Lowokwaru, Kota Malang, sehingga cocok bagi peserta yang tinggal di sekitar Malang Raya. Jadwal dan aturan harian dapat dikonfirmasi saat proses pendaftaran melalui halaman <a href="/program" class="text-tc-accent hover:underline font-medium">program magang Gemilang Training</a>.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan Praktis</p>
+              <p class="text-tc-muted text-xs italic">Program PKL dan magang digital marketing di Malang paling bermanfaat bagi peserta yang ingin belajar SEO dan konten organik dengan cara praktik langsung. Pilih program yang transparan, pastikan skema dan durasinya sesuai, lalu siapkan diri untuk disiplin dan aktif bertanya.</p>
+            </blockquote>
+          </section>
+
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            SN
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten edukasi karier digital dan panduan PKL serta magang jurusan Digital Marketing, Bisnis Digital, dan Pemasaran di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Praktik Langsung SEO dan Konten Organik di Malang?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Jika ingin berdiskusi tentang pendaftaran PKL atau magang digital marketing, hubungi tim Gemilang Training via WhatsApp. Tim akan membantu menjelaskan alur dan kebutuhan administrasi sesuai jurusan.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20PKL%20dan%20Magang%20Digital%20Marketing%20di%20Malang." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Daftar via WA (0819-4343-1484)</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Program PKL dan Magang Digital Marketing</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah program ini cocok untuk siswa SMK yang belum pernah belajar SEO?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Ya, program ini dirancang untuk peserta yang masih berada di tahap belajar. Peserta dibimbing secara bertahap mulai dari dasar, sehingga tidak perlu sudah mahir sebelum mulai.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi program magang atau PKL digital marketing?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi standar umumnya berkisar 3 sampai 6 bulan. Pastikan kembali ketentuan sekolah atau kampus, karena jadwal dapat menyesuaikan kalender masing-masing lembaga.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta mendapatkan sertifikat setelah selesai?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta yang menyelesaikan program dengan baik dapat menerima sertifikat resmi kelulusan beserta penilaian dan bukti portofolio atau pengalaman praktik.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah program bisa dijalankan secara online?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Skema WFH tersedia untuk sebagian kegiatan. Pilihan Hybrid dan Onsite di Malang juga tersedia, sehingga pelaksanaan dapat disesuaikan dengan kondisi peserta.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa yang bisa dibawa setelah menyelesaikan program?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta dapat membawa portofolio berupa artikel, hasil riset kata kunci, contoh optimasi halaman, serta pengalaman bekerja dalam tim. Semua itu dapat dijelaskan saat melamar pekerjaan atau mengikuti seleksi lanjutan.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Magang & PKL Digital Marketing</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Praktik SEO, riset kata kunci, penulisan konten organik, dan review mingguan mentor praktisi di Malang (WFH / Hybrid / Onsite).
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20PKL%20dan%20magang%20Digital%20Marketing." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/seo-on-page-vibe-coding-magang.webp" alt="Peserta magang membuka laptop berisi daftar halaman website untuk optimasi SEO on-page" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Cluster 1 • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/belajar-seo-on-page-google-search-console-saat-magang">
+                    Belajar SEO On-Page dan Google Search Console Saat Magang
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/tempat-magang-malang-1.webp" alt="Daftar periksa sebelum mendaftar magang di Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Panduan Utama • 22 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/tempat-magang-malang">
+                    Tempat Magang di Malang 2027 dan Cara Memilihnya
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

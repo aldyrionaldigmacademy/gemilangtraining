@@ -1,0 +1,463 @@
+---
+// src/pages/blog/belajar-seo-on-page-google-search-console-saat-magang.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Belajar SEO On-Page dan Google Search Console Saat Magang";
+const pageDesc = "Pelajari SEO on-page dan Google Search Console langsung dari proyek website saat magang. Daftar program magang di Malang lewat WhatsApp hari ini.";
+const publishDate = "2026-11-30";
+const publishIsoDate = "2026-11-30T10:30:00+07:00";
+const pageSlug = "/blog/belajar-seo-on-page-google-search-console-saat-magang";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const ogImageUrl = "https://infomagangmalang.web.id/assets/img/seo-on-page-vibe-coding-magang.webp";
+const secondImageUrl = "https://infomagangmalang.web.id/assets/img/seo-on-page-google-docx-di-magang.webp";
+const authorName = "Sholikhatun Nikmah";
+const reviewerName = "Aldi Rionaldi Simanullang";
+const keywordsList = "SEO on-page saat magang, belajar SEO on-page, Google Search Console magang, title tag, meta description, heading H2 H3, tautan internal";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": pageTitle,
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": reviewerName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa itu SEO on-page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO on-page adalah optimasi yang dilakukan di dalam halaman, seperti judul, deskripsi, heading, isi konten, dan tautan internal, agar halaman mudah dipahami mesin pencari dan pembaca."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah Google Search Console sulit dipelajari untuk pemula?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak terlalu sulit. Fitur dasarnya seperti tayangan, klik, dan kueri dapat dipahami dengan latihan rutin. Pemahaman yang lebih dalam biasanya berkembang selama proyek berjalan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah peserta harus mahir coding untuk belajar SEO on-page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak selalu. Banyak praktik SEO on-page berfokus pada penulisan judul, deskripsi, dan struktur konten. Pengetahuan dasar tentang website tetap membantu, tetapi bukan syarat utama untuk mulai."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image="/assets/img/seo-on-page-vibe-coding-magang.webp"
+  imageAlt="Peserta magang membuka laptop berisi daftar halaman website untuk optimasi SEO on-page"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta magang membuka laptop berisi daftar halaman website untuk optimasi SEO on-page" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Cluster 1 • SEO & Konten" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Cluster 1 • SEO On-Page</span>
+            <time datetime={publishIsoDate}>30 November 2026 • 10:30 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Belajar SEO On-Page dan Google Search Console Langsung dari Proyek Website Saat Magang
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Belajar SEO on-page saat magang berarti mempraktikkan optimasi judul, deskripsi, dan struktur halaman sambil memantau data nyata dari Google Search Console.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src="/assets/img/seo-on-page-vibe-coding-magang.webp" 
+            alt="Peserta magang membuka laptop berisi daftar halaman website untuk optimasi SEO on-page" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta magang membuka laptop berisi daftar halaman website untuk optimasi SEO on-page.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#apa-itu-seo-on-page" class="hover:text-tc-accent transition-colors">1. Apa Itu SEO On-Page dan Mengapa Penting untuk Magang?</a></li>
+              <li><a href="#fungsi-gsc" class="hover:text-tc-accent transition-colors">2. Apa Fungsi Google Search Console bagi Peserta Magang?</a></li>
+              <li><a href="#langkah-praktik" class="hover:text-tc-accent transition-colors">3. Bagaimana Langkah Praktik SEO On-Page dalam Proyek Magang?</a></li>
+              <li><a href="#membaca-data" class="hover:text-tc-accent transition-colors">4. Bagaimana Membaca Data Performa Secara Realistis?</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">5. Apa Kesalahan Umum saat Belajar SEO On-Page?</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ SEO On-Page & Search Console</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>SEO on-page adalah optimasi yang dikerjakan langsung di dalam halaman, mencakup judul, deskripsi, heading, isi konten, dan tautan internal.</li>
+              <li>Google Search Console membantu peserta melihat kueri yang memunculkan halaman, jumlah tayang, klik, dan posisi rata-rata.</li>
+              <li>Praktik yang paling efektif dimulai dari riset kata kunci, lalu diikuti revisi berdasarkan data yang terkumpul.</li>
+              <li>Pemantauan dilakukan secara berkala agar peserta memahami tren, bukan hanya angka satu hari.</li>
+            </ul>
+          </div>
+
+          <section id="apa-itu-seo-on-page" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu SEO On-Page dan Mengapa Penting untuk Magang?</h2>
+            <p>
+              SEO on-page adalah optimasi yang dilakukan di dalam halaman website untuk membantu mesin pencari dan pembaca memahami isi konten. Elemen utamanya meliputi judul halaman, deskripsi, heading, struktur paragraf, serta tautan internal ke halaman lain.
+            </p>
+            <p>
+              Dalam program magang, SEO on-page menjadi fondasi karena hampir semua pekerjaan konten bersentuhan dengannya. Peserta yang memahami elemen ini sejak awal akan lebih cepat menghasilkan tulisan yang rapi dan mudah dicari.
+            </p>
+            <p>
+              SEO on-page juga melatih ketelitian. Setiap judul dan heading perlu diperiksa agar jelas, tidak berlebihan, dan sesuai dengan isi artikel. Kebiasaan ini sangat berguna ketika peserta nantinya bekerja pada proyek website sungguhan.
+            </p>
+          </section>
+
+          <section id="fungsi-gsc" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Fungsi Google Search Console bagi Peserta Magang?</h2>
+            <p>
+              Google Search Console menampilkan data performa halaman di hasil pencarian, seperti kueri yang memunculkan halaman, jumlah tayangan, klik, dan posisi rata-rata. Data ini menjadi bahan evaluasi yang paling jujur untuk pekerjaan SEO.
+            </p>
+            <p>
+              Peserta dapat memakai laporan tersebut untuk melihat kata kunci mana yang sudah mendekati halaman target dan mana yang belum mendapat perhatian mesin pencari. Dari situ, revisi konten bisa dilakukan dengan dasar yang jelas.
+            </p>
+            <p>
+              Bagi peserta, akses terhadap Search Console juga mengajarkan etika kerja. Data yang dilihat harus dibaca dengan hati-hati, dicatat, dan dilaporkan dengan bahasa yang tidak berlebihan.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src="/assets/img/seo-on-page-google-docx-di-magang.webp" 
+              alt="Catatan tulisan tangan berisi checklist judul, deskripsi, dan heading untuk praktik SEO" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Checklist judul, deskripsi, dan struktur heading untuk praktik optimasi SEO on-page saat magang.
+            </figcaption>
+          </figure>
+
+          <section id="langkah-praktik" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Langkah Praktik SEO On-Page dalam Proyek Magang?</h2>
+            <p>
+              Langkah praktik dimulai dari riset kata kunci, lalu menulis judul dan deskripsi, menyusun heading, dan memasang tautan internal yang relevan. Setelah halaman terbit, performanya dipantau melalui Google Search Console.
+            </p>
+            <p>
+              Urutan ini penting karena setiap langkah memberi konteks untuk langkah berikutnya. Judul yang baik lahir dari pemahaman kata kunci, sedangkan heading yang rapi lahir dari pemahaman struktur isi.
+            </p>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Bagaimana cara menulis title tag yang jelas?</h3>
+              <p>
+                Title tag sebaiknya menggambarkan isi halaman secara ringkas dan mengandung kata kunci utama secara alami. Hindari judul yang terlalu panjang, penuh tanda baca, atau hanya berisi daftar kata kunci tanpa makna.
+              </p>
+              <p>
+                Judul yang baik langsung memberi tahu pembaca apa yang akan mereka dapatkan. Peserta sebaiknya membandingkan judul dengan niat pencarian yang ingin dijawab, lalu memastikan janji dalam judul sesuai dengan isi artikel.
+              </p>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Apa peran heading H2 dan H3 dalam halaman?</h3>
+              <p>
+                Heading H2 membagi halaman menjadi bagian besar, sedangkan H3 memecah bagian tersebut menjadi sub-topik. Struktur ini memudahkan pembaca memindai isi dan membantu mesin pencari memahami hierarki materi.
+              </p>
+              <p>
+                Heading sebaiknya ditulis secara spesifik dan tidak mengulang kata yang sama secara monoton. Heading yang berbentuk pertanyaan sering membantu pembaca menemukan jawaban dengan cepat.
+              </p>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Seberapa sering data dari Search Console perlu dicek?</h3>
+              <p>
+                Pemeriksaan sebaiknya dilakukan secara berkala, misalnya setiap minggu, dengan membandingkan data beberapa periode. Perubahan kecil dalam satu hari belum tentu menunjukkan tren yang sebenarnya.
+              </p>
+              <p>
+                Gambaran besar program magang digital marketing dibahas pada artikel <a href="/blog/program-pkl-magang-digital-marketing-malang" class="text-tc-accent hover:underline font-medium">Program PKL dan Magang Digital Marketing di Malang</a>. Bagi siswa SMK, jalur pendampingannya juga dijelaskan pada halaman <a href="/program/pkl-smk" class="text-tc-accent hover:underline font-medium">Program PKL Siswa SMK</a>.
+              </p>
+              <p>
+                Setelah memahami dasar on-page, peserta dapat melanjutkan ke topik <em class="text-white/90">Strategi Local GEO dan Landing Page Magang Bisnis Digital</em> untuk belajar menyusun halaman layanan yang lebih terarah. Topik kesiapan konten untuk mesin jawaban dibahas pada <em class="text-white/90">Praktik AEO dan Schema dalam Magang Konten Digital</em>.
+              </p>
+            </div>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/program-pkl-magang-digital-marketing-malang" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA PANDUAN UTAMA (PILLAR)</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Program PKL dan Magang Digital Marketing di Malang: Praktik SEO & Konten Organik &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="membaca-data" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Membaca Data Performa Secara Realistis?</h2>
+            <p>
+              Membaca data performa secara realistis berarti melihat tren dalam beberapa minggu, bukan menilai keberhasilan dari satu hari saja.
+            </p>
+            <p>
+              Peserta perlu memahami bahwa SEO membutuhkan waktu. Halaman baru sering memerlukan waktu sebelum mesin pencari memahami dan menampilkannya lebih sering, sehingga hasil awal yang sedikit bukan tanda kegagalan.
+            </p>
+            <p>
+              Catatan perubahan juga penting. Ketika peserta mengubah judul atau heading, tanggal perubahan sebaiknya dicatat agar hasilnya dapat dibandingkan dengan periode sebelumnya.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Kesalahan Umum saat Belajar SEO On-Page?</h2>
+            <p>
+              Kesalahan umum mencakup membuat judul yang berulang di banyak halaman, mengabaikan deskripsi, dan menulis heading tanpa struktur yang jelas. Kesalahan ini sering terjadi karena peserta ingin cepat selesai.
+            </p>
+            <p>
+              Kesalahan lain adalah mengubah banyak hal sekaligus tanpa mencatat perubahan. Akibatnya, peserta sulit mengetahui bagian mana yang memengaruhi hasil. Perubahan sebaiknya dilakukan satu per satu agar pembelajarannya jelas.
+            </p>
+            <p>
+              Peserta juga sering lupa menghubungkan artikel dengan halaman terkait. Tautan internal yang natural membantu pembaca berpindah topik sekaligus memperkuat pemahaman mesin pencari terhadap struktur website.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan Praktis</p>
+              <p class="text-tc-muted text-xs italic">SEO on-page dan Google Search Console adalah dua kemampuan dasar yang paling sering dipakai dalam pekerjaan digital marketing. Mempelajarinya langsung dari proyek website saat magang membuat peserta lebih siap menghadapi pekerjaan nyata.</p>
+            </blockquote>
+          </section>
+
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            SN
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten edukasi karier digital dan panduan praktik SEO On-Page serta Google Search Console untuk siswa SMK dan mahasiswa di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Ingin Praktik SEO On-Page & Google Search Console Langsung di Proyek Nyata?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Untuk berdiskusi tentang program magang atau PKL yang melatih praktik ini, silakan hubungi tim Gemilang Training melalui WhatsApp hari ini.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20magang%20praktik%20SEO%20On-Page%20dan%20Google%20Search%20Console." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Daftar Magang via WA (0819-4343-1484)</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Belajar SEO On-Page & Google Search Console</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa itu SEO on-page?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                SEO on-page adalah optimasi yang dilakukan di dalam halaman, seperti judul, deskripsi, heading, isi konten, dan tautan internal, agar halaman mudah dipahami mesin pencari dan pembaca.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah Google Search Console sulit dipelajari untuk pemula?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak terlalu sulit. Fitur dasarnya seperti tayangan, klik, dan kueri dapat dipahami dengan latihan rutin. Pemahaman yang lebih dalam biasanya berkembang selama proyek berjalan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta harus mahir coding untuk belajar SEO on-page?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak selalu. Banyak praktik SEO on-page berfokus pada penulisan judul, deskripsi, dan struktur konten. Pengetahuan dasar tentang website tetap membantu, tetapi bukan syarat utama untuk mulai.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Praktik SEO & Search Console</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Pelajari riset kata kunci, optimasi on-page, dan evaluasi data Google Search Console langsung dari proyek nyata bersama mentor di Malang.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20magang%20SEO%20dan%20Digital%20Marketing." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/magang-digital-marketing-malang-siswa-membantu-siswa.webp" alt="Siswa SMK bekerja di laptop bersama mentor dalam sesi bimbingan magang digital marketing di Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Artikel Pilar • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/program-pkl-magang-digital-marketing-malang">
+                    Program PKL dan Magang Digital Marketing di Malang
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/mentor-review-draf-magang-content-writer-seo.webp" alt="Peserta magang SEO Malang riset keyword bersama mentor di Gemilang Training" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">SEO & Konten • 18 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/magang-seo-malang">
+                    Magang SEO Malang, Materi, Output, dan Cara Daftar
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>
