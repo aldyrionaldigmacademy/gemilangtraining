@@ -1,0 +1,640 @@
+---
+// src/pages/blog/magang-mahasiswa-informatika-malang-portofolio-website-live.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Magang Mahasiswa Informatika di Malang dan Portofolio Live";
+const pageDesc = "Pelajari program magang mahasiswa Informatika di Malang yang menghasilkan portofolio website live, bimbingan mentor, dan skema 3-6 bulan. Konsultasikan sekarang.";
+const publishDate = "2026-11-30";
+const publishIsoDate = "2026-11-30T11:00:00+07:00";
+const pageSlug = "/blog/magang-mahasiswa-informatika-malang-portofolio-website-live";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const ogImageUrl = "https://infomagangmalang.web.id/assets/img/magang-mahasiswa-informatika-malang-portofolio-website-live-1.webp";
+const secondImageUrl = "https://infomagangmalang.web.id/assets/img/magang-mahasiswa-informatika-malang-portofolio-website-live-2.webp";
+const authorName = "Sholikhatun Nikmah";
+const keywordsList = "magang mahasiswa informatika di malang, portofolio website live magang, magang web engineering malang, magang informatika astro bootstrap, logbook magang mahasiswa";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": pageTitle,
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah mahasiswa yang belum mahir Astro bisa ikut magang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Mahasiswa Informatika yang belum mahir Astro atau SEO tetap bisa ikut, karena mentor Gemilang Training memberi pengenalan dan bimbingan bertahap dari dasar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi magang mahasiswa Informatika di Gemilang Training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi magang mahasiswa Informatika di Gemilang Training berkisar 3 sampai 6 bulan, menyesuaikan kalender akademik dan ketentuan magang dari kampus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah magang bisa dilakukan dari rumah?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skema magang dapat berupa WFH, Hybrid, atau Onsite di Malang. Pilihan skema ditentukan berdasarkan kesepakatan jadwal dan ketentuan kampus masing-masing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah Gemilang Training membantu logbook dan penilaian kampus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Pembimbing lapangan mendampingi pengisian logbook, evaluasi tengah dan akhir magang, serta menerbitkan sertifikat resmi bagi peserta yang menyelesaikan program."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah pendaftaran bisa dilakukan berkelompok?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Gemilang Training menerima pengajuan magang individu maupun kelompok dari kampus, dengan menyesuaikan kuota bimbingan yang tersedia pada periode tersebut."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kapan waktu terbaik untuk mendaftar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Waktu terbaik mendaftar adalah 2 sampai 4 minggu sebelum tanggal mulai magang, agar proses surat balasan dan penempatan proyek berjalan lebih lancar."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image="/assets/img/magang-mahasiswa-informatika-malang-portofolio-website-live-1.webp"
+  imageAlt="Mahasiswa Informatika magang membangun website live"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Mahasiswa Informatika magang membangun website live" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Magang Informatika" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Artikel Pilar • Informatika</span>
+            <time datetime={publishIsoDate}>30 November 2026 • 11:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Program Magang Mahasiswa Informatika di Malang, Bangun Portofolio Website Sebelum Lulus
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Magang mahasiswa Informatika di Malang bersama Gemilang Training berlangsung 3 sampai 6 bulan, berbasis proyek website nyata, dan menghasilkan portofolio live sebelum lulus.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src="/assets/img/magang-mahasiswa-informatika-malang-portofolio-website-live-1.webp" 
+            alt="Mahasiswa Informatika magang membangun website live" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Mahasiswa Informatika membangun proyek website live bersama mentor di Gemilang Training Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#mengapa-portofolio-live" class="hover:text-tc-accent transition-colors">1. Mengapa Mahasiswa Informatika Perlu Portofolio Website Live Sebelum Lulus?</a></li>
+              <li><a href="#apa-itu-program" class="hover:text-tc-accent transition-colors">2. Apa Itu Program Magang Mahasiswa Informatika di Gemilang Training?</a></li>
+              <li><a href="#cara-kerja-magang" class="hover:text-tc-accent transition-colors">3. Bagaimana Cara Kerja Magang Berbasis Proyek di Gemilang Training?</a></li>
+              <li><a href="#manfaat-magang" class="hover:text-tc-accent transition-colors">4. Apa Saja Manfaat Magang Mahasiswa Informatika di Malang?</a></li>
+              <li><a href="#teknologi-dipelajari" class="hover:text-tc-accent transition-colors">5. Teknologi Apa yang Dipelajari Selama Magang Web Engineering?</a></li>
+              <li><a href="#perbedaan-magang" class="hover:text-tc-accent transition-colors">6. Apa Bedanya Magang Berbasis Proyek dengan Magang Administratif?</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">7. Kesalahan Umum Mahasiswa Saat Memilih Tempat Magang Informatika</a></li>
+              <li><a href="#cara-mendaftar" class="hover:text-tc-accent transition-colors">8. Bagaimana Cara Mendaftar Magang Mahasiswa Informatika di Gemilang Training?</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">9. Pertanyaan yang Sering Diajukan (FAQ)</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Program magang mahasiswa Informatika di Gemilang Training berlokasi di Mojolangu, Lowokwaru, Kota Malang, dengan skema WFH, Hybrid, atau Onsite sesuai kesepakatan.</li>
+              <li>Durasi magang fleksibel 3 sampai 6 bulan, menyesuaikan kalender akademik kampus masing-masing.</li>
+              <li>Peserta membangun website dengan Astro, Bootstrap 5, dan Blogspot, lalu mengoptimalkannya untuk SEO hingga tayang online.</li>
+              <li>Setiap pekan, hasil kerja direview langsung oleh mentor praktisi, mulai dari struktur kode sampai kecepatan halaman.</li>
+              <li>Output akhir berupa portofolio website live, logbook yang terdampingi, penilaian kampus, dan sertifikat resmi.</li>
+            </ul>
+          </div>
+
+          <section id="mengapa-portofolio-live" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Mahasiswa Informatika Perlu Portofolio Website Live Sebelum Lulus?</h2>
+            <p>
+              Portofolio website live penting bagi mahasiswa Informatika karena menjadi bukti kemampuan yang bisa langsung dibuka rekruter, jauh lebih meyakinkan dibanding nilai transkrip semata.
+            </p>
+            <p>
+              Persaingan talenta digital di Indonesia terus meningkat. Menurut laporan GitHub Octoverse 2026, jumlah developer asal Indonesia di GitHub mencapai sekitar 6,34 juta per September 2026, menempatkan Indonesia di peringkat ketujuh dunia.
+            </p>
+            <p>
+              Laporan GitHub Octoverse 2025, yang mengolah data September 2024 sampai Agustus 2025, juga mencatat bahwa jumlah developer Indonesia di GitHub naik lebih dari empat kali lipat dalam lima tahun terakhir.
+            </p>
+            <p>
+              Artinya, lulusan Informatika tidak lagi bersaing dengan puluhan orang, melainkan dengan jutaan developer yang sama-sama aktif menunjukkan karya. Dalam situasi seperti ini, mahasiswa yang sudah punya website live, repositori kode yang rapi, dan pengalaman kerja tim akan lebih mudah menonjol.
+            </p>
+            <p>
+              Di sinilah program magang berbasis proyek mengambil peran. Mahasiswa Informatika tidak hanya belajar teori, tetapi juga merasakan proses membangun, menguji, dan menerbitkan website yang benar-benar diakses publik.
+            </p>
+          </section>
+
+          <section id="apa-itu-program" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu Program Magang Mahasiswa Informatika di Gemilang Training?</h2>
+            <p>
+              Program Magang Mahasiswa Informatika di Gemilang Training adalah praktik kerja berbasis proyek website nyata di Kota Malang, dibimbing mentor praktisi, dan mendukung kebutuhan administrasi kampus.
+            </p>
+            <p>
+              Gemilang Training merancang program ini khusus untuk mahasiswa aktif jurusan Informatika jenjang D3, D4, dan S1. Peserta tidak ditempatkan pada tugas administratif seperti fotokopi atau input data berulang. Sebaliknya, peserta langsung terlibat dalam pembuatan website modern, optimasi SEO, dan penyusunan konten yang terbit online.
+            </p>
+            <p>Rincian pelaksanaan program magang mahasiswa Informatika di Gemilang Training dapat diringkas sebagai berikut:</p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border">
+              <table class="w-full text-left border-collapse text-xs md:text-sm" aria-label="Rincian pelaksanaan program magang mahasiswa Informatika di Gemilang Training">
+                <thead>
+                  <tr class="bg-tc-bg text-white border-b border-tc-border">
+                    <th class="p-3 font-bold">Aspek</th>
+                    <th class="p-3 font-bold">Keterangan</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Sasaran peserta</td>
+                    <td class="p-3">Mahasiswa aktif Informatika D3, D4, dan S1</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Durasi</td>
+                    <td class="p-3">3 sampai 6 bulan, menyesuaikan kalender kampus</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Skema kerja</td>
+                    <td class="p-3">WFH, Hybrid, atau Onsite Malang sesuai kesepakatan</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Fokus materi</td>
+                    <td class="p-3">Website Astro, Bootstrap 5, Blogspot, SEO, dan artikel</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Perangkat</td>
+                    <td class="p-3">Laptop pribadi dan koneksi internet memadai</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Output</td>
+                    <td class="p-3">Portofolio website live, logbook, penilaian, sertifikat</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>
+              Program ini cocok untuk mahasiswa semester pertengahan hingga akhir yang sedang mengambil mata kuliah magang wajib, program kampus merdeka, atau ingin menambah pengalaman praktik secara mandiri. Informasi lengkap tentang materi dan ketentuan tersedia di halaman <a href="/program/magang-mahasiswa" class="text-tc-accent hover:underline font-medium">program magang mahasiswa Informatika Gemilang Training</a>.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src="/assets/img/magang-mahasiswa-informatika-malang-portofolio-website-live-2.webp" 
+              alt="Contoh portofolio website live hasil magang mahasiswa Informatika" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Contoh portofolio website live dan review hasil kerja mahasiswa Informatika selama program magang.
+            </figcaption>
+          </figure>
+
+          <section id="cara-kerja-magang" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Cara Kerja Magang Berbasis Proyek di Gemilang Training?</h2>
+            <p>
+              Magang berbasis proyek di Gemilang Training berjalan bertahap, dimulai dari onboarding dan pemetaan kemampuan, dilanjutkan praktik website, SEO, konten, lalu ditutup dengan penyusunan portofolio.
+            </p>
+            <p>Alur kegiatan program magang mahasiswa Informatika umumnya mengikuti tahapan berikut:</p>
+            <ol class="list-decimal pl-5 space-y-2">
+              <li><strong>Konsultasi dan pengajuan surat.</strong> Mahasiswa menghubungi admin untuk menanyakan kuota, lalu menyerahkan surat pengantar resmi dari kampus yang mencantumkan tanggal mulai dan durasi magang.</li>
+              <li><strong>Wawancara singkat dan pemetaan minat.</strong> Mentor mengajak berdiskusi santai untuk mengetahui apakah mahasiswa lebih tertarik pada pembuatan website atau optimasi SEO dan konten. Peserta tidak wajib sudah mahir.</li>
+              <li><strong>Onboarding minggu pertama.</strong> Peserta menyiapkan alat kerja di laptop seperti VS Code, Git, dan browser developer tools, sekaligus menerima jadwal bimbingan rutin.</li>
+              <li><strong>Praktik pembuatan website pada bulan pertama.</strong> Peserta membangun tampilan responsif dengan Bootstrap 5, halaman cepat dengan Astro, serta mengelola website Blogspot.</li>
+              <li><strong>Optimasi SEO pada bulan pertama sampai kedua.</strong> Peserta mempelajari riset kata kunci, meta tag, Open Graph, dan pemantauan Google Search Console langsung pada proyek yang sedang dikerjakan.</li>
+              <li><strong>Penulisan artikel SEO pada bulan kedua sampai ketiga.</strong> Peserta menyusun artikel informatif, mengelola aset gambar format .webp yang ringan, dan memahami strategi pemasaran digital lokal.</li>
+              <li><strong>Evaluasi mingguan bersama mentor.</strong> Setiap hasil kerja diperiksa untuk perbaikan struktur kode, skor kecepatan halaman, maupun kualitas tulisan.</li>
+              <li><strong>Penyusunan laporan dan portofolio di akhir periode.</strong> Seluruh karya yang sudah online direkap sebagai portofolio pribadi, disertai pengisian nilai kampus dan penerbitan sertifikat.</li>
+            </ol>
+            <p>
+              Pola bertahap ini membantu mahasiswa yang belum percaya diri tetap bisa mengikuti ritme, sementara mahasiswa yang sudah punya dasar bisa langsung bergerak ke proyek yang lebih menantang.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/berapa-lama-magang-informatika-yang-ideal" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA PANDUAN DURASI MAGANG</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Berapa Lama Magang Informatika yang Ideal di Malang? &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="manfaat-magang" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Saja Manfaat Magang Mahasiswa Informatika di Malang?</h2>
+            <p>
+              Manfaat utama magang mahasiswa Informatika di Malang bersama Gemilang Training adalah portofolio live, pengalaman kerja tim, umpan balik mentor rutin, dan dukungan dokumen akademik kampus.
+            </p>
+            <p>Berikut manfaat yang paling dirasakan mahasiswa Informatika selama program magang:</p>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Portofolio yang bisa dibuka siapa saja.</strong> Website hasil magang tayang online, sehingga tautannya bisa dicantumkan di CV, LinkedIn, atau profil GitHub.</li>
+              <li><strong>Pengalaman kerja tim lintas jurusan.</strong> Gemilang Training menerapkan Skema Silang 70:30, yaitu kolaborasi antara rumpun teknologi (web development) dan rumpun bisnis digital serta media kreatif. Mahasiswa Informatika belajar berkomunikasi dengan rekan non-teknis, persis seperti di industri.</li>
+              <li><strong>Simulasi kerja Agile.</strong> Peserta merasakan ritme perencanaan, pengerjaan, dan review berkala yang umum dipakai tim software modern.</li>
+              <li><strong>Review mingguan dari mentor praktisi.</strong> Kesalahan kode, struktur SEO yang keliru, atau halaman yang lambat langsung dikoreksi, sehingga peserta belajar dari kasus nyata.</li>
+              <li><strong>Dukungan administrasi kampus.</strong> Pembimbing lapangan mendampingi pengisian logbook kegiatan, evaluasi tengah dan akhir magang, serta penerbitan sertifikat resmi.</li>
+            </ul>
+            <p>
+              Contoh hasil kerja peserta sebelumnya dapat dilihat di halaman <a href="/portofolio" class="text-tc-accent hover:underline font-medium">portofolio karya peserta magang dan PKL</a>, yang memuat proyek seperti sistem registrasi digital untuk event dan pengembangan portal media digital.
+            </p>
+          </section>
+
+          <section id="teknologi-dipelajari" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Teknologi Apa yang Dipelajari Selama Magang Web Engineering?</h2>
+            <p>
+              Teknologi yang dipelajari selama magang web engineering di Gemilang Training mencakup Astro, Bootstrap 5, Blogspot, Git, serta ekosistem SEO seperti Google Search Console dan Open Graph.
+            </p>
+            <p>
+              Pemilihan teknologi ini tidak sembarangan. Astro dikenal sebagai framework untuk membangun website berbasis konten yang ringan dan cepat, cocok untuk portal informasi, blog, dan company profile. Bootstrap 5 tetap menjadi salah satu framework CSS yang luas dipakai untuk membuat antarmuka responsif di ponsel maupun laptop. Blogspot memberi pengalaman mengelola platform siap pakai lengkap dengan custom domain.
+            </p>
+            <p>Selain alat pengembangan, mahasiswa Informatika juga membiasakan diri dengan alur kerja yang umum di industri:</p>
+            <ul class="list-disc pl-5 space-y-2">
+              <li>Version control dengan Git untuk mencatat perubahan kode dan berkolaborasi tanpa saling menimpa pekerjaan.</li>
+              <li>Clean URL tanpa ekstensi .html agar struktur website rapi dan ramah mesin pencari.</li>
+              <li>Optimasi aset gambar .webp untuk menjaga kecepatan halaman.</li>
+              <li>Pemantauan indeks di Google Search Console untuk memastikan halaman benar-benar ditemukan mesin pencari.</li>
+            </ul>
+            <p>
+              Kemampuan memanfaatkan alat bantu modern juga relevan. Stack Overflow Developer Survey 2025, yang mengumpulkan lebih dari 49.000 responden dari 177 negara, mencatat 84 persen responden sudah atau berencana memakai alat bantu AI dalam pekerjaan pengembangan. Dalam program magang, penggunaan alat bantu seperti ini tetap diimbangi review mentor agar peserta memahami kode yang mereka tulis.
+            </p>
+          </section>
+
+          <section id="perbedaan-magang" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Bedanya Magang Berbasis Proyek dengan Magang Administratif?</h2>
+            <p>
+              Magang berbasis proyek menghasilkan karya teknis yang bisa diuji publik, sedangkan magang administratif umumnya berisi tugas rutin yang jarang menambah portofolio pengembangan web.
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border">
+              <table class="w-full text-left border-collapse text-xs md:text-sm" aria-label="Perbandingan magang berbasis proyek dan magang administratif">
+                <thead>
+                  <tr class="bg-tc-bg text-white border-b border-tc-border">
+                    <th class="p-3 font-bold">Parameter</th>
+                    <th class="p-3 font-bold">Magang berbasis proyek</th>
+                    <th class="p-3 font-bold">Magang administratif</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Jenis tugas</td>
+                    <td class="p-3">Membangun dan mengoptimalkan website</td>
+                    <td class="p-3">Input data, arsip, dukungan umum</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Bukti hasil</td>
+                    <td class="p-3">Website live dan repositori kode</td>
+                    <td class="p-3">Umumnya hanya surat keterangan</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Umpan balik</td>
+                    <td class="p-3">Review mentor terjadwal</td>
+                    <td class="p-3">Bervariasi, sering tidak terstruktur</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Relevansi karier web</td>
+                    <td class="p-3">Tinggi</td>
+                    <td class="p-3">Rendah sampai sedang</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Tantangan</td>
+                    <td class="p-3">Butuh komitmen belajar dan disiplin</td>
+                    <td class="p-3">Beban teknis lebih ringan</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>
+              Magang administratif tetap punya nilai, misalnya untuk memahami budaya kantor. Namun, bagi mahasiswa yang ingin berkarier sebagai web developer atau web engineer, magang berbasis proyek memberi bekal yang lebih langsung terpakai.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Kesalahan Umum Mahasiswa Saat Memilih Tempat Magang Informatika</h2>
+            <p>
+              Kesalahan umum mahasiswa saat memilih tempat magang Informatika adalah mendaftar terlalu mepet, tidak mengecek jenis tugas, dan tidak memastikan dukungan dokumen kampus sejak awal.
+            </p>
+            <p>Beberapa kesalahan yang sebaiknya dihindari:</p>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Mendaftar mendekati tanggal mulai.</strong> Gemilang Training menyarankan menghubungi admin paling lambat 2 sampai 4 minggu sebelum tanggal mulai magang agar penempatan proyek lebih matang.</li>
+              <li><strong>Tidak menanyakan jenis tugas.</strong> Pastikan tempat magang menjelaskan proyek apa yang akan dikerjakan, bukan sekadar menjanjikan sertifikat.</li>
+              <li><strong>Mengabaikan kebutuhan perangkat.</strong> Program ini mewajibkan laptop pribadi yang siap dipakai serta koneksi internet yang stabil.</li>
+              <li><strong>Lupa menyamakan durasi dengan kalender kampus.</strong> Durasi magang perlu sesuai surat pengantar agar konversi nilai tidak bermasalah.</li>
+              <li><strong>Tidak mendokumentasikan kegiatan harian.</strong> Logbook yang kosong akan menyulitkan saat penyusunan laporan akhir.</li>
+            </ul>
+          </section>
+
+          <section id="cara-mendaftar" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Cara Mendaftar Magang Mahasiswa Informatika di Gemilang Training?</h2>
+            <p>
+              Cara mendaftar magang mahasiswa Informatika di Gemilang Training adalah menghubungi admin via WhatsApp, mengirim surat pengantar kampus, lalu mengikuti wawancara singkat untuk pemetaan proyek.
+            </p>
+            <p>
+              Pendaftaran dibuka sepanjang tahun mengikuti gelombang jadwal magang tiap perguruan tinggi. Gemilang Training menerima pengajuan individu maupun kelompok, menyesuaikan kuota bimbingan yang tersedia. Langkah lengkap dari pengajuan berkas hingga penerbitan surat balasan bisa dipelajari di halaman <a href="/alur-pendaftaran" class="text-tc-accent hover:underline font-medium">alur pendaftaran magang mahasiswa</a>.
+            </p>
+            <p>Persiapan yang disarankan sebelum menghubungi admin:</p>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Surat pengantar magang dari jurusan atau fakultas, lengkap dengan tanggal mulai dan durasi.</li>
+              <li>Gambaran minat utama, misalnya pembuatan website atau SEO dan konten.</li>
+              <li>Laptop pribadi yang sudah siap untuk instalasi alat kerja.</li>
+            </ul>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-2 mt-4">
+              <p class="text-white font-semibold text-sm">Kesimpulan &amp; Takeaways</p>
+              <p class="text-tc-muted text-xs leading-relaxed">
+                Magang mahasiswa Informatika di Malang bersama Gemilang Training cocok bagi mahasiswa yang ingin lulus dengan bukti karya, bukan hanya nilai. Selama 3 sampai 6 bulan, peserta membangun website live dengan Astro dan Bootstrap 5, mengoptimalkan SEO, bekerja dalam simulasi tim Agile lintas jurusan, dan menerima review mingguan dari mentor praktisi.
+              </p>
+              <ul class="list-disc pl-5 space-y-1 text-tc-muted text-xs">
+                <li>Mulai persiapan paling lambat 2 sampai 4 minggu sebelum tanggal magang.</li>
+                <li>Pilih magang yang menghasilkan karya live dan repositori kode.</li>
+                <li>Manfaatkan review mentor untuk memperbaiki kebiasaan menulis kode.</li>
+                <li>Simpan semua tautan karya untuk CV dan profil profesional.</li>
+              </ul>
+            </blockquote>
+          </section>
+
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            SN
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten edukasi karier digital dan panduan program magang mahasiswa Informatika berbasis proyek website live di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Membangun Portofolio Website Live Sebelum Lulus?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Jika kamu sedang menyiapkan magang semester depan, ceritakan jadwal kampusmu lewat WhatsApp. Tim admin akan membantu mencocokkan periode serta skema magang yang paling sesuai.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20pendaftaran%20magang%20mahasiswa%20Informatika." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Daftar Magang via WA (0819-4343-1484)</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">Pertanyaan yang Sering Diajukan</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah mahasiswa yang belum mahir Astro bisa ikut magang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Ya. Mahasiswa Informatika yang belum mahir Astro atau SEO tetap bisa ikut, karena mentor Gemilang Training memberi pengenalan dan bimbingan bertahap dari dasar.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi magang mahasiswa Informatika di Gemilang Training?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi magang mahasiswa Informatika di Gemilang Training berkisar 3 sampai 6 bulan, menyesuaikan kalender akademik dan ketentuan magang dari kampus.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah magang bisa dilakukan dari rumah?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Skema magang dapat berupa WFH, Hybrid, atau Onsite di Malang. Pilihan skema ditentukan berdasarkan kesepakatan jadwal dan ketentuan kampus masing-masing.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah Gemilang Training membantu logbook dan penilaian kampus?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Ya. Pembimbing lapangan mendampingi pengisian logbook, evaluasi tengah dan akhir magang, serta menerbitkan sertifikat resmi bagi peserta yang menyelesaikan program.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah pendaftaran bisa dilakukan berkelompok?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Bisa. Gemilang Training menerima pengajuan magang individu maupun kelompok dari kampus, dengan menyesuaikan kuota bimbingan yang tersedia pada periode tersebut.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Kapan waktu terbaik untuk mendaftar?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Waktu terbaik mendaftar adalah 2 sampai 4 minggu sebelum tanggal mulai magang, agar proses surat balasan dan penempatan proyek berjalan lebih lancar.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Magang Mahasiswa Informatika</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Bangun portofolio website live dengan Astro, Bootstrap 5, Git, dan SEO bersama mentor praktisi di Kota Malang.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20magang%20mahasiswa%20Informatika." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/Mahasiswa-Mentor-Membahas-Rencana-Durasi-Proyek.webp" alt="Infografis berapa lama magang informatika yang ideal" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Informatika • 26 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/berapa-lama-magang-informatika-yang-ideal">
+                    Berapa Lama Magang Informatika yang Ideal di Malang?
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/Program Magang dan PKL Fleksibel di Malang_ Pilih Skema WFH, Hybrid, atau Onsite Sesuai Kebutuhan 2.webp" alt="Peserta magang dan PKL memilih skema WFH, hybrid, atau onsite di Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Artikel Pilar • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/skema-fleksibel-magang-pkl-malang-wfh-hybrid-onsite">
+                    Program Magang dan PKL Fleksibel di Malang: WFH, Hybrid, atau Onsite
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

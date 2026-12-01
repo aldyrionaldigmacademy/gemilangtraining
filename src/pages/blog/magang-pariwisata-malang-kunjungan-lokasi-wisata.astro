@@ -1,0 +1,493 @@
+---
+// src/pages/blog/magang-pariwisata-malang-kunjungan-lokasi-wisata.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Magang Pariwisata Malang: Kegiatan Kunjungan Lokasi Wisata";
+const pageDesc = "Kenali kegiatan kunjungan lokasi wisata dalam magang pariwisata di Malang: persiapan, etika dokumentasi, catatan lapangan. Konsultasikan pendaftaran.";
+const publishDate = "2026-11-30";
+const publishIsoDate = "2026-11-30T12:00:00+07:00";
+const pageSlug = "/blog/magang-pariwisata-malang-kunjungan-lokasi-wisata";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const ogImageUrl = "https://infomagangmalang.web.id/assets/img/magang-pariwisata-malang-kunjungan-lokasi-wisata-1.webp";
+const secondImageUrl = "https://infomagangmalang.web.id/assets/img/magang-pariwisata-malang-kunjungan-lokasi-wisata-2.webp";
+const authorName = "Sholikhatun Nikmah";
+const keywordsList = "kunjungan lokasi wisata magang pariwisata, magang pariwisata malang, catatan lapangan destinasi wisata, shot list konten wisata, etika dokumentasi wisata";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": pageTitle,
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah kunjungan lokasi wajib dalam magang pariwisata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kunjungan lokasi dapat menjadi bagian praktik jurusan Pariwisata, tetapi kewajiban, jadwal, dan bentuknya perlu dikonfirmasi tim Gemilang Training. Artikel ini tidak menetapkan jadwal kunjungan pasti."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa yang paling penting disiapkan sebelum kunjungan lokasi wisata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tujuan konten yang jelas, riset dasar destinasi, dan pemahaman etika dokumentasi. Perlengkapan menyesuaikan dengan kebutuhan lokasi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana jika informasi di lokasi berbeda dari yang ditemukan saat riset?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta memakai informasi yang dikonfirmasi pengelola dan mencatat tanggal pengecekannya. Informasi lama diperbarui sebelum konten dipublikasikan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah peserta SMK dan mahasiswa mengikuti kegiatan yang sama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rincian kegiatan untuk PKL SMK dan magang mahasiswa dikonfirmasi tim saat konsultasi, menyesuaikan kebutuhan sekolah atau kampus."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image="/assets/img/magang-pariwisata-malang-kunjungan-lokasi-wisata-1.webp"
+  imageAlt="Peserta kunjungan lapangan untuk konten destinasi wisata"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta kunjungan lapangan untuk konten destinasi wisata" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Cluster 3 • Pariwisata" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Cluster 3 • Pariwisata</span>
+            <time datetime={publishIsoDate}>30 November 2026 • 12:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Magang Pariwisata di Malang, Mengenal Kegiatan Kunjungan Lokasi Wisata
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Kunjungan lokasi wisata dapat menjadi bagian praktik peserta magang pariwisata, dengan tahapan persiapan, pengamatan dan dokumentasi di lapangan, lalu pengolahan hasil menjadi konten yang direview mentor. Jadwal dan bentuk kunjungan dikonfirmasi tim Gemilang Training.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src="/assets/img/magang-pariwisata-malang-kunjungan-lokasi-wisata-1.webp" 
+            alt="Peserta kunjungan lapangan untuk konten destinasi wisata" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta kunjungan lapangan membuat catatan pengamatan untuk bahan konten destinasi wisata.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#apa-itu-kunjungan" class="hover:text-tc-accent transition-colors">1. Apa Itu Kunjungan Lokasi Wisata dalam Magang Pariwisata?</a></li>
+              <li><a href="#persiapan-kunjungan" class="hover:text-tc-accent transition-colors">2. Apa yang Disiapkan Peserta Sebelum Kunjungan Lokasi?</a></li>
+              <li><a href="#perlengkapan" class="hover:text-tc-accent transition-colors">3. Perlengkapan Apa yang Disiapkan Saat Kunjungan Lokasi?</a></li>
+              <li><a href="#etika-izin" class="hover:text-tc-accent transition-colors">4. Bagaimana Etika dan Izin Dokumentasi di Lokasi Wisata?</a></li>
+              <li><a href="#catatan-shot-list" class="hover:text-tc-accent transition-colors">5. Bagaimana Peserta Menyusun Catatan Lapangan dan Shot List?</a></li>
+              <li><a href="#keselamatan" class="hover:text-tc-accent transition-colors">6. Bagaimana Keselamatan dan Kesehatan Diperhatikan Saat Kunjungan?</a></li>
+              <li><a href="#pengolahan-portofolio" class="hover:text-tc-accent transition-colors">7. Bagaimana Hasil Kunjungan Diolah Menjadi Tugas Portofolio?</a></li>
+              <li><a href="#contoh-kegiatan" class="hover:text-tc-accent transition-colors">8. Apa Contoh Kegiatan Lapangan yang Dipelajari Peserta?</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">9. FAQ Kunjungan Lokasi Wisata</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Kunjungan lokasi adalah kegiatan lapangan yang menghasilkan bahan konten orisinal untuk tugas dan portofolio peserta.</li>
+              <li>Sebelum berangkat, peserta menyiapkan tujuan konten, riset destinasi, perlengkapan, dan pemahaman etika dokumentasi.</li>
+              <li>Catatan lapangan dan shot list membantu peserta bekerja efisien di lokasi.</li>
+              <li>Ada tidaknya kunjungan, jadwal, dan bentuknya dalam program magang pariwisata mengikuti konfirmasi tim Gemilang Training.</li>
+            </ul>
+          </div>
+
+          <section id="apa-itu-kunjungan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa itu kunjungan lokasi wisata dalam magang pariwisata?</h2>
+            <p>
+              Kunjungan lokasi wisata dalam magang pariwisata adalah kegiatan praktik di destinasi sungguhan, tempat peserta mengamati, mencatat, dan mendokumentasikan lokasi sebagai bahan konten yang kemudian dibahas bersama mentor.
+            </p>
+            <p>
+              Dinas Pariwisata Kota Batu mencatat sementara 778.235 kunjungan wisatawan ke akomodasi dan daya tarik wisata selama libur Lebaran 2025, pada periode 22 Maret sampai 10 April 2025. Angka itu menggambarkan betapa ramainya destinasi pada musim liburan.
+            </p>
+            <p>
+              Pada kondisi ramai, peserta yang datang tanpa rencana mudah kehilangan waktu dan momen. Karena itu, persiapan menjadi bagian penting dari kegiatan ini, supaya kunjungan tertib, aman, dan menghormati wisatawan lain.
+            </p>
+          </section>
+
+          <section id="persiapan-kunjungan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa yang disiapkan peserta sebelum kunjungan lokasi?</h2>
+            <p>
+              Sebelum kunjungan, peserta meriset profil destinasi, akses, jam operasional, aturan pengunjung, serta pertanyaan yang ingin dijawab lewat konten, agar langsung fokus saat tiba.
+            </p>
+            <p>
+              Riset dimulai dari kanal resmi pengelola dan sumber terpercaya. Peserta mencatat informasi dasar dan menandai bagian yang perlu dikonfirmasi langsung di lokasi.
+            </p>
+            <p>
+              Peserta juga menulis tujuan konten, misalnya membuat artikel ulasan, video pendek, atau bahan simulasi pemasaran. Tujuan yang jelas menentukan apa yang perlu diamati dan direkam. Prakiraan cuaca dan kondisi jalan ikut diperiksa karena memengaruhi rencana dokumentasi.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src="/assets/img/magang-pariwisata-malang-kunjungan-lokasi-wisata-2.webp" 
+              alt="Peserta magang pariwisata menyiapkan perlengkapan sebelum kunjungan lokasi wisata" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Peserta magang pariwisata menyiapkan perlengkapan dokumentasi dan catatan sebelum kunjungan lapangan.
+            </figcaption>
+          </figure>
+
+          <section id="perlengkapan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Perlengkapan apa yang disiapkan saat kunjungan lokasi?</h2>
+            <p>
+              Perlengkapan kunjungan mencakup alat dokumentasi, buku catatan atau aplikasi catatan, daya cadangan, air minum, perlindungan cuaca, dan identitas diri sesuai keperluan kegiatan.
+            </p>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Ponsel atau kamera dengan memori dan baterai yang cukup.</li>
+              <li>Power bank dan kabel pengisi daya.</li>
+              <li>Buku catatan atau aplikasi catatan.</li>
+              <li>Pakaian dan alas kaki yang sesuai medan.</li>
+              <li>Perlindungan cuaca, seperti jas hujan atau topi.</li>
+              <li>Air minum dan bekal ringan.</li>
+            </ul>
+            <p>
+              Perlengkapan menyesuaikan jenis destinasi. Peserta mengikuti arahan mentor dan pengelola lokasi mengenai hal yang perlu dibawa.
+            </p>
+          </section>
+
+          <section id="etika-izin" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana etika dan izin dokumentasi di lokasi wisata?</h2>
+            <p>
+              Etika dokumentasi di lokasi wisata berarti menaati aturan pengelola, meminta izin sebelum memotret atau merekam orang, dan menjaga kenyamanan pengunjung serta kelestarian tempat yang dikunjungi.
+            </p>
+            <p>
+              Sebelum mengambil gambar untuk tujuan konten, peserta menanyakan apakah ada aturan khusus, misalnya area terlarang atau pembatasan penggunaan alat tertentu, dan mengikuti arahan petugas.
+            </p>
+            <p>
+              Wajah pengunjung lain, terutama anak-anak, tidak ditampilkan tanpa izin, dan identitas pribadi tidak dipublikasikan. Bersikap sopan dan menjaga kebersihan juga bagian dari etika. Konten yang dibuat dengan cara baik mencerminkan profesionalisme peserta.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/magang-pariwisata-malang-simulasi-pemasaran-digital" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA SIMULASI PEMASARAN WISATA</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Magang Pariwisata Malang: Simulasi Pemasaran Digital Wisata &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="catatan-shot-list" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana peserta menyusun catatan lapangan dan shot list?</h2>
+            <p>
+              Peserta menyusun catatan lapangan dan shot list dengan menuliskan pertanyaan yang ingin dijawab, daftar adegan yang diperlukan, dan format catatan sederhana agar bekerja terarah dan cepat selama di lokasi.
+            </p>
+            <p>
+              Catatan lapangan berisi waktu, lokasi, hal yang diamati, dan pertanyaan lanjutan. Shot list berisi daftar adegan, misalnya pemandangan umum, aktivitas, fasilitas, dan suasana.
+            </p>
+            <p>
+              Urutan kerja disusun dari yang paling penting, sehingga bahan utama sudah aman jika waktu atau cuaca tidak mendukung. Setelah kunjungan, catatan dirapikan pada hari yang sama agar detail tidak hilang.
+            </p>
+          </section>
+
+          <section id="keselamatan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana keselamatan dan kesehatan diperhatikan saat kunjungan?</h2>
+            <p>
+              Keselamatan dan kesehatan diperhatikan dengan mengikuti arahan pengelola, menjaga kondisi tubuh, tidak mengambil risiko demi konten, dan mengetahui cara mencari bantuan di lokasi.
+            </p>
+            <p>
+              Informasi ini bersifat umum. Aturan keselamatan setiap destinasi berbeda, sehingga peserta wajib mengikuti ketentuan pengelola dan arahan pembimbing.
+            </p>
+            <p>
+              Jika peserta memiliki kondisi kesehatan tertentu, konsultasikan lebih dulu dengan tenaga kesehatan atau orang tua atau wali sebelum mengikuti kegiatan lapangan. Peserta tidak mengambil gambar di area berbahaya hanya demi hasil yang menarik.
+            </p>
+          </section>
+
+          <section id="pengolahan-portofolio" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana hasil kunjungan diolah menjadi tugas portofolio?</h2>
+            <p>
+              Hasil kunjungan diolah dengan memilah bahan terbaik, menyusun kerangka cerita, menulis atau menyunting draf, lalu membawanya ke review mentor sebelum masuk portofolio.
+            </p>
+            <p>
+              Peserta mulai dari catatan lapangan untuk menyusun kerangka, lalu memilih foto dan video yang mendukung pesan utama, bukan semuanya.
+            </p>
+            <p>
+              Pada program magang Gemilang Training, draf konten dibahas dalam review mingguan. Peserta memperbaiki ketepatan informasi, alur cerita, dan gaya bahasa. Gambaran program secara menyeluruh ada di artikel pilar <a href="/blog/magang-content-creator-pariwisata" class="text-tc-accent hover:underline font-medium">magang content creator pariwisata di Gemilang Training</a>.
+            </p>
+          </section>
+
+          <section id="contoh-kegiatan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa contoh kegiatan lapangan yang dipelajari peserta?</h2>
+            <p>
+              Kegiatan lapangan seperti outbound dapat menjadi bahan belajar karena alurnya terstruktur, mulai dari persiapan peserta, pelaksanaan aktivitas, hingga evaluasi kegiatan.
+            </p>
+            <p>
+              Sebagai contoh referensi, Batu Outbound dapat dijadikan bahan pengamatan ketika peserta mempelajari kegiatan lapangan. Peserta mencatat bagaimana sebuah kegiatan outbound diinformasikan kepada calon peserta, termasuk hal yang perlu disiapkan dan alur aktivitasnya.
+            </p>
+            <p>
+              Bagi pembaca yang sedang merencanakan kegiatan tim di Malang dan Batu, Batu Outbound bisa menjadi salah satu pilihan yang dibandingkan dengan penyedia lain sesuai kebutuhan kelompok. Rincian opsi program pariwisata dapat dilihat di halaman <a href="/program/pariwisata" class="text-tc-accent hover:underline font-medium">program magang jurusan Pariwisata Gemilang Training</a>.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan Kunjungan Lokasi Wisata</p>
+              <p class="text-tc-muted text-xs italic">Kunjungan lokasi wisata memberi peserta magang pariwisata pengalaman bekerja langsung di lapangan: menyiapkan tujuan, meriset, mencatat, mendokumentasikan dengan etika, lalu mengolah hasilnya bersama mentor menjadi bahan portofolio.</p>
+            </blockquote>
+          </section>
+
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            SN
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten edukasi karier digital dan panduan PKL serta magang jurusan Pariwisata di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Terjun Lapangan di Program Magang Pariwisata Malang?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Untuk konsultasi pendaftaran PKL atau magang pariwisata, hubungi tim melalui WhatsApp. Sekolah dan kampus yang ingin mengajukan kerja sama juga dapat memakai kontak tersebut.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20magang%20Pariwisata%20dan%20kegiatan%20kunjungan%20lokasi%20wisata." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Tanya Program Magang Pariwisata via WA</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Kunjungan Lokasi Wisata dalam Magang Pariwisata</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah kunjungan lokasi wajib dalam magang pariwisata?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Kunjungan lokasi dapat menjadi bagian praktik jurusan Pariwisata, tetapi kewajiban, jadwal, dan bentuknya perlu dikonfirmasi tim Gemilang Training. Artikel ini tidak menetapkan jadwal kunjungan pasti.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa yang paling penting disiapkan sebelum kunjungan lokasi wisata?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tujuan konten yang jelas, riset dasar destinasi, dan pemahaman etika dokumentasi. Perlengkapan menyesuaikan dengan kebutuhan lokasi.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana jika informasi di lokasi berbeda dari yang ditemukan saat riset?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta memakai informasi yang dikonfirmasi pengelola dan mencatat tanggal pengecekannya. Informasi lama diperbarui sebelum konten dipublikasikan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta SMK dan mahasiswa mengikuti kegiatan yang sama?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Rincian kegiatan untuk PKL SMK dan magang mahasiswa dikonfirmasi tim saat konsultasi, menyesuaikan kebutuhan sekolah atau kampus.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Magang Pariwisata Malang</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Belajar pengamatan lapangan, dokumentasi wisata beretika, dan produksi konten portofolio bersama mentor praktisi di Malang.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20magang%20jurusan%20Pariwisata." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/magang-pariwisata-malang-simulasi-pemasaran-digital-1.webp" alt="Peserta magang pariwisata merancang kampanye digital untuk wisata lokal" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Cluster 2 • 27 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/magang-pariwisata-malang-simulasi-pemasaran-digital">
+                    Magang Pariwisata Malang: Simulasi Pemasaran Digital Wisata
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/magang-pariwisata-malang-ulasan-destinasi-wisata-1.webp" alt="Peserta magang pariwisata menyusun blog ulasan destinasi wisata di laptop" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Cluster 1 • 27 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/magang-pariwisata-malang-ulasan-destinasi-wisata">
+                    Magang Jurusan Pariwisata di Malang Apa Saja yang Dikerjakan?
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>
