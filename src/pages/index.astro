@@ -28,6 +28,18 @@ const jalurProgramBeranda = [
     ],
     detailLink: "/program/pkl-smk",
     alurLink: "/alur-pendaftaran?jalur=smk"
+  },
+  {
+    badge: "Katun Outbound Malang",
+    title: "Magang & PKL Pariwisata",
+    desc: "Program praktik lapangan untuk jurusan MBP (Manajemen Bisnis Pariwisata), DEP (Destinasi Pariwisata), Pariwisata, dan SMK (Sekolah Menengah Kejuruan) Jurusan Pariwisata di Katun Outbound Malang.",
+    poin: [
+      "Praktik 5 bidang: Bisnis EO (Event Organizer), LO (Leader Organizer), PIC (Person In Charge) Outbound, Tour Guide & Tour Leader",
+      "Penguatan grooming, greeting, komunikasi & public speaking di lapangan",
+      "Durasi 3 – 6 bulan & dukungan surat balasan kampus/sekolah"
+    ],
+    detailLink: "/program/pariwisata",
+    alurLink: "/alur-pendaftaran?jalur=pariwisata"
   }
 ];
 
@@ -42,7 +54,7 @@ const portofolioBeranda = [
   },
   {
     badge: "Vokasi & Pelatihan",
-    mitra: "SMK PGRI 1 Malang (SKARIGA)",
+    mitra: "SMK PGRI 3 Malang (SKARIGA)",
     lokasi: "Malang, Jawa Timur",
     title: "Pelatihan Kejuruan Terpadu & Sinkronisasi",
     desc: "Program peningkatan kompetensi siswa SMK melalui sertifikasi keahlian terpadu lintas jurusan.",
@@ -55,6 +67,39 @@ const portofolioBeranda = [
     title: "Sistem Registrasi Digital & Event Management",
     desc: "Implementasi ticketing smart-presence dan lokasi live tracking untuk kegiatan event QRIS Run.",
     img: "/assets/img/qris-run.webp"
+  }
+];
+
+const artikelBeranda = [
+  {
+    href: "/blog/tempat-magang-malang",
+    img: "/assets/img/tempat-magang-malang-1.webp",
+    alt: "Daftar periksa sebelum mendaftar magang di Malang",
+    category: "Panduan Utama",
+    tag: "Panduan Magang",
+    title: "Tempat Magang di Malang 2027 dan Cara Memilihnya",
+    desc: "Temukan jenis tempat magang di Malang, cara memilih yang sesuai jurusan, dan checklist verifikasi sebelum mendaftar.",
+    date: "22 Nov 2026"
+  },
+  {
+    href: "/blog/ciri-tawaran-magang-perlu-diwaspadai",
+    img: "/assets/img/ciri-tawaran-magang-perlu-diwaspadai-1.webp",
+    alt: "Mahasiswa memeriksa tawaran magang mencurigakan di ponsel",
+    category: "Keamanan & Cek",
+    tag: "Anti-Penipuan",
+    title: "Ciri Tawaran Magang Mencurigakan dan Cara Cek",
+    desc: "Kenali ciri tawaran magang yang mencurigakan dan cara cek tempat magang terpercaya sebelum daftar agar data tetap aman.",
+    date: "22 Nov 2026"
+  },
+  {
+    href: "/blog/pelatihan-ai-dan-prompt-untuk-bisnis-marketing-pemasaran",
+    img: "/assets/img/artikel3a.webp",
+    alt: "Pelatihan AI dan Prompt Marketing",
+    category: "AI & Prompt",
+    tag: "AI & Marketing",
+    title: "Pelatihan AI dan Prompt untuk Bisnis, Marketing, dan Pemasaran",
+    desc: "Panduan pelatihan AI dan prompt engineering untuk bisnis dan marketing: struktur prompt yang terarah & etika penggunaannya.",
+    date: "03 Nov 2026"
   }
 ];
 ---
@@ -75,7 +120,7 @@ const portofolioBeranda = [
       </h1>
       
       <p class="text-base md:text-xl text-tc-muted leading-relaxed mb-8">
-        Program praktik berbasis proyek nyata di Malang untuk <strong class="text-white">Magang Mahasiswa (Informatika)</strong> serta <strong class="text-white">PKL Siswa SMK (RPL, TKJ, Digital Marketing, Bisnis Digital, Pemasaran, DKV, dan Multimedia)</strong> dengan bimbingan langsung dari mentor praktisi.
+        Program praktik berbasis proyek nyata di Malang untuk <strong class="text-white">Magang Mahasiswa (Informatika)</strong>, <strong class="text-white">PKL Siswa SMK (RPL, TKJ, Digital Marketing, Bisnis Digital, Pemasaran, DKV, dan Multimedia)</strong>, serta <strong class="text-white">Magang & PKL Pariwisata</strong> dengan bimbingan langsung dari mentor praktisi.
       </p>
 
       <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -83,7 +128,7 @@ const portofolioBeranda = [
           Daftar Magang & PKL
         </a>
         <a href="#program" class="bg-tc-card hover:border-tc-accent border border-tc-border text-white font-semibold px-8 py-4 rounded-xl transition-all">
-          Eksplorasi Program
+          Lihat Pilihan Program
         </a>
       </div>
     </div>
@@ -105,7 +150,7 @@ const portofolioBeranda = [
     <div class="max-w-5xl mx-auto px-4 text-center">
       <h2 class="text-2xl font-bold text-white mb-4">Mengapa Magang & PKL di Gemilang Training?</h2>
       <p class="text-tc-muted leading-relaxed">
-        Gemilang Training menjembatani pembelajaran di sekolah dan kampus dengan praktik dunia digital yang sesungguhnya. Kami memastikan setiap peserta Magang dan PKL mendapatkan bimbingan intensif serta menghasilkan karya portofolio nyata selama masa praktik berlangsung.
+        Gemilang Training menjembatani pembelajaran di sekolah dan kampus dengan praktik dunia digital maupun lapangan yang sesungguhnya. Kami memastikan setiap peserta Magang dan PKL mendapatkan bimbingan intensif serta menghasilkan karya portofolio atau pengalaman kerja nyata selama masa praktik berlangsung.
       </p>
     </div>
   </section>
@@ -117,7 +162,7 @@ const portofolioBeranda = [
       <div class="bg-tc-card p-6 rounded-2xl border border-tc-border">
         <div class="text-tc-accent text-2xl font-bold mb-3">01</div>
         <h3 class="text-lg font-bold text-white mb-2">Project-Based Learning</h3>
-        <p class="text-tc-muted text-sm">Langsung mempraktikkan pembuatan website, optimasi SEO, dan konten kreatif, bukan sekadar tugas administratif.</p>
+        <p class="text-tc-muted text-sm">Langsung mempraktikkan pembuatan website, optimasi SEO, konten kreatif, maupun kegiatan lapangan, bukan sekadar tugas administratif.</p>
       </div>
       <div class="bg-tc-card p-6 rounded-2xl border border-tc-border">
         <div class="text-tc-accent text-2xl font-bold mb-3">02</div>
@@ -127,7 +172,7 @@ const portofolioBeranda = [
       <div class="bg-tc-card p-6 rounded-2xl border border-tc-border">
         <div class="text-tc-accent text-2xl font-bold mb-3">03</div>
         <h3 class="text-lg font-bold text-white mb-2">Portofolio & Sertifikat</h3>
-        <p class="text-tc-muted text-sm">Setiap lulusan Magang & PKL membawa bukti karya nyata serta sertifikat resmi kelulusan.</p>
+        <p class="text-tc-muted text-sm">Setiap lulusan Magang & PKL membawa bukti karya nyata atau pengalaman lapangan serta sertifikat resmi kelulusan.</p>
       </div>
       <div class="bg-tc-card p-6 rounded-2xl border border-tc-border">
         <div class="text-tc-accent text-2xl font-bold mb-3">04</div>
@@ -137,16 +182,16 @@ const portofolioBeranda = [
     </div>
   </section>
 
-  <!-- 4. PROGRAM MAGANG MAHASISWA & PKL SISWA SMK -->
+  <!-- 4. PROGRAM MAGANG MAHASISWA, PKL SISWA SMK & PARIWISATA -->
   <section id="program" class="py-20 bg-tc-card/30 border-y border-tc-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
         <span class="text-xs font-semibold text-tc-accent uppercase tracking-wider block mb-2">
           Jalur Pendidikan Peserta
         </span>
-        <h2 class="text-3xl font-bold text-white mb-2">Program Magang Mahasiswa & PKL Siswa SMK</h2>
+        <h2 class="text-3xl font-bold text-white mb-2">Program Magang Mahasiswa, PKL SMK & Pariwisata</h2>
         <p class="text-tc-muted text-sm max-w-2xl mx-auto mb-4">
-          Pilih jalur program sesuai jenjang pendidikanmu untuk praktik pembuatan website (Astro, Bootstrap, Blogspot), optimasi SEO, penulisan artikel, dan digital marketing.
+          Pilih jalur program sesuai jurusan dan jenjang pendidikanmu: pengembangan website & SEO (Astro, Bootstrap, Blogspot) maupun praktik lapangan Pariwisata di Katun Outbound Malang.
         </p>
         <a 
           href="/program" 
@@ -156,14 +201,14 @@ const portofolioBeranda = [
         </a>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {jalurProgramBeranda.map((item) => (
           <div class="bg-tc-card rounded-3xl border border-tc-border hover:border-tc-accent transition-all duration-300 p-7 md:p-8 flex flex-col justify-between shadow-xl">
             <div>
               <span class="inline-block text-[11px] font-semibold text-tc-accent uppercase tracking-wider bg-tc-bg border border-tc-border px-3 py-1 rounded-full mb-4">
                 {item.badge}
               </span>
-              <h3 class="text-2xl md:text-3xl font-extrabold text-white mb-3">
+              <h3 class="text-2xl font-extrabold text-white mb-3">
                 {item.title}
               </h3>
               <p class="text-tc-muted text-sm leading-relaxed mb-6">
@@ -185,7 +230,7 @@ const portofolioBeranda = [
                 href={item.detailLink} 
                 class="flex-1 text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold text-xs md:text-sm py-3 px-4 rounded-xl transition-all shadow-md"
               >
-                Detail {item.title} &rarr;
+                Detail Program &rarr;
               </a>
               <a 
                 href={item.alurLink} 
@@ -267,86 +312,37 @@ const portofolioBeranda = [
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- Artikel 1 -->
-        <article class="bg-tc-card rounded-2xl border border-tc-border overflow-hidden hover:border-tc-accent transition-all duration-300 flex flex-col justify-between group shadow-xl">
-          <div>
-            <div class="h-48 overflow-hidden relative border-b border-tc-border/60">
-              <img src="/assets/img/artikel2b.webp" alt="Pelatihan Kejuruan Terpadu SKARIGA" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-              <span class="absolute top-3 left-3 bg-tc-bg/90 border border-tc-border text-tc-accent text-[11px] font-semibold px-3 py-1 rounded-full backdrop-blur-md">Panduan Utama</span>
+        {artikelBeranda.map((post) => (
+          <article class="bg-tc-card rounded-2xl border border-tc-border overflow-hidden hover:border-tc-accent transition-all duration-300 flex flex-col justify-between group shadow-xl">
+            <div>
+              <a href={post.href} class="block h-48 overflow-hidden relative border-b border-tc-border/60">
+                <img src={post.img} alt={post.alt} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                <span class="absolute top-3 left-3 bg-tc-bg/90 border border-tc-border text-tc-accent text-[11px] font-semibold px-3 py-1 rounded-full backdrop-blur-md">
+                  {post.category}
+                </span>
+              </a>
+              <div class="p-6 space-y-3">
+                <span class="bg-tc-bg border border-tc-border text-tc-accent text-xs font-semibold px-3 py-1 rounded-full inline-block">
+                  {post.tag}
+                </span>
+                <h3 class="text-lg font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href={post.href}>
+                    {post.title}
+                  </a>
+                </h3>
+                <p class="text-tc-muted text-xs leading-relaxed line-clamp-2">
+                  {post.desc}
+                </p>
+              </div>
             </div>
-            <div class="p-6 space-y-3">
-              <span class="bg-tc-bg border border-tc-border text-tc-accent text-xs font-semibold px-3 py-1 rounded-full inline-block">Pillar Page</span>
-              <h3 class="text-lg font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
-                <a href="/blog/pelatihan-kejuruan-terpadu-sinkronisasi-industri-skariga">
-                  Pelatihan Kejuruan Terpadu & Sinkronisasi Industri SKARIGA
-                </a>
-              </h3>
-              <p class="text-tc-muted text-xs leading-relaxed line-clamp-2">
-                Panduan pelatihan kejuruan terpadu dan sinkronisasi industri SKARIGA di Malang: alur belajar dan cara memilih program.
-              </p>
+            <div class="px-6 pb-6 pt-3 border-t border-tc-border/60 flex items-center justify-between">
+              <span class="text-xs font-mono text-tc-muted">{post.date}</span>
+              <a href={post.href} class="text-xs font-bold text-tc-accent hover:text-white transition-colors">
+                Baca Selengkapnya &rarr;
+              </a>
             </div>
-          </div>
-          <div class="px-6 pb-6 pt-3 border-t border-tc-border/60 flex items-center justify-between">
-            <span class="text-xs font-mono text-tc-muted">03 Nov 2026</span>
-            <a href="/blog/pelatihan-kejuruan-terpadu-sinkronisasi-industri-skariga" class="text-xs font-bold text-tc-accent hover:text-white transition-colors">
-              Baca Selengkapnya &rarr;
-            </a>
-          </div>
-        </article>
-
-        <!-- Artikel 2 -->
-        <article class="bg-tc-card rounded-2xl border border-tc-border overflow-hidden hover:border-tc-accent transition-all duration-300 flex flex-col justify-between group shadow-xl">
-          <div>
-            <div class="h-48 overflow-hidden relative border-b border-tc-border/60">
-              <img src="/assets/img/artikel2c.webp" alt="Pelatihan Pembuatan Portofolio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-              <span class="absolute top-3 left-3 bg-tc-bg/90 border border-tc-border text-tc-accent text-[11px] font-semibold px-3 py-1 rounded-full backdrop-blur-md">Portofolio</span>
-            </div>
-            <div class="p-6 space-y-3">
-              <span class="bg-tc-bg border border-tc-border text-tc-accent text-xs font-semibold px-3 py-1 rounded-full inline-block">Karir & Vokasi</span>
-              <h3 class="text-lg font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
-                <a href="/blog/pelatihan-portofolio-materi-dan-praktik-siap-kerja">
-                  Pelatihan Portofolio: Materi dan Praktik Menyusun Karya agar Siap Kerja
-                </a>
-              </h3>
-              <p class="text-tc-muted text-xs leading-relaxed line-clamp-2">
-                Panduan pelatihan pembuatan portofolio untuk siswa SMK dan mahasiswa: isi portofolio tiap jurusan & langkah menyusunnya.
-              </p>
-            </div>
-          </div>
-          <div class="px-6 pb-6 pt-3 border-t border-tc-border/60 flex items-center justify-between">
-            <span class="text-xs font-mono text-tc-muted">03 Nov 2026</span>
-            <a href="/blog/pelatihan-portofolio-materi-dan-praktik-siap-kerja" class="text-xs font-bold text-tc-accent hover:text-white transition-colors">
-              Baca Selengkapnya &rarr;
-            </a>
-          </div>
-        </article>
-
-        <!-- Artikel 3 -->
-        <article class="bg-tc-card rounded-2xl border border-tc-border overflow-hidden hover:border-tc-accent transition-all duration-300 flex flex-col justify-between group shadow-xl">
-          <div>
-            <div class="h-48 overflow-hidden relative border-b border-tc-border/60">
-              <img src="/assets/img/artikel3a.webp" alt="Pelatihan AI dan Prompt Marketing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-              <span class="absolute top-3 left-3 bg-tc-bg/90 border border-tc-border text-tc-accent text-[11px] font-semibold px-3 py-1 rounded-full backdrop-blur-md">AI & Prompt</span>
-            </div>
-            <div class="p-6 space-y-3">
-              <span class="bg-tc-bg border border-tc-border text-tc-accent text-xs font-semibold px-3 py-1 rounded-full inline-block">Tech & Growth</span>
-              <h3 class="text-lg font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
-                <a href="/blog/pelatihan-ai-dan-prompt-untuk-bisnis-marketing-pemasaran">
-                  Pelatihan AI dan Prompt untuk Bisnis, Marketing, dan Pemasaran
-                </a>
-              </h3>
-              <p class="text-tc-muted text-xs leading-relaxed line-clamp-2">
-                Panduan pelatihan AI dan prompt engineering untuk bisnis dan marketing: struktur prompt yang terarah & etika penggunaannya.
-              </p>
-            </div>
-          </div>
-          <div class="px-6 pb-6 pt-3 border-t border-tc-border/60 flex items-center justify-between">
-            <span class="text-xs font-mono text-tc-muted">03 Nov 2026</span>
-            <a href="/blog/pelatihan-ai-dan-prompt-untuk-bisnis-marketing-pemasaran" class="text-xs font-bold text-tc-accent hover:text-white transition-colors">
-              Baca Selengkapnya &rarr;
-            </a>
-          </div>
-        </article>
+          </article>
+        ))}
       </div>
     </div>
   </section>
@@ -415,7 +411,7 @@ const portofolioBeranda = [
             <span class="text-tc-accent text-sm group-open:rotate-180 transition-transform duration-300">▼</span>
           </summary>
           <p class="text-tc-muted text-sm mt-4 leading-relaxed border-t border-tc-border pt-4">
-            Mahasiswa perguruan tinggi (Program Magang) dari jurusan Informatika dan Siswa SMK (Program PKL) jurusan RPL, TKJ, Digital Marketing, Bisnis Digital, Pemasaran, DKV, dan Multimedia.
+            Mahasiswa perguruan tinggi (Program Magang) dari jurusan Informatika maupun MBP (Manajemen Bisnis Pariwisata), DEP (Destinasi Pariwisata), dan Pariwisata, serta Siswa SMK (Program PKL) jurusan RPL, TKJ, Digital Marketing, Bisnis Digital, Pemasaran, DKV, Multimedia, dan Pariwisata.
           </p>
         </details>
 
@@ -425,7 +421,7 @@ const portofolioBeranda = [
             <span class="text-tc-accent text-sm group-open:rotate-180 transition-transform duration-300">▼</span>
           </summary>
           <p class="text-tc-muted text-sm mt-4 leading-relaxed border-t border-tc-border pt-4">
-            Sistem pelaksanaan fleksibel (WFH / Hybrid / Onsite Malang) disesuaikan dengan ketentuan sekolah/kampus dan kebutuhan proyek yang dikerjakan bersama mentor.
+            Sistem pelaksanaan fleksibel (WFH / Hybrid / Onsite Malang) untuk program web & digital marketing, serta praktik lapangan di Katun Outbound Malang untuk program Pariwisata sesuai ketentuan sekolah/kampus dan kebutuhan kegiatan.
           </p>
         </details>
 
@@ -445,7 +441,7 @@ const portofolioBeranda = [
             <span class="text-tc-accent text-sm group-open:rotate-180 transition-transform duration-300">▼</span>
           </summary>
           <p class="text-tc-muted text-sm mt-4 leading-relaxed border-t border-tc-border pt-4">
-            Ya, seluruh peserta Magang & PKL yang menyelesaikan program dengan baik akan menerima sertifikat resmi kelulusan serta penilaian dan bukti portofolio karya.
+            Ya, seluruh peserta Magang & PKL yang menyelesaikan program dengan baik akan menerima sertifikat resmi kelulusan serta penilaian dan bukti portofolio karya atau pengalaman praktik.
           </p>
         </details>
 
@@ -468,7 +464,7 @@ const portofolioBeranda = [
     <div class="bg-tc-card border border-tc-border rounded-3xl p-8 md:p-12 text-center relative overflow-hidden shadow-2xl">
       <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-4">Siap Memulai Pengalaman Magang & PKL?</h2>
       <p class="text-tc-muted max-w-2xl mx-auto text-base md:text-lg mb-8">
-        Bergabunglah bersama peserta Magang Mahasiswa & PKL SMK lainnya untuk mengasah keterampilan digital bersama mentor praktisi di Gemilang Training.
+        Bergabunglah bersama peserta Magang Mahasiswa, PKL SMK, dan Pariwisata lainnya untuk mengasah keterampilan bersama mentor dan tim praktisi di Malang.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
         <a href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20mendaftar%20Program%20Magang%20%26%20PKL." target="_blank" rel="noopener noreferrer" class="bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-8 py-4 rounded-xl transition-all shadow-lg hover:scale-105">
