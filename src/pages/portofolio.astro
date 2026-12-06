@@ -10,7 +10,24 @@ const replaceSkariga = (text: unknown): string =>
     ? text.replace(/SMK PGRI 1 Malang/gi, 'SMK PGRI 3 Malang')
     : String(text ?? '');
 
-const formattedPortofolios = portofolios.map((item) => ({
+const poliwangiCard = {
+  category: 'vokasi',
+  badge: 'Vokasi & Pelatihan',
+  featured: false,
+  img: 'assets/img/poliwangi1.webp',
+  mitra: 'Universitas Poliwangi Banyuwangi',
+  lokasi: 'Banyuwangi, Pasuruan & Malang, Jawa Timur',
+  title: 'Kemitraan Industri & Magang Mahasiswa Universitas Poliwangi',
+  desc: 'Kolaborasi dan integrasi kurikulum magang terapan Gemilang Training bersama 8 mahasiswa Universitas Poliwangi. Berfokus pada pengembangan platform web modern, optimasi sistem, dan penerapan proyek industri nyata.',
+  tags: ['Kemitraan Universitas', 'Magang Mahasiswa', 'Informatika', 'Web Engineering', 'Project Industri'],
+};
+
+const allPortofolios = [
+  poliwangiCard,
+  ...portofolios.filter((item) => !JSON.stringify(item).toLowerCase().includes('yudharta')),
+];
+
+const formattedPortofolios = allPortofolios.map((item) => ({
   ...item,
   mitra: replaceSkariga(item.mitra),
   lokasi: replaceSkariga(item.lokasi),
@@ -39,38 +56,38 @@ const formattedPortofolios = portofolios.map((item) => ({
 
     <!-- Filter Buttons Interaktif -->
     <div class="flex flex-wrap justify-center gap-2 mb-12">
-      <button 
-        data-filter="all" 
+      <button
+        data-filter="all"
         class="filter-btn active-filter px-4 py-2 rounded-xl text-xs font-bold transition-all border border-tc-accent bg-tc-accent text-slate-950 cursor-pointer"
       >
         Semua Kategori
       </button>
-      <button 
-        data-filter="vokasi" 
+      <button
+        data-filter="vokasi"
         class="filter-btn px-4 py-2 rounded-xl text-xs font-medium transition-all border border-tc-border bg-tc-card text-tc-muted hover:text-white cursor-pointer"
       >
         Vokasi & Pelatihan
       </button>
-      <button 
-        data-filter="web-fintech" 
+      <button
+        data-filter="web-fintech"
         class="filter-btn px-4 py-2 rounded-xl text-xs font-medium transition-all border border-tc-border bg-tc-card text-tc-muted hover:text-white cursor-pointer"
       >
         Web & Fintech
       </button>
-      <button 
-        data-filter="edukasi-marketing" 
+      <button
+        data-filter="edukasi-marketing"
         class="filter-btn px-4 py-2 rounded-xl text-xs font-medium transition-all border border-tc-border bg-tc-card text-tc-muted hover:text-white cursor-pointer"
       >
         Edukasi & Digital Marketing
       </button>
-      <button 
-        data-filter="media" 
+      <button
+        data-filter="media"
         class="filter-btn px-4 py-2 rounded-xl text-xs font-medium transition-all border border-tc-border bg-tc-card text-tc-muted hover:text-white cursor-pointer"
       >
         Media Digital
       </button>
-      <button 
-        data-filter="branding" 
+      <button
+        data-filter="branding"
         class="filter-btn px-4 py-2 rounded-xl text-xs font-medium transition-all border border-tc-border bg-tc-card text-tc-muted hover:text-white cursor-pointer"
       >
         Branding & Merchandise
@@ -84,26 +101,23 @@ const formattedPortofolios = portofolios.map((item) => ({
         const waUrl = `https://wa.me/6281943431484?text=${encodeURIComponent(waMessage)}`;
 
         return (
-          <div 
+          <div
             class="portofolio-card bg-tc-card rounded-2xl border border-tc-border overflow-hidden hover:border-tc-accent transition-all duration-300 group flex flex-col justify-between shadow-xl"
             data-category={item.category}
           >
             <div>
               <!-- Header Image -->
               <a href={waUrl} target="_blank" rel="noopener noreferrer" class="block h-56 overflow-hidden relative border-b border-tc-border/60">
-                <img 
-                  src={item.img} 
-                  alt={item.title} 
+                <img
+                  src={item.img}
+                  alt={item.title}
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                 />
                 <span class="absolute top-3 left-3 bg-tc-bg/90 border border-tc-border text-tc-accent text-[11px] font-semibold px-3 py-1 rounded-full backdrop-blur-md">
                   {item.badge}
                 </span>
-                {item.featured && (
-                  <span class="absolute top-3 right-3 bg-emerald-500/90 text-slate-950 text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow">
-                    Unggulan
-                  </span>
-                )}
+
+                
               </a>
 
               <!-- Content Body -->
@@ -136,7 +150,7 @@ const formattedPortofolios = portofolios.map((item) => ({
 
             <!-- Direct Redirect to WhatsApp -->
             <div class="px-6 pb-6 pt-3 border-t border-tc-border/40">
-              <a 
+              <a
                 href={waUrl}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -158,10 +172,10 @@ const formattedPortofolios = portofolios.map((item) => ({
       <p class="text-tc-muted max-w-2xl mx-auto text-xs md:text-sm mb-8">
         Program Magang Informatika di Kota Malang membuka kesempatan bagi siswa SMK dan mahasiswa untuk menggarap proyek langsung bersama mentor industri.
       </p>
-      <a 
-        href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20mendaftar%20Program%20Magang." 
-        target="_blank" 
-        rel="noopener noreferrer" 
+      <a
+        href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20mendaftar%20Program%20Magang."
+        target="_blank"
+        rel="noopener noreferrer"
         class="bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-8 py-3.5 rounded-xl transition-all inline-block shadow-lg hover:scale-105 text-sm"
       >
         Daftar Sekarang &rarr;
