@@ -1,0 +1,468 @@
+---
+// src/pages/blog/jadwal-magang-hybrid-kuliah-praktik-industri-seimbang.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Jadwal Magang Hybrid agar Kuliah dan Praktik Seimbang";
+const pageDesc = "Atur jadwal magang hybrid agar kuliah dan praktik industri seimbang. Pelajari cara memetakan jadwal dan menjaga logbook, lalu konsultasikan lewat WhatsApp.";
+const publishDate = "2026-12-01";
+const publishIsoDate = "2026-12-01T08:00:00+07:00";
+const pageSlug = "/blog/jadwal-magang-hybrid-kuliah-praktik-industri-seimbang";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/Mengatur Jadwal Magang Hybrid Agar Kuliah dan Praktik Industri Tetap Seimbang-1.webp";
+const img2Path = "/assets/img/Mengatur Jadwal Magang Hybrid Agar Kuliah dan Praktik Industri Tetap Seimbang-2.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Ganendra Arya";
+const keywordsList = "jadwal magang hybrid mahasiswa, magang hybrid kuliah seimbang, logbook harian magang hybrid, tips atur jadwal magang dan kuliah, magang hybrid malang";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": pageTitle,
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah magang hybrid cocok untuk mahasiswa semester akhir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Magang hybrid dapat cocok bagi mahasiswa semester akhir yang masih mengerjakan tugas kampus, karena hari WFH memberi ruang fleksibel. Kecocokannya tetap bergantung pada jadwal dan ketentuan kampus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah jadwal hybrid bisa diubah di tengah program?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Perubahan jadwal sebaiknya dibicarakan dengan mentor dan admin Gemilang Training, serta disesuaikan dengan ketentuan kampus dan kebutuhan penyelesaian proyek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah mahasiswa tetap mengisi logbook pada hari WFH?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Logbook harian tetap diisi pada hari onsite maupun WFH agar catatan kemajuan lengkap dan dapat dipakai untuk penilaian serta kebutuhan konversi SKS."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Mahasiswa menyusun jadwal magang hybrid dan jadwal kuliah mingguan"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Mahasiswa menyusun jadwal magang hybrid dan jadwal kuliah mingguan" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Magang Hybrid" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Magang Hybrid</span>
+            <time datetime={publishIsoDate}>1 Desember 2026 • 08:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Mengatur Jadwal Magang Hybrid Agar Kuliah dan Praktik Industri Tetap Seimbang
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Jadwal magang hybrid yang seimbang disusun dengan memetakan jam kuliah, menentukan hari praktik onsite, dan menyisakan hari kerja dari rumah untuk tugas mandiri.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Mahasiswa menyusun jadwal magang hybrid dan jadwal kuliah mingguan" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Mahasiswa menyusun jadwal magang hybrid bersama jadwal kuliah mingguan agar tetap seimbang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#mengapa-jadwal-hybrid" class="hover:text-tc-accent transition-colors">1. Mengapa Jadwal Magang Hybrid Perlu Disusun Sejak Awal?</a></li>
+              <li><a href="#memetakan-jadwal" class="hover:text-tc-accent transition-colors">2. Bagaimana Cara Memetakan Jadwal Kuliah dan Magang?</a></li>
+              <li><a href="#komposisi-onsite-wfh" class="hover:text-tc-accent transition-colors">3. Berapa Hari Onsite dan WFH yang Ideal untuk Mahasiswa?</a></li>
+              <li><a href="#menjaga-logbook" class="hover:text-tc-accent transition-colors">4. Bagaimana Menjaga Konsistensi Logbook Harian dan Review Mingguan?</a></li>
+              <li><a href="#saat-bentrok" class="hover:text-tc-accent transition-colors">5. Apa yang Perlu Dilakukan Saat Jadwal Kuliah Bentrok dengan Praktik?</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">6. Kesalahan Umum dalam Mengatur Jadwal Magang Hybrid</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">7. FAQ Jadwal Magang Hybrid</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Magang hybrid menggabungkan hari onsite di kantor dengan hari WFH dalam satu minggu.</li>
+              <li>Jadwal kuliah menjadi dasar utama, lalu hari praktik disusun mengikuti jadwal tersebut.</li>
+              <li>Hari onsite cocok untuk diskusi dan konsultasi, sedangkan hari WFH cocok untuk tugas mandiri.</li>
+              <li>Logbook harian dan review mingguan menjaga ritme program tetap konsisten.</li>
+              <li>Bentrok jadwal sebaiknya disampaikan lebih awal kepada mentor dan dosen pembimbing.</li>
+            </ul>
+          </div>
+
+          <section id="mengapa-jadwal-hybrid" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Jadwal Magang Hybrid Perlu Disusun Sejak Awal?</h2>
+            <p>
+              Jadwal magang hybrid perlu disusun sejak awal karena pembagian hari yang jelas mencegah bentrok dengan kuliah dan menjaga target praktik tetap tercapai tepat waktu.
+            </p>
+            <p>
+              Pola kerja hybrid juga semakin diterima. Menurut survei Badan Kepegawaian Negara pada Maret 2025, sebagaimana dilaporkan IDN Times, 97,5 persen aparatur sipil negara yang disurvei setuju sistem kerja hybrid diterapkan. Angka ini berasal dari lingkungan pemerintahan, tetapi menunjukkan bahwa kombinasi kerja di kantor dan di rumah makin dianggap wajar.
+            </p>
+            <p>
+              Bagi mahasiswa, tantangannya berbeda. Mahasiswa harus membagi perhatian antara kelas, tugas kampus, dan praktik industri. Tanpa jadwal tertulis, salah satu bagian mudah terabaikan, biasanya pekerjaan magang yang tidak memiliki tenggat harian yang ketat.
+            </p>
+            <p>
+              Gemilang Training menyediakan skema hybrid sebagai salah satu pilihan di samping WFH dan onsite. Durasi program berkisar 3 sampai 6 bulan, sehingga penyusunan jadwal yang rapi sejak minggu pertama akan terasa manfaatnya sampai akhir program.
+            </p>
+          </section>
+
+          <section id="memetakan-jadwal" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Cara Memetakan Jadwal Kuliah dan Magang?</h2>
+            <p>
+              Cara memetakan jadwal adalah menuliskan seluruh jam kuliah, menandai hari kosong, lalu mengisinya dengan hari onsite dan WFH sesuai beban tugas magang.
+            </p>
+            <p>Berikut langkah yang dapat diikuti:</p>
+            <ol class="list-decimal pl-5 space-y-2">
+              <li>Tuliskan jadwal kuliah mingguan, termasuk praktikum dan kegiatan organisasi yang tidak bisa ditinggalkan.</li>
+              <li>Tandai hari atau blok waktu yang kosong sepanjang minggu.</li>
+              <li>Pilih hari onsite pada hari yang paling longgar dan mudah dijangkau dari kampus atau tempat tinggal.</li>
+              <li>Isi hari lainnya dengan sesi WFH untuk tugas mandiri.</li>
+              <li>Konsultasikan rancangan kepada admin dan mentor, lalu sesuaikan dengan masukan mereka.</li>
+              <li>Tinjau ulang jadwal setiap awal semester atau ketika jadwal kuliah berubah.</li>
+            </ol>
+            <p>
+              Catat juga tenggat tugas kampus, seperti ujian dan pengumpulan laporan. Dengan begitu, minggu padat dapat diantisipasi dan beban magang dapat dikurangi sementara melalui pembicaraan dengan mentor.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Mahasiswa mengisi logbook harian magang hybrid" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Mahasiswa mengisi logbook harian magang hybrid secara rutin setelah sesi kerja selesai.
+            </figcaption>
+          </figure>
+
+          <section id="komposisi-onsite-wfh" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Berapa Hari Onsite dan WFH yang Ideal untuk Mahasiswa?</h2>
+            <p>
+              Tidak ada angka baku untuk jumlah hari onsite dan WFH, sehingga komposisi ideal bergantung pada jadwal kuliah, jarak tempuh, dan jenis tugas magang.
+            </p>
+            <p>
+              Sebagai ilustrasi, bukan ketentuan program, mahasiswa dengan kelas padat di awal minggu dapat memakai hari yang longgar untuk onsite dan sisanya untuk WFH. Mahasiswa yang tinggal dekat Mojolangu dapat memilih lebih banyak hari onsite. Mahasiswa yang jaraknya jauh dapat memilih lebih banyak hari WFH.
+            </p>
+            <p>
+              Pertimbangkan pula jenis pekerjaan. Diskusi tim, pembahasan hasil, dan konsultasi dengan mentor lebih efektif dilakukan saat onsite. Pekerjaan yang butuh konsentrasi panjang, seperti menulis artikel atau menyusun kode, sering lebih nyaman dikerjakan saat WFH.
+            </p>
+            <p>
+              Pada akhirnya, komposisi yang baik adalah komposisi yang bisa dijalankan secara konsisten selama berbulan-bulan, bukan hanya pada minggu pertama.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/skema-fleksibel-magang-pkl-malang-wfh-hybrid-onsite" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA SKEMA MAGANG &amp; PKL</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Program Magang dan PKL Fleksibel di Malang: Pilih Skema WFH, Hybrid, atau Onsite &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="menjaga-logbook" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Menjaga Konsistensi Logbook Harian dan Review Mingguan?</h2>
+            <p>
+              Konsistensi dijaga dengan mengisi logbook harian di akhir sesi kerja, bukan menumpuknya, dan menyiapkan ringkasan singkat sebelum setiap review mingguan bersama mentor.
+            </p>
+            <p>
+              Mahasiswa peserta magang di Gemilang Training dibimbing dengan pendampingan logbook harian. Logbook ini penting karena menjadi dasar penilaian dan dapat mendukung konversi nilai SKS sesuai ketentuan kampus. Kebijakan konversi tiap kampus berbeda, sehingga konfirmasikan kepada dosen pembimbing atau bagian akademik.
+            </p>
+            <p>
+              Pada skema hybrid, risiko lupa mengisi logbook lebih tinggi karena rutinitas berpindah-pindah. Tetapkan kebiasaan sederhana: setelah selesai bekerja, baik di kantor maupun di rumah, tulis tiga hal, yaitu apa yang dikerjakan, hasilnya, dan kendalanya.
+            </p>
+            <p>
+              Sebelum review mingguan, kumpulkan catatan harian menjadi ringkasan satu paragraf dan daftar pertanyaan. Mentor praktisi lalu dapat memberi arahan yang tepat tanpa harus menggali informasi dari awal.
+            </p>
+          </section>
+
+          <section id="saat-bentrok" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa yang Perlu Dilakukan Saat Jadwal Kuliah Bentrok dengan Praktik?</h2>
+            <p>
+              Saat jadwal kuliah bentrok dengan praktik, segera beri tahu mentor dan admin, ajukan penggantian hari atau tugas, dan utamakan kewajiban akademik yang tidak dapat diganti.
+            </p>
+            <p>
+              Komunikasi lebih awal jauh lebih baik daripada memberi tahu menjelang hari H. Sampaikan jadwal yang berubah, hari pengganti yang bisa kamu tawarkan, dan pekerjaan yang tetap bisa diselesaikan dari rumah.
+            </p>
+            <p>
+              Hindari mengorbankan kuliah demi magang atau sebaliknya. Jika bentrok sering terjadi, itu tanda bahwa komposisi hari onsite dan WFH perlu disusun ulang. Diskusikan perubahan tersebut bersama mentor, dan bila perlu bersama dosen pembimbing agar sesuai ketentuan kampus.
+            </p>
+            <p>
+              Panduan <a href="/alur-pendaftaran" class="text-tc-accent hover:underline font-medium">alur pendaftaran magang di Gemilang Training</a> juga membantu kamu memahami proses administrasi, termasuk surat balasan yang dibutuhkan kampus.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Kesalahan Umum dalam Mengatur Jadwal Magang Hybrid</h2>
+            <p>
+              Kesalahan umum dalam mengatur jadwal magang hybrid adalah tidak menuliskan jadwal, menumpuk seluruh tugas di hari WFH, dan terlambat memberi tahu mentor saat kuliah berubah.
+            </p>
+            <p>Beberapa contoh lainnya:</p>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>Menjadwalkan hari onsite pada hari kuliah yang paling padat.</li>
+              <li>Menganggap hari WFH sebagai hari libur sehingga target mingguan tidak tercapai.</li>
+              <li>Mengisi logbook sekaligus di akhir minggu sehingga catatan menjadi kurang akurat.</li>
+              <li>Tidak menyisakan waktu cadangan menjelang ujian atau pengumpulan tugas kampus.</li>
+              <li>Memilih hybrid tanpa menghitung waktu tempuh dari kampus ke lokasi praktik.</li>
+            </ul>
+            <p>
+              Jika kamu masih memilih tempat praktik, <a href="/blog/tempat-magang-malang" class="text-tc-accent hover:underline font-medium">panduan memilih tempat magang di Malang</a> dapat membantu membandingkan pilihan sebelum memutuskan skema.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1 mt-4">
+              <p class="text-white font-semibold text-sm">Kesimpulan Pengaturan Jadwal Hybrid</p>
+              <p class="text-tc-muted text-xs italic">Jadwal magang hybrid yang seimbang dimulai dari jadwal kuliah, bukan dari keinginan sesaat. Tuliskan jam kuliah, pilih hari onsite yang paling longgar, isi sisanya dengan hari WFH, dan jaga logbook serta review mingguan tetap rutin.</p>
+            </blockquote>
+          </section>
+
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            GA
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis panduan manajemen jadwal magang hybrid, WFH, dan onsite untuk mahasiswa serta siswa SMK di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Ingin Konsultasi Jadwal Magang Hybrid yang Pas dengan Kuliahmu?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Untuk berkonsultasi tentang pendaftaran magang dengan skema hybrid, hubungi WhatsApp resmi Gemilang Training sekarang.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20pendaftaran%20dan%20pengaturan%20jadwal%20magang%20hybrid." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Magang Hybrid via WA</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Jadwal Magang Hybrid</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah magang hybrid cocok untuk mahasiswa semester akhir?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Magang hybrid dapat cocok bagi mahasiswa semester akhir yang masih mengerjakan tugas kampus, karena hari WFH memberi ruang fleksibel. Kecocokannya tetap bergantung pada jadwal dan ketentuan kampus.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah jadwal hybrid bisa diubah di tengah program?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Perubahan jadwal sebaiknya dibicarakan dengan mentor dan admin Gemilang Training, serta disesuaikan dengan ketentuan kampus dan kebutuhan penyelesaian proyek.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah mahasiswa tetap mengisi logbook pada hari WFH?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Ya. Logbook harian tetap diisi pada hari onsite maupun WFH agar catatan kemajuan lengkap dan dapat dipakai untuk penilaian serta kebutuhan konversi SKS.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Magang Skema Hybrid</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Gabungkan konsultasi tatap muka di Mojolangu dengan fokus tugas mandiri dari rumah, dilengkapi pendampingan logbook dan review mingguan.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20magang%20skema%20hybrid." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/Program Magang dan PKL Fleksibel di Malang_ Pilih Skema WFH, Hybrid, atau Onsite Sesuai Kebutuhan 2.webp" alt="Peserta magang dan PKL memilih skema WFH, hybrid, atau onsite di Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Skema Magang &amp; PKL • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/skema-fleksibel-magang-pkl-malang-wfh-hybrid-onsite">
+                    Program Magang dan PKL Fleksibel di Malang: WFH, Hybrid, atau Onsite
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/Pengalaman Magang Onsite di Mojolangu Malang_ Serunya Kolaborasi Tim Lintas Jurusan-1.webp" alt="Peserta magang onsite berdiskusi dalam tim lintas jurusan di Mojolangu Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Magang Onsite • 1 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/magang-onsite-mojolangu-malang-kolaborasi-tim-lintas-jurusan">
+                    Pengalaman Magang Onsite di Mojolangu Malang: Kolaborasi Tim Lintas Jurusan
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

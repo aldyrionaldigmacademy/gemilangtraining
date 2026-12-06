@@ -1,0 +1,474 @@
+---
+// src/pages/blog/praktik-aeo-schema-magang-konten-digital.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Praktik AEO dan Schema dalam Magang Konten Digital";
+const pageDesc = "Pahami praktik AEO dan schema markup dalam magang konten digital di Malang. Ajukan konsultasi program magang lewat WhatsApp dan mulai praktik.";
+const publishDate = "2026-12-01";
+const publishIsoDate = "2026-12-01T14:00:00+07:00";
+const pageSlug = "/blog/praktik-aeo-schema-magang-konten-digital";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const ogImageUrl = "https://infomagangmalang.web.id/assets/img/schema-magang-konten-bisnis-digital.webp";
+const secondImageUrl = "https://infomagangmalang.web.id/assets/img/schema-seo-aeo-geo-magang-bisnis-digital.webp";
+const authorName = "Sholikhatun Nikmah";
+const reviewerName = "Aldi Rionaldi Simanullang";
+const keywordsList = "AEO schema magang konten digital, answer engine optimization magang, schema markup json-ld artikel, faqpage schema magang, konten digital malang";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": pageTitle,
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": reviewerName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa itu AEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AEO adalah pendekatan menyusun konten agar jawabannya mudah diambil dan dikutip oleh mesin jawaban, termasuk sistem berbasis AI, dengan struktur yang ringkas dan jelas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah saya perlu bisa coding untuk memakai schema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak selalu. Banyak alat bantu dapat membuat kode schema, tetapi pemahaman tentang jenis dan isi schema tetap penting agar penerapannya tepat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah AEO akan menggantikan SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak. AEO melengkapi SEO. Konten tetap perlu mudah ditemukan, sekaligus mudah dipahami dan dikutip oleh mesin jawaban."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image="/assets/img/schema-magang-konten-bisnis-digital.webp"
+  imageAlt="Peserta magang menyusun kerangka artikel dengan jawaban singkat di awal bagian"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta magang menyusun kerangka artikel dengan jawaban singkat di awal bagian" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="AEO & Schema Markup" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">AEO &amp; Schema Markup</span>
+            <time datetime={publishIsoDate}>1 Desember 2026 • 14:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Mengenal Praktik AEO dan Schema dalam Program Magang Konten Digital Masa Kini
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            AEO schema dalam magang konten digital adalah cara menyusun konten dan data terstruktur agar mudah dipahami serta dikutip oleh mesin jawaban berbasis AI.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src="/assets/img/schema-magang-konten-bisnis-digital.webp" 
+            alt="Peserta magang menyusun kerangka artikel dengan jawaban singkat di awal bagian" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta magang menyusun kerangka artikel AEO dengan jawaban ringkas di awal bagian dan schema markup.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#apa-itu-aeo" class="hover:text-tc-accent transition-colors">1. Apa Itu AEO dan Bagaimana Bedanya dengan SEO Tradisional?</a></li>
+              <li><a href="#apa-itu-schema" class="hover:text-tc-accent transition-colors">2. Apa Itu Schema Markup dan Apa Gunanya?</a></li>
+              <li><a href="#jawaban-langsung" class="hover:text-tc-accent transition-colors">3. Bagaimana Menyusun Jawaban Langsung di Awal Artikel?</a></li>
+              <li><a href="#praktik-aeo-magang" class="hover:text-tc-accent transition-colors">4. Bagaimana Praktik AEO Dilakukan dalam Program Magang?</a></li>
+              <li><a href="#kesalahan-schema" class="hover:text-tc-accent transition-colors">5. Apa Kesalahan Umum dalam Penerapan Schema?</a></li>
+              <li><a href="#konten-tepercaya" class="hover:text-tc-accent transition-colors">6. Bagaimana Memastikan Konten Tetap Tepercaya?</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">7. FAQ Praktik AEO &amp; Schema</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>AEO berfokus pada jawaban yang singkat, jelas, dan berdiri sendiri, sehingga mudah diambil oleh mesin jawaban.</li>
+              <li>Schema markup membantu mesin pencari memahami jenis konten pada halaman, seperti artikel atau FAQ.</li>
+              <li>Schema tidak menjamin tampil di hasil pencarian, tetapi membantu pemahaman struktur konten.</li>
+              <li>Praktik AEO dan schema dipelajari bersama kebiasaan menulis yang akurat dan transparan.</li>
+            </ul>
+          </div>
+
+          <section id="apa-itu-aeo" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu AEO dan Bagaimana Bedanya dengan SEO Tradisional?</h2>
+            <p>
+              AEO atau Answer Engine Optimization berfokus pada penyusunan jawaban yang singkat, jelas, dan mudah diambil oleh mesin jawaban, sedangkan SEO tradisional lebih menekankan posisi halaman di daftar hasil pencarian.
+            </p>
+            <p>
+              Keduanya tidak saling meniadakan. Konten yang baik tetap perlu ditemukan di pencarian, lalu juga perlu mudah dipetik sebagai jawaban oleh sistem berbasis AI. Peserta magang belajar menggabungkan dua sudut pandang tersebut.
+            </p>
+            <p>
+              Bagi pemula, perbedaan paling mudah dipahami adalah tujuan akhir. SEO bertujuan membuat halaman terlihat, sedangkan AEO bertujuan membuat jawaban dari halaman tersebut mudah dipakai.
+            </p>
+          </section>
+
+          <section id="apa-itu-schema" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu Schema Markup dan Apa Gunanya?</h2>
+            <p>
+              Schema markup adalah kode data terstruktur yang memberi tahu mesin pencari jenis konten pada halaman, misalnya artikel, FAQ, atau informasi organisasi. Kode ini biasanya ditulis dalam format JSON-LD.
+            </p>
+            <p>
+              Gunanya adalah membantu mesin memahami hubungan antar bagian halaman. Misalnya, bagian tanya jawab dapat dikenali sebagai FAQ, sehingga struktur pertanyaan dan jawabannya lebih mudah diproses.
+            </p>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Jenis schema apa yang umum dipakai untuk artikel?</h3>
+              <p>
+                Jenis yang umum dipakai untuk artikel adalah Article, sedangkan bagian tanya jawab biasanya memakai FAQPage. Pemilihan jenis schema harus sesuai dengan isi halaman yang sebenarnya.
+              </p>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Apakah schema menjamin konten tampil di hasil pencarian?</h3>
+              <p>
+                Tidak. Schema membantu pemahaman, tetapi tampilan di hasil pencarian tetap bergantung pada banyak faktor, seperti kualitas konten, relevansi, dan kebijakan mesin pencari.
+              </p>
+            </div>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src="/assets/img/schema-seo-aeo-geo-magang-bisnis-digital.webp" 
+              alt="Smartphone menampilkan hasil pencarian kabur di meja kerja mahasiswa" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Evaluasi keterbacaan hasil pencarian dan struktur schema SEO, AEO, serta GEO saat magang.
+            </figcaption>
+          </figure>
+
+          <section id="jawaban-langsung" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Menyusun Jawaban Langsung di Awal Artikel?</h2>
+            <p>
+              Jawaban langsung di awal artikel berarti paragraf pertama menjawab pertanyaan utama dalam dua sampai tiga kalimat yang bisa dipahami tanpa membaca bagian lain.
+            </p>
+            <p>
+              Jawaban seperti ini membantu pembaca yang hanya ingin cepat tahu inti persoalan. Mesin jawaban juga cenderung mengambil bagian yang ringkas, jelas, dan tidak membutuhkan konteks tambahan.
+            </p>
+            <p>
+              Hindari pembukaan yang panjang dan berputar-putar sebelum menjawab. Pembukaan yang langsung ke inti membuat artikel lebih mudah dipindai dan lebih mudah dikutip.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/strategi-local-geo-landing-page-magang-bisnis-digital" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA STRATEGI LOCAL GEO</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Strategi Local GEO dan Landing Page Magang Bisnis Digital &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="praktik-aeo-magang" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Praktik AEO Dilakukan dalam Program Magang?</h2>
+            <p>
+              Dalam program magang, peserta mempraktikkan AEO dengan menulis ringkasan, bagian tanya jawab, dan heading berbentuk pertanyaan. Setelah itu, mereka memeriksa apakah setiap jawaban sudah berdiri sendiri tanpa bergantung pada bagian lain.
+            </p>
+            <p>
+              Peserta juga diajak menguji pertanyaan yang mungkin diketik oleh pengguna sungguhan. Latihan ini membuat tulisan terasa lebih alami dan sesuai dengan kebutuhan pembaca.
+            </p>
+            <p>
+              Setiap jawaban juga perlu dicek panjangnya. Jawaban yang terlalu singkat bisa kehilangan konteks, sedangkan jawaban yang terlalu panjang sulit dipetik. Dua sampai tiga kalimat di awal bagian biasanya cukup untuk menjawab inti pertanyaan, lalu penjelasan lengkap menyusul di bawahnya.
+            </p>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Mengapa heading berbentuk pertanyaan bisa membantu?</h3>
+              <p>
+                Heading berbentuk pertanyaan mencerminkan cara orang bertanya dalam kehidupan sehari-hari. Dengan begitu, pembaca dan mesin lebih mudah mencocokkan bagian artikel dengan kebutuhan informasi mereka.
+              </p>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Bagaimana Mentor Membimbing Latihan AEO?</h3>
+              <p>
+                Mentor biasanya meninjau setiap bagian artikel dengan pertanyaan sederhana: apakah jawaban ini bisa dipahami tanpa membaca bagian lain, dan apakah bahasanya sudah jelas bagi pembaca awam. Pertanyaan ini mendorong peserta untuk menulis dengan lebih disiplin.
+              </p>
+              <p>
+                Latihan dilanjutkan dengan membaca ulang hasil tulisan setelah beberapa hari. Cara ini membantu peserta menemukan kalimat yang masih ambigu atau terlalu panjang, sehingga revisi dapat dilakukan dengan lebih tenang.
+              </p>
+            </div>
+          </section>
+
+          <section id="kesalahan-schema" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Kesalahan Umum dalam Penerapan Schema?</h2>
+            <p>
+              Kesalahan umum mencakup menandai konten yang tidak terlihat oleh pembaca, mengisi data yang tidak akurat, dan memakai jenis schema yang tidak sesuai dengan isi halaman.
+            </p>
+            <p>
+              Kesalahan lain adalah menganggap schema sebagai pengganti konten berkualitas. Schema hanya memperjelas struktur, sedangkan nilai utama tetap berasal dari isi yang akurat dan bermanfaat.
+            </p>
+          </section>
+
+          <section id="konten-tepercaya" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Memastikan Konten Tetap Tepercaya?</h2>
+            <p>
+              Konten tepercaya memerlukan sumber yang jelas, informasi yang akurat, dan pembaruan tanggal secara berkala. Peserta magang belajar menuliskan batasan informasi dengan jujur, terutama untuk topik yang bergantung pada kondisi tertentu.
+            </p>
+            <p>
+              Penggunaan kata seperti umumnya, secara umum, atau tergantung kondisi membantu menjaga kejujuran tulisan ketika data spesifik belum tersedia.
+            </p>
+            <p>
+              Sumber yang baik juga perlu dicantumkan dengan rapi. Jika sebuah artikel merujuk pada panduan resmi, tautan ke sumber tersebut membantu pembaca memeriksa informasinya sendiri, dan membangun kepercayaan terhadap penulis maupun situs.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-2 mt-4">
+              <p class="text-white font-semibold text-sm">Kesimpulan Praktis</p>
+              <p class="text-tc-muted text-xs leading-relaxed">
+                AEO dan schema markup adalah bagian penting dari konten digital masa kini. Pembahasan ini melengkapi artikel <a href="/blog/program-pkl-magang-digital-marketing-malang" class="text-tc-accent hover:underline">Program PKL dan Magang Digital Marketing di Malang</a>, dasar optimasi pada <a href="/blog/belajar-seo-on-page-google-search-console-saat-magang" class="text-tc-accent hover:underline">Belajar SEO On-Page dan Google Search Console Saat Magang</a>, strategi lokal pada <a href="/blog/strategi-local-geo-landing-page-magang-bisnis-digital" class="text-tc-accent hover:underline">Strategi Local GEO dan Landing Page Magang Bisnis Digital</a>, serta alur siswa SMK di halaman <a href="/program/pkl-smk" class="text-tc-accent hover:underline">Program PKL Siswa SMK</a>.
+              </p>
+            </blockquote>
+          </section>
+
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            SN
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten edukasi karier digital dan panduan praktik Answer Engine Optimization (AEO) serta schema JSON-LD di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Mempraktikkan AEO &amp; Schema Markup Saat Magang?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Untuk berdiskusi tentang program magang atau PKL konten digital di Malang, silakan hubungi tim Gemilang Training melalui WhatsApp.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20magang%20atau%20PKL%20konten%20digital%20AEO%20dan%20Schema." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Program via WA (0819-4343-1484)</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Praktik AEO dan Schema Markup</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa itu AEO?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                AEO adalah pendekatan menyusun konten agar jawabannya mudah diambil dan dikutip oleh mesin jawaban, termasuk sistem berbasis AI, dengan struktur yang ringkas dan jelas.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah saya perlu bisa coding untuk memakai schema?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak selalu. Banyak alat bantu dapat membuat kode schema, tetapi pemahaman tentang jenis dan isi schema tetap penting agar penerapannya tepat.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah AEO akan menggantikan SEO?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak. AEO melengkapi SEO. Konten tetap perlu mudah ditemukan, sekaligus mudah dipahami dan dikutip oleh mesin jawaban.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Magang Konten Digital &amp; AEO</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Pelajari cara menyusun jawaban langsung, struktur FAQPage, dan JSON-LD schema pada proyek website nyata di Malang.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20magang%20konten%20digital." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/merancang-strategi-local-seo-magang.webp" alt="Laptop menampilkan halaman layanan usaha wisata di Batu dengan foto kegiatan outdoor" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Local GEO &amp; Landing Page • 1 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/strategi-local-geo-landing-page-magang-bisnis-digital">
+                    Strategi Local GEO dan Landing Page Magang Bisnis Digital
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/magang-digital-marketing-malang-siswa-membantu-siswa.webp" alt="Siswa SMK bekerja di laptop bersama mentor dalam sesi bimbingan magang digital marketing di Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Digital Marketing • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/program-pkl-magang-digital-marketing-malang">
+                    Program PKL dan Magang Digital Marketing di Malang
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

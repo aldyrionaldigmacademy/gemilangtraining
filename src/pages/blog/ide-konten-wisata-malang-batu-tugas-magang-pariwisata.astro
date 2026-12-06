@@ -1,0 +1,655 @@
+---
+// src/pages/blog/ide-konten-wisata-malang-batu-tugas-magang-pariwisata.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Ide Konten Wisata Malang dan Batu untuk Tugas Magang";
+const pageDesc = "Temukan 7 ide konten wisata Malang dan Batu yang banyak dicari wisatawan untuk tugas magang pariwisata. Lihat portofolio, lalu daftar magang sekarang!";
+const publishDate = "2026-11-30";
+const publishIsoDate = "2026-11-30T14:00:00+07:00";
+const pageSlug = "/blog/ide-konten-wisata-malang-batu-tugas-magang-pariwisata";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const ogImageUrl = "https://infomagangmalang.web.id/assets/img/Pembuatan-portofolio.webp";
+const secondImageUrl = "https://infomagangmalang.web.id/assets/img/Riset-keyword.webp";
+const authorName = "Yolanda Deva Apriliana Putri (YUL)";
+const keywordsList = "ide konten wisata Malang dan Batu, tugas magang pariwisata, ide konten promosi wisata Batu, strategi konten pariwisata Malang, magang mahasiswa pariwisata Malang, konten wisata yang banyak dicari wisatawan, rekomendasi aktivitas outbound kelompok di Batu, portofolio magang pariwisata, digital marketing wisata Malang Raya";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": pageTitle,
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "about": "Ide konten wisata Malang dan Batu untuk tugas magang pariwisata",
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": `${pageUrl}#itemlist`,
+      "name": "7 Ide Konten Wisata Malang dan Batu dengan Pencarian Tinggi",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 7,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Panduan Itinerary Hemat dan Rute Efisien" },
+        { "@type": "ListItem", "position": 2, "name": "Rekomendasi Aktivitas Outbound Kelompok dan Gathering di Batu" },
+        { "@type": "ListItem", "position": 3, "name": "Wisata Alam, Coban, dan Hidden Gem Malang Raya" },
+        { "@type": "ListItem", "position": 4, "name": "Wisata Kuliner Legendaris dan Oleh-Oleh Khas Malang dan Batu" },
+        { "@type": "ListItem", "position": 5, "name": "Info Praktis Harga Tiket Masuk, Jam Buka, dan Akses Jalan Terbaru" },
+        { "@type": "ListItem", "position": 6, "name": "Rekomendasi Penginapan, Villa Rombongan, dan Glamping View Pegunungan" },
+        { "@type": "ListItem", "position": 7, "name": "Konten Eduwisata dan Desa Wisata Berbasis Wirausaha Lokal" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa topik wisata Batu yang paling mudah dibuat untuk pemula?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Topik paling mudah untuk pemula adalah info praktis dan itinerary satu hari. Kedua topik memakai data yang bisa diverifikasi, seperti harga tiket, jam buka, dan rute, sehingga tidak bergantung pada kemampuan produksi visual tingkat lanjut. Mulailah dari satu destinasi, catat tanggal verifikasi data, lalu kembangkan menjadi video pendek dan carousel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah mahasiswa non-pariwisata boleh mengambil proyek konten wisata saat magang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Proyek konten wisata pada dasarnya terbuka bagi mahasiswa yang menekuni komunikasi, desain, bisnis digital, atau bidang terkait pemasaran. Kelayakan akhir mengikuti ketentuan program dan mitra. Mahasiswa dari jurusan lain dapat memastikan syaratnya melalui tim Info Magang Malang di halaman kontak sebelum mendaftar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana alur daftar magang pariwisata di Malang untuk mahasiswa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Alur pendaftaran magang jalur mahasiswa di Info Magang Malang dimulai dari mempelajari program pariwisata dan contoh portofolio peserta. Setelah itu, mahasiswa membuka halaman alur pendaftaran jalur mahasiswa, mengisi data sesuai petunjuk, lalu berkonsultasi dengan tim melalui halaman kontak bila membutuhkan penjelasan tambahan tentang jadwal dan proyek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Format konten apa yang paling cocok untuk promosi wisata Malang dan Batu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Format terbaik bergantung pada maksud pencarian. Artikel SEO cocok untuk itinerary dan info harga tiket yang dicari sebelum berangkat. Video pendek cocok untuk penemuan destinasi baru. Carousel cocok untuk info yang disimpan dan dibagikan. Portofolio yang kuat menampilkan ketiga format dari satu topik yang sama."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kapan waktu terbaik mempublikasikan konten wisata Malang dan Batu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Publikasikan konten empat sampai enam minggu sebelum libur sekolah, long weekend, dan libur Natal serta Tahun Baru. Pada libur Lebaran 2025, Kota Batu mencatat 778.235 kunjungan wisatawan, dan Disporapar Kota Malang melaporkan lonjakan kunjungan saat libur akhir tahun. Perbarui konten setiap musim agar data tetap akurat."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image="/assets/img/Pembuatan-portofolio.webp"
+  imageAlt="Ilustrasi ide konten wisata Malang dan Batu untuk tugas magang pariwisata mahasiswa"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Ilustrasi ide konten wisata Malang dan Batu untuk tugas magang pariwisata mahasiswa" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Pariwisata & Konten" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Konten Wisata</span>
+            <time datetime={publishIsoDate}>30 November 2026 • 14:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Ide Konten Wisata Malang dan Batu untuk Tugas Magang
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Ide konten wisata Malang dan Batu yang dicari wisatawan mencakup itinerary, outbound, wisata alam, kuliner, info tiket, penginapan, dan eduwisata, lalu diolah menjadi portofolio magang.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src="/assets/img/Pembuatan-portofolio.webp" 
+            alt="Ilustrasi ide konten wisata Malang dan Batu untuk tugas magang pariwisata mahasiswa" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Contoh portofolio magang pariwisata hasil pengembangan ide konten wisata Malang dan Batu.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#riset-minat" class="hover:text-tc-accent transition-colors">1. Mengapa Riset Minat Wisatawan Penting untuk Tugas Magang Pariwisata?</a></li>
+              <li><a href="#tujuh-ide-konten" class="hover:text-tc-accent transition-colors">2. 7 Ide Konten Wisata Malang dan Batu dengan Pencarian Tinggi</a></li>
+              <li><a href="#mengolah-portofolio" class="hover:text-tc-accent transition-colors">3. Cara Mengolah Ide Konten Menjadi Tugas Magang dan Portofolio Bernilai Tinggi</a></li>
+              <li><a href="#produksi-mitra" class="hover:text-tc-accent transition-colors">4. Belajar Produksi Konten Pariwisata Langsung Bersama Mitra Industri</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">5. FAQ Ide Konten Wisata Malang dan Batu</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <p>
+            Ide konten wisata Malang dan Batu yang bernilai tinggi lahir dari pertanyaan nyata wisatawan, bukan dari estetika semata. Kota Batu mencatat 9.794.603 kunjungan wisatawan sepanjang 2025 menurut data final Dinas Pariwisata Kota Batu, sedangkan Kota Malang mencatat sekitar 3,4 juta kunjungan menurut Disporapar Kota Malang. Panduan dari Info Magang Malang ini memetakan tujuh ide konten yang dicari wisatawan dan cara mengolahnya menjadi tugas magang pariwisata yang layak masuk portofolio.
+          </p>
+
+          <section id="riset-minat" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Riset Minat Wisatawan Penting untuk Tugas Magang Pariwisata?</h2>
+            <p>
+              Riset minat wisatawan memastikan konten menjawab pertanyaan yang benar-benar dicari, sehingga tugas magang pariwisata menghasilkan trafik, interaksi, dan portofolio yang bisa diukur secara objektif.
+            </p>
+            <p>
+              Permintaan informasi wisata di Malang Raya terbukti besar dan terukur. Dinas Pariwisata Kota Batu mencatat 10.116.570 kunjungan pada 2023 dan 11.005.189 kunjungan pada 2024. Pada 2025, data final dinas yang sama menunjukkan 9.794.603 kunjungan, terdiri atas 9.755.241 wisatawan nusantara dan 38.362 wisatawan mancanegara. Kepala Disparta Kota Batu mengaitkan sebagian penurunan angka dengan berkurangnya titik sampling perhitungan, sehingga perbandingan antartahun perlu dibaca hati-hati.
+            </p>
+            <p>
+              Kota Malang bergerak ke arah berbeda. Disporapar Kota Malang mencatat realisasi 3,1 juta kunjungan pada 2024 dan sekitar 3,4 juta pada 2025, atau 103 persen dari target 3,3 juta. Menurut Disporapar Kota Malang pada November 2025, wisatawan rata-rata hanya tinggal satu sampai dua hari. Durasi singkat itu menjelaskan mengapa itinerary ringkas dan info praktis selalu dicari, dan inilah dasar strategi konten pariwisata Malang yang efektif.
+            </p>
+
+            <div class="space-y-3 pt-1">
+              <h3 class="text-lg font-bold text-white">Perbedaan Konten Wisata Sekadar Estetik dan Konten yang Dicari Wisatawan</h3>
+              <p>
+                Konten estetik menampilkan suasana destinasi, sedangkan konten wisata yang banyak dicari wisatawan membantu keputusan berangkat melalui harga, rute, durasi, jam buka, dan tips praktis.
+              </p>
+
+              <div class="overflow-x-auto rounded-2xl border border-tc-border">
+                <table class="w-full text-left border-collapse text-xs md:text-sm" aria-label="Perbedaan konten wisata sekadar estetik dan konten yang dicari wisatawan">
+                  <thead>
+                    <tr class="bg-tc-bg text-white border-b border-tc-border">
+                      <th class="p-3 font-bold">Aspek</th>
+                      <th class="p-3 font-bold">Konten sekadar estetik</th>
+                      <th class="p-3 font-bold">Konten yang dicari wisatawan</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-tc-border/60">
+                    <tr>
+                      <td class="p-3 font-semibold text-white">Tujuan</td>
+                      <td class="p-3">Menampilkan suasana</td>
+                      <td class="p-3">Membantu wisatawan memutuskan dan merencanakan</td>
+                    </tr>
+                    <tr>
+                      <td class="p-3 font-semibold text-white">Isi utama</td>
+                      <td class="p-3">Foto dan video atmosfer</td>
+                      <td class="p-3">Harga tiket, rute, durasi, jam buka, tips</td>
+                    </tr>
+                    <tr>
+                      <td class="p-3 font-semibold text-white">Kata kunci</td>
+                      <td class="p-3">Tidak dirancang</td>
+                      <td class="p-3">Dipetakan dari pencarian nyata</td>
+                    </tr>
+                    <tr>
+                      <td class="p-3 font-semibold text-white">Contoh judul</td>
+                      <td class="p-3">Senja syahdu di Batu</td>
+                      <td class="p-3">Itinerary Batu 2 hari 1 malam untuk keluarga</td>
+                    </tr>
+                    <tr>
+                      <td class="p-3 font-semibold text-white">Ukuran hasil</td>
+                      <td class="p-3">Jumlah suka</td>
+                      <td class="p-3">Klik, simpan, bagikan, pertanyaan masuk</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Peluang Malang Raya sebagai Laboratorium Konten Pariwisata</h3>
+              <p>
+                Malang Raya menyediakan tiga kondisi ideal untuk belajar konten pariwisata, yaitu destinasi beragam, data kunjungan publik, dan lonjakan musiman yang jelas. Kampung Kayutangan Heritage di Kota Malang dikunjungi 733.393 wisatawan pada 2024 menurut Disporapar Kota Malang. Pada libur Lebaran 2025, Pemkot Batu mencatat 778.235 kunjungan, dengan Alun-Alun Kota Batu sebagai tujuan utama sebanyak 400.042 kunjungan. Desa Wisata Sidomulyo menempati urutan kedua dengan 78.256 kunjungan, dan Disporapar Kota Malang melaporkan lonjakan kunjungan saat libur Natal dan Tahun Baru. Mahasiswa dapat memverifikasi pola musiman tersebut melalui Google Trends sebelum menentukan jadwal publikasi.
+              </p>
+            </div>
+          </section>
+
+          <section id="tujuh-ide-konten" class="space-y-5">
+            <h2 class="text-xl md:text-2xl font-bold text-white">7 Ide Konten Wisata Malang dan Batu dengan Pencarian Tinggi</h2>
+            <p>
+              Tujuh ide konten wisata Malang dan Batu dengan pencarian tinggi adalah itinerary, outbound kelompok, wisata alam, kuliner, info tiket, penginapan rombongan, dan eduwisata desa wisata. Tabel berikut merangkum ketujuh ide berdasarkan maksud pencarian dan format terbaik. Pemetaan ini adalah analisis penulis atas pola kebutuhan wisatawan sebelum berangkat, bukan hasil survei.
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border">
+              <table class="w-full text-left border-collapse text-xs md:text-sm" aria-label="Peta tujuh ide konten wisata Malang dan Batu berdasarkan maksud pencarian wisatawan">
+                <thead>
+                  <tr class="bg-tc-bg text-white border-b border-tc-border">
+                    <th class="p-3 font-bold">Ide konten</th>
+                    <th class="p-3 font-bold">Maksud pencarian</th>
+                    <th class="p-3 font-bold">Format utama</th>
+                    <th class="p-3 font-bold">Keluaran portofolio</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Itinerary hemat dan rute efisien</td>
+                    <td class="p-3">Merencanakan perjalanan</td>
+                    <td class="p-3">Artikel SEO, carousel</td>
+                    <td class="p-3">Paket itinerary tiga durasi</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Outbound kelompok dan gathering</td>
+                    <td class="p-3">Membandingkan penyedia</td>
+                    <td class="p-3">Artikel SEO, video pendek</td>
+                    <td class="p-3">Studi kasus mitra industri</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Wisata alam, coban, hidden gem</td>
+                    <td class="p-3">Menemukan destinasi baru</td>
+                    <td class="p-3">Reels, TikTok</td>
+                    <td class="p-3">Seri video destinasi</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Kuliner legendaris dan oleh-oleh</td>
+                    <td class="p-3">Memilih tempat makan</td>
+                    <td class="p-3">Carousel, video pendek</td>
+                    <td class="p-3">Peta kuliner per kawasan</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">HTM, jam buka, akses jalan</td>
+                    <td class="p-3">Memastikan biaya dan akses</td>
+                    <td class="p-3">Artikel SEO, carousel</td>
+                    <td class="p-3">Tabel info praktis berdata</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Penginapan, villa, glamping</td>
+                    <td class="p-3">Memesan akomodasi rombongan</td>
+                    <td class="p-3">Artikel SEO, carousel</td>
+                    <td class="p-3">Panduan memilih penginapan</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Eduwisata dan desa wisata</td>
+                    <td class="p-3">Mencari kegiatan edukatif</td>
+                    <td class="p-3">Video profil, artikel</td>
+                    <td class="p-3">Profil wirausaha lokal</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">1. Panduan Itinerary Hemat dan Rute Efisien (1 Hari hingga 3 Hari 2 Malam)</h3>
+              <p>
+                Wisatawan Kota Malang rata-rata tinggal satu sampai dua hari, sehingga itinerary dengan rute efisien menjawab kebutuhan paling mendesak. Buat tiga versi, yaitu satu hari, dua hari satu malam, dan tiga hari dua malam, lengkap dengan estimasi biaya, jarak antartitik, dan jam terbaik berkunjung. Sertakan variasi untuk keluarga, pasangan, dan rombongan kampus. Format carousel dan artikel SEO cocok karena itinerary lazim disimpan untuk dibuka kembali saat perjalanan.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">2. Rekomendasi Aktivitas Outbound Kelompok dan Gathering di Batu</h3>
+              <p>
+                Pencarian rekomendasi aktivitas outbound kelompok di Batu bernuansa komersial, karena instansi, kampus, dan komunitas membandingkan penyedia sebelum memesan. Topik ini tergolong ide konten promosi wisata Batu yang dekat dengan keputusan pemesanan. Batu Outbound, penyedia aktivitas outbound kelompok di Kota Batu, dapat menjadi studi kasus konten untuk panduan memilih permainan, durasi, dan fasilitas sesuai tujuan kelompok. Peserta magang di Info Magang Malang berkesempatan menggarap proyek konten nyata bersama mitra industri wisata seperti ini, sehingga hasil kerja langsung memiliki konteks bisnis.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">3. Wisata Alam, Coban, dan Hidden Gem Malang Raya</h3>
+              <p>
+                Konten wisata alam menarik wisatawan yang mencari destinasi baru di luar rute umum. Fokuskan tulisan pada hal yang menentukan keputusan, yaitu kondisi akses jalan, estimasi waktu tempuh, jam terbaik berkunjung, perlengkapan, dan batas keselamatan. Format Reels dan TikTok efektif untuk menunjukkan suasana, sedangkan artikel SEO melengkapinya dengan detail rute dan biaya. Sebutkan tanggal kunjungan agar pembaca menilai kesegaran informasi.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">4. Wisata Kuliner Legendaris dan Oleh-Oleh Khas Malang dan Batu</h3>
+              <p>
+                Kuliner dan oleh-oleh adalah kategori yang hampir selalu dicari pada setiap perjalanan. Susun peta kuliner per kawasan dengan rentang harga, jam ramai, dan metode pembayaran. Pisahkan kuliner legendaris, jajanan kekinian, dan oleh-oleh khas seperti keripik buah dari Batu. Carousel dan video pendek memudahkan wisatawan menyimpan daftar, sedangkan artikel SEO menangkap pencarian dengan nama tempat.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">5. Info Praktis Harga Tiket Masuk, Jam Buka, dan Akses Jalan Terbaru</h3>
+              <p>
+                Informasi harga tiket masuk (HTM), jam buka, dan akses jalan adalah konten paling fungsional karena wisatawan mencarinya tepat sebelum berangkat. Susun dalam tabel berisi nama destinasi, HTM hari kerja dan akhir pekan, jam buka, biaya parkir, kondisi akses, dan kolom tanggal verifikasi. Ambil data dari kanal resmi pengelola dan dinas pariwisata, lalu perbarui setiap musim libur karena tarif dan jam operasional dapat berubah.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">6. Rekomendasi Penginapan, Villa Rombongan, dan Glamping View Pegunungan</h3>
+              <p>
+                Akomodasi merupakan kategori besar di Kota Batu. Disparta Kota Batu mencatat 2.475.544 kunjungan akomodasi pada 2024 dari total 11.005.189 kunjungan wisatawan. Konten yang dicari memuat kapasitas kamar, fasilitas rombongan, jarak ke destinasi utama, kebijakan check-in, dan kisaran harga. Panduan membandingkan villa rombongan dan glamping view pegunungan membantu pencari yang berada pada tahap membandingkan opsi.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">7. Konten Eduwisata dan Desa Wisata Berbasis Wirausaha Lokal</h3>
+              <p>
+                Eduwisata dan desa wisata menawarkan sudut cerita yang jarang digarap, yaitu kisah wirausaha lokal. Desa Wisata Sidomulyo di Kota Batu mencatat 78.256 kunjungan pada libur Lebaran 2025, bukti bahwa wisata berbasis desa memiliki pasar. Wawancarai pengelola, dokumentasikan kegiatan edukatif untuk keluarga dan sekolah, lalu ubah menjadi video profil dan artikel. Konten semacam ini menunjukkan kemampuan riset dan bercerita sekaligus.
+              </p>
+            </div>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src="/assets/img/Riset-keyword.webp" 
+              alt="Riset keyword Google Trends untuk ide konten wisata Malang dan Batu" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Riset keyword Google Trends dan pencarian wisatawan untuk ide konten wisata Malang dan Batu.
+            </figcaption>
+          </figure>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/magang-entrepreneur-bisnis-pariwisata-branding-destinasi" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA BISNIS PARIWISATA</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Magang Entrepreneur Bisnis Pariwisata di Malang Raya &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="mengolah-portofolio" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Cara Mengolah Ide Konten Menjadi Tugas Magang dan Portofolio Bernilai Tinggi</h2>
+            <p>
+              Ubah ide konten menjadi portofolio dengan tiga langkah, yaitu memilih format sesuai maksud pencarian, memvalidasi kata kunci dari data nyata, dan menyisipkan nilai komersial. Kerangka kerja Rumus 3K membantu menilai kelayakan setiap ide. Konten harus memenuhi Kebutuhan wisatawan yang terbukti dicari, membantu Keputusan yang akan diambil wisatawan, dan mengarah pada Konversi bisnis seperti pemesanan, pertanyaan, atau kunjungan. Ide yang gagal memenuhi salah satu unsur sebaiknya diperbaiki sebelum diproduksi. Pendekatan ini sekaligus menjadi dasar digital marketing wisata Malang Raya yang dapat dipresentasikan saat sidang magang.
+            </p>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">Menentukan Format Konten Artikel SEO, Reels dan TikTok, serta Carousel Edukatif</h3>
+              <p>Pilih artikel SEO untuk pencarian terencana, Reels atau TikTok untuk penemuan destinasi, dan carousel edukatif untuk informasi yang ingin disimpan dan dibagikan wisatawan.</p>
+              <ul class="list-disc pl-5 space-y-1.5">
+                <li><strong>Artikel SEO</strong> menangkap pencarian terencana seperti itinerary, HTM, dan penginapan.</li>
+                <li><strong>Reels dan TikTok</strong> memperkenalkan destinasi baru kepada audiens yang belum memiliki tujuan.</li>
+                <li><strong>Carousel edukatif</strong> merangkum daftar, tabel harga, dan rute yang mudah disimpan.</li>
+              </ul>
+              <p>Satu topik tiga format menghasilkan portofolio yang menunjukkan kemampuan lintas platform.</p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">Teknik Riset Keyword Sederhana untuk Mahasiswa Pariwisata</h3>
+              <p>Riset keyword sederhana untuk mahasiswa pariwisata memakai saran pencarian Google, kolom People Also Ask, Google Trends, dan kolom pencarian TikTok tanpa perangkat berbayar.</p>
+              <ul class="list-disc pl-5 space-y-1.5">
+                <li><strong>Saran pencarian Google.</strong> Ketik topik, misalnya nama destinasi, lalu catat frasa yang muncul otomatis.</li>
+                <li><strong>People Also Ask.</strong> Catat pertanyaan terkait sebagai kandidat judul dan sub-judul.</li>
+                <li><strong>Google Trends.</strong> Bandingkan dua sampai empat topik pada wilayah Jawa Timur dengan rentang lima tahun untuk melihat pola musiman.</li>
+                <li><strong>TikTok dan Instagram.</strong> Ulangi pencarian di kolom pencarian dua platform tersebut untuk menemukan bahasa wisatawan.</li>
+              </ul>
+              <p>Simpan hasilnya dalam tabel berisi kata kunci, maksud pencarian, dan format konten. Tabel ini menjadi bukti proses riset dalam portofolio magang pariwisata.</p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">Menyisipkan Nilai Komersial Tanpa Terasa Memaksa</h3>
+              <p>
+                Nilai komersial yang natural muncul sebagai solusi di akhir konten edukatif, memakai studi kasus nyata, dan tidak membuat klaim yang tidak dapat dibuktikan. Pedoman praktis penulis adalah memberi porsi terbesar pada edukasi, lalu menempatkan rekomendasi produk atau layanan sebagai langkah lanjutan yang relevan. Contohnya, panduan gathering di Batu ditutup dengan perbandingan penyedia outbound, bukan dengan iklan langsung. Hindari superlatif tanpa data dan sebutkan alasan konkret setiap rekomendasi. Cara ini menjaga kepercayaan pembaca dan melatih kemampuan menulis konten pemasaran yang etis.
+              </p>
+            </div>
+          </section>
+
+          <section id="produksi-mitra" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Belajar Produksi Konten Pariwisata Langsung Bersama Mitra Industri</h2>
+            <p>
+              Program magang pariwisata di Info Magang Malang memberi mahasiswa kesempatan memproduksi konten wisata nyata bersama mitra industri dan menyimpan hasilnya sebagai portofolio profesional.
+            </p>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">Gambaran Proyek Nyata di Program Magang Pariwisata Malang</h3>
+              <p>
+                Proyek konten nyata pada program magang mahasiswa pariwisata Malang mengikuti alur kerja industri, yaitu menerima brief dari mitra, melakukan riset kata kunci, memproduksi artikel, video pendek, dan carousel, mempublikasikan, lalu mengevaluasi hasil. Alur ini mengubah tugas kuliah menjadi pengalaman kerja yang dapat ditunjukkan kepada calon pemberi kerja. Mahasiswa yang ingin mengetahui cakupan lengkap dapat membuka halaman <a href="/program/pariwisata" class="text-tc-accent hover:underline font-medium">magang mahasiswa pariwisata di Malang</a> dan <a href="/program" class="text-tc-accent hover:underline font-medium">daftar program magang di Malang</a> dari Info Magang Malang.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-white">Langkah Pendaftaran dan Melihat Contoh Portofolio Peserta Magang</h3>
+              <p>Mahasiswa dapat mendaftar magang dengan melihat contoh portofolio, mempelajari program, mengikuti alur pendaftaran jalur mahasiswa, dan berkonsultasi melalui halaman kontak Info Magang Malang.</p>
+              <ol class="list-decimal pl-5 space-y-1.5">
+                <li>Lihat <a href="/portofolio" class="text-tc-accent hover:underline font-medium">contoh portofolio karya peserta magang</a> untuk menilai standar hasil kerja.</li>
+                <li>Pelajari kurikulum pada halaman <a href="/program/pariwisata" class="text-tc-accent hover:underline font-medium">program magang Pariwisata</a>.</li>
+                <li>Ikuti <a href="/alur-pendaftaran" class="text-tc-accent hover:underline font-medium">alur pendaftaran magang jalur mahasiswa</a> sesuai petunjuk.</li>
+                <li>Siswa SMK dapat membuka <a href="/program/pkl-smk" class="text-tc-accent hover:underline font-medium">jalur pendaftaran PKL SMK</a> sebagai referensi tambahan.</li>
+                <li>Tanyakan kebutuhan khusus melalui konsultasi program magang lewat <a href="/kontak" class="text-tc-accent hover:underline font-medium">halaman kontak Info Magang Malang</a>.</li>
+              </ol>
+            </div>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-2 mt-4">
+              <p class="text-white font-semibold text-sm">Kesimpulan &amp; Sumber Data</p>
+              <p class="text-tc-muted text-xs leading-relaxed">
+                Ide konten wisata Malang dan Batu yang berbasis kebutuhan wisatawan menghasilkan portofolio terukur, dan Info Magang Malang menyediakan jalur praktik industri untuk mewujudkannya. Alamat Info Magang Malang berada di Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru, Kota Malang, Jawa Timur 65141.
+              </p>
+              <p class="text-tc-muted/80 text-[11px] leading-relaxed">
+                Sumber data: Dinas Pariwisata Kota Batu (data final kunjungan wisatawan 2025 &amp; data 2023–2024, Malang Post; rekapitulasi libur Lebaran 2025, ANTARA; penjelasan titik sampling, detikJatim); Disporapar Kota Malang (realisasi 2024–2025 &amp; data Kayutangan Heritage, ANTARA/detikJatim/Malang Post/JatimTIMES 2025).
+              </p>
+            </blockquote>
+          </section>
+
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            YP
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim editorial menyusun panduan magang dan konten pariwisata berbasis data kunjungan resmi dan praktik industri di Malang Raya bersama mitra wisata nyata.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Memproduksi Konten Wisata Malang &amp; Batu Jadi Portofolio?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Buka contoh portofolio karya peserta magang, pelajari program di Malang, lalu hubungi tim melalui WhatsApp lewat halaman kontak Info Magang Malang.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20konsultasi%20program%20magang%20konten%20wisata%20Malang%20dan%20Batu." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Program Magang via WA</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">Pertanyaan yang Sering Diajukan tentang Ide Konten Wisata Malang dan Batu</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa topik wisata Batu yang paling mudah dibuat untuk pemula?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Topik paling mudah untuk pemula adalah info praktis dan itinerary satu hari. Kedua topik memakai data yang bisa diverifikasi, seperti harga tiket, jam buka, dan rute, sehingga tidak bergantung pada kemampuan produksi visual tingkat lanjut. Mulailah dari satu destinasi, catat tanggal verifikasi data, lalu kembangkan menjadi video pendek dan carousel.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah mahasiswa non-pariwisata boleh mengambil proyek konten wisata saat magang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Proyek konten wisata pada dasarnya terbuka bagi mahasiswa yang menekuni komunikasi, desain, bisnis digital, atau bidang terkait pemasaran. Kelayakan akhir mengikuti ketentuan program dan mitra. Mahasiswa dari jurusan lain dapat memastikan syaratnya melalui tim Info Magang Malang di halaman kontak sebelum mendaftar.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana alur daftar magang pariwisata di Malang untuk mahasiswa?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Alur pendaftaran magang jalur mahasiswa di Info Magang Malang dimulai dari mempelajari program pariwisata dan contoh portofolio peserta. Setelah itu, mahasiswa membuka halaman alur pendaftaran jalur mahasiswa, mengisi data sesuai petunjuk, lalu berkonsultasi dengan tim melalui halaman kontak bila membutuhkan penjelasan tambahan tentang jadwal dan proyek.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Format konten apa yang paling cocok untuk promosi wisata Malang dan Batu?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Format terbaik bergantung pada maksud pencarian. Artikel SEO cocok untuk itinerary dan info harga tiket yang dicari sebelum berangkat. Video pendek cocok untuk penemuan destinasi baru. Carousel cocok untuk info yang disimpan dan dibagikan. Portofolio yang kuat menampilkan ketiga format dari satu topik yang sama.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Kapan waktu terbaik mempublikasikan konten wisata Malang dan Batu?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Publikasikan konten empat sampai enam minggu sebelum libur sekolah, long weekend, dan libur Natal serta Tahun Baru. Pada libur Lebaran 2025, Kota Batu mencatat 778.235 kunjungan wisatawan, dan Disporapar Kota Malang melaporkan lonjakan kunjungan saat libur akhir tahun. Perbarui konten setiap musim agar data tetap akurat.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Konten &amp; Pemasaran Wisata</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Belajar riset keyword wisata, Rumus 3K, dan produksi portofolio artikel SEO, Reels, serta carousel bersama mitra industri Malang.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20magang%20konten%20wisata." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/Praktik-lapangan-magang-entrepreneur.webp" alt="Praktik lapangan magang entrepreneur bisnis pariwisata" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Bisnis Pariwisata • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/magang-entrepreneur-bisnis-pariwisata-branding-destinasi">
+                    Magang Entrepreneur Bisnis Pariwisata di Malang Raya
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/magang-pariwisata-malang-kunjungan-lokasi-wisata-1.webp" alt="Peserta kunjungan lapangan untuk konten destinasi wisata" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Pariwisata & Lapangan • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/magang-pariwisata-malang-kunjungan-lokasi-wisata">
+                    Magang Pariwisata di Malang, Mengenal Kegiatan Kunjungan Lokasi Wisata
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

@@ -12,8 +12,140 @@ const ogImageUrl = "https://infomagangmalang.web.id/assets/img/tempat-magang-mal
 // Database Artikel Blog Terstruktur (Terurut Terbaru ke Terlama)
 const articles = [
   {
+    slug: "praktik-aeo-schema-magang-konten-digital",
+    category: "AEO & Schema Markup",
+    tag: "AEO & JSON-LD",
+    cluster: "SEO & Konten",
+    title: "Mengenal Praktik AEO dan Schema dalam Program Magang Konten Digital Masa Kini",
+    desc: "Pahami praktik AEO dan schema markup dalam magang konten digital di Malang. Ajukan konsultasi program magang lewat WhatsApp dan mulai praktik.",
+    date: "1 Des 2026 • 14:00 WIB",
+    img: "/assets/img/schema-magang-konten-bisnis-digital.webp",
+    alt: "Peserta magang menyusun kerangka artikel dengan jawaban singkat di awal bagian"
+  },
+  {
+    slug: "strategi-local-geo-landing-page-magang-bisnis-digital",
+    category: "Local GEO & Landing Page",
+    tag: "Local GEO & Konversi",
+    cluster: "SEO & Konten",
+    title: "Magang Bisnis Digital dan Pemasaran Strategi Optimasi Local GEO dan Landing Page Konversi",
+    desc: "Pelajari strategi local GEO dan landing page konversi dalam magang bisnis digital di Malang. Hubungi tim kami lewat WhatsApp untuk info pendaftaran.",
+    date: "1 Des 2026 • 12:00 WIB",
+    img: "/assets/img/merancang-strategi-local-seo-magang.webp",
+    alt: "Laptop menampilkan halaman layanan usaha wisata di Batu dengan foto kegiatan outdoor"
+  },
+  {
+    slug: "magang-onsite-mojolangu-malang-kolaborasi-tim-lintas-jurusan",
+    category: "Magang Onsite",
+    tag: "Kolaborasi Lintas Jurusan",
+    cluster: "Tempat Magang Malang",
+    title: "Pengalaman Magang Onsite di Mojolangu Malang: Serunya Kolaborasi Tim Lintas Jurusan",
+    desc: "Seperti apa magang onsite di Mojolangu Malang? Kenali alur kerja, kolaborasi tim lintas jurusan, dan persiapan awal, lalu tanyakan pendaftarannya lewat WhatsApp.",
+    date: "1 Des 2026 • 10:00 WIB",
+    img: "/assets/img/Pengalaman Magang Onsite di Mojolangu Malang_ Serunya Kolaborasi Tim Lintas Jurusan-1.webp",
+    alt: "Peserta magang onsite berdiskusi dalam tim lintas jurusan di Mojolangu Malang"
+  },
+  {
+    slug: "jadwal-magang-hybrid-kuliah-praktik-industri-seimbang",
+    category: "Magang Hybrid",
+    tag: "Jadwal Hybrid & Logbook",
+    cluster: "Tempat Magang Malang",
+    title: "Mengatur Jadwal Magang Hybrid Agar Kuliah dan Praktik Industri Tetap Seimbang",
+    desc: "Atur jadwal magang hybrid agar kuliah dan praktik industri seimbang. Pelajari cara memetakan jadwal dan menjaga logbook, lalu konsultasikan lewat WhatsApp.",
+    date: "1 Des 2026 • 08:00 WIB",
+    img: "/assets/img/Mengatur Jadwal Magang Hybrid Agar Kuliah dan Praktik Industri Tetap Seimbang-1.webp",
+    alt: "Mahasiswa menyusun jadwal magang hybrid dan jadwal kuliah mingguan"
+  },
+  {
+    slug: "magang-wfh-dari-luar-kota-malang-review-mingguan-mentor",
+    category: "Skema WFH",
+    tag: "Magang WFH",
+    cluster: "Tempat Magang Malang",
+    title: "Magang WFH dari Luar Kota Malang Tetap Produktif dengan Review Mingguan Mentor Praktisi",
+    desc: "Tinggal di luar Malang tetap bisa magang produktif. Pelajari alur WFH, review mingguan mentor, dan tips mengatur waktu, lalu konsultasikan lewat WhatsApp.",
+    date: "30 Nov 2026 • 16:00 WIB",
+    img: "/assets/img/Magang WFH dari Luar Kota Malang Tetap Produktif dengan Review Mingguan Mentor Praktisi 1.webp",
+    alt: "Peserta magang WFH mengerjakan proyek website dari luar kota Malang"
+  },
+  {
+    slug: "skema-fleksibel-magang-pkl-malang-wfh-hybrid-onsite",
+    category: "Skema Magang & PKL",
+    tag: "WFH, Hybrid & Onsite",
+    cluster: "Tempat Magang Malang",
+    title: "Program Magang dan PKL Fleksibel di Malang: Pilih Skema WFH, Hybrid, atau Onsite Sesuai Kebutuhan",
+    desc: "Bingung memilih skema magang atau PKL di Malang? Kenali perbedaan WFH, hybrid, dan onsite di Gemilang Training, lalu konsultasikan pilihanmu lewat WhatsApp.",
+    date: "30 Nov 2026 • 15:00 WIB",
+    img: "/assets/img/Program Magang dan PKL Fleksibel di Malang_ Pilih Skema WFH, Hybrid, atau Onsite Sesuai Kebutuhan 2.webp",
+    alt: "Peserta magang dan PKL memilih skema WFH, hybrid, atau onsite di Malang"
+  },
+  {
+    slug: "ide-konten-wisata-malang-batu-tugas-magang-pariwisata",
+    category: "Konten Wisata",
+    tag: "Konten Wisata Batu",
+    cluster: "Pariwisata & Konten",
+    title: "Ide Konten Wisata Malang dan Batu untuk Tugas Magang",
+    desc: "Temukan 7 ide konten wisata Malang dan Batu yang banyak dicari wisatawan untuk tugas magang pariwisata. Lihat portofolio, lalu daftar magang sekarang!",
+    date: "30 Nov 2026 • 14:00 WIB",
+    img: "/assets/img/Pembuatan-portofolio.webp",
+    alt: "Ilustrasi ide konten wisata Malang dan Batu untuk tugas magang pariwisata mahasiswa"
+  },
+  {
+    slug: "magang-entrepreneur-bisnis-pariwisata-branding-destinasi",
+    category: "Bisnis Pariwisata",
+    tag: "Bisnis Pariwisata",
+    cluster: "Pariwisata & Konten",
+    title: "Magang Entrepreneur Bisnis Pariwisata di Malang Raya",
+    desc: "Magang entrepreneur bisnis pariwisata di Malang melatih branding destinasi lewat konten kreatif. Lihat program resmi dan daftar di Info Magang Malang.",
+    date: "30 Nov 2026 • 13:00 WIB",
+    img: "/assets/img/Praktik-lapangan-magang-entrepreneur.webp",
+    alt: "Praktik lapangan magang entrepreneur bisnis pariwisata sebagai tour guide dan event organizer di Katun Outbound Malang"
+  },
+  {
+    slug: "magang-pariwisata-malang-kunjungan-lokasi-wisata",
+    category: "Pariwisata & Lapangan",
+    tag: "Kunjungan Wisata",
+    cluster: "Pariwisata & Konten",
+    title: "Magang Pariwisata di Malang, Mengenal Kegiatan Kunjungan Lokasi Wisata",
+    desc: "Kenali kegiatan kunjungan lokasi wisata dalam magang pariwisata di Malang: persiapan, etika dokumentasi, catatan lapangan. Konsultasikan pendaftaran.",
+    date: "30 Nov 2026 • 12:00 WIB",
+    img: "/assets/img/magang-pariwisata-malang-kunjungan-lokasi-wisata-1.webp",
+    alt: "Peserta kunjungan lapangan untuk konten destinasi wisata"
+  },
+  {
+    slug: "magang-mahasiswa-informatika-malang-portofolio-website-live",
+    category: "Magang Informatika",
+    tag: "Portofolio Web Live",
+    cluster: "Magang Informatika",
+    title: "Program Magang Mahasiswa Informatika di Malang, Bangun Portofolio Website Sebelum Lulus",
+    desc: "Pelajari program magang mahasiswa Informatika di Malang yang menghasilkan portofolio website live, bimbingan mentor, dan skema 3-6 bulan. Konsultasikan sekarang.",
+    date: "30 Nov 2026 • 11:00 WIB",
+    img: "/assets/img/magang-mahasiswa-informatika-malang-portofolio-website-live-1.webp",
+    alt: "Mahasiswa Informatika magang membangun website live"
+  },
+  {
+    slug: "belajar-seo-on-page-google-search-console-saat-magang",
+    category: "SEO On-Page",
+    tag: "SEO On-Page & GSC",
+    cluster: "SEO & Konten",
+    title: "Belajar SEO On-Page dan Google Search Console Saat Magang",
+    desc: "Pelajari SEO on-page dan Google Search Console langsung dari proyek website saat magang. Daftar program magang di Malang lewat WhatsApp hari ini.",
+    date: "30 Nov 2026 • 10:30 WIB",
+    img: "/assets/img/seo-on-page-vibe-coding-magang.webp",
+    alt: "Peserta magang membuka laptop berisi daftar halaman website untuk optimasi SEO on-page"
+  },
+  {
+    slug: "program-pkl-magang-digital-marketing-malang",
+    category: "Digital Marketing",
+    tag: "Digital Marketing Malang",
+    cluster: "SEO & Konten",
+    title: "Program PKL dan Magang Digital Marketing di Malang",
+    desc: "Ikuti PKL dan magang digital marketing di Malang dengan praktik SEO dan konten organik. Konsultasi jadwal dan pendaftaran lewat WhatsApp sekarang juga.",
+    date: "30 Nov 2026 • 08:00 WIB",
+    img: "/assets/img/magang-digital-marketing-malang-siswa-membantu-siswa.webp",
+    alt: "Siswa SMK bekerja di laptop bersama mentor dalam sesi bimbingan magang digital marketing di Malang"
+  },
+  {
     slug: "magang-pariwisata-malang-simulasi-pemasaran-digital",
-    category: "Cluster 2 • Pariwisata",
+    category: "Pemasaran Wisata",
     tag: "Pemasaran Digital Wisata",
     cluster: "Pariwisata & Konten",
     title: "Magang Pariwisata Malang: Simulasi Pemasaran Digital Wisata",
@@ -24,7 +156,7 @@ const articles = [
   },
   {
     slug: "magang-pariwisata-malang-ulasan-destinasi-wisata",
-    category: "Cluster 1 • Pariwisata",
+    category: "Destinasi Wisata",
     tag: "Ulasan Destinasi Wisata",
     cluster: "Pariwisata & Konten",
     title: "Magang Jurusan Pariwisata di Malang Apa Saja yang Dikerjakan?",
@@ -46,7 +178,7 @@ const articles = [
   },
   {
     slug: "magang-wordpress-developer",
-    category: "Cluster 3 • Web Development",
+    category: "Web Development",
     tag: "WordPress Developer",
     cluster: "Magang Informatika",
     title: "Magang WordPress Developer Tugas dan Skill Pemula",
@@ -57,7 +189,7 @@ const articles = [
   },
   {
     slug: "persiapan-pkl-rpl",
-    category: "Cluster 3 • Persiapan PKL",
+    category: "Persiapan PKL",
     tag: "Skill & Dokumen PKL",
     cluster: "PKL SMK RPL",
     title: "Persiapan PKL RPL Skill Dasar dan Dokumen yang Perlu Siap",
@@ -68,7 +200,7 @@ const articles = [
   },
   {
     slug: "anak-rpl-pkl-ngapain-aja",
-    category: "Cluster 1 • PKL RPL",
+    category: "Aktivitas PKL RPL",
     tag: "Tugas Mingguan RPL",
     cluster: "PKL SMK RPL",
     title: "Anak RPL PKL Ngapain Aja Tugas Mingguan dan Contohnya",
@@ -79,7 +211,7 @@ const articles = [
   },
   {
     slug: "pkl-smk-rpl-malang",
-    category: "Artikel Pilar",
+    category: "PKL SMK RPL",
     tag: "PKL SMK RPL Malang",
     cluster: "PKL SMK RPL",
     title: "PKL SMK RPL di Malang Tugas Tools dan Cara Daftar",
@@ -255,7 +387,7 @@ const articles = [
   },
   {
     slug: "magang-mahasiswa-informatika-malang1",
-    category: "Artikel Pilar",
+    category: "Web Engineering",
     tag: "Web Engineering Skill",
     cluster: "Magang Informatika",
     title: "Panduan Lengkap Magang Mahasiswa Informatika di Malang Jalur Web Engineering Skill",
@@ -420,7 +552,7 @@ const articles = [
   },
   {
     slug: "syarat-pendaftaran-magang-dan-pkl",
-    category: "Artikel Pilar",
+    category: "Syarat & Berkas",
     tag: "Checklist Berkas & Alur",
     cluster: "Berkas & Pendaftaran",
     title: "Syarat dan Berkas Magang atau PKL, Checklist Lengkap untuk Siswa SMK dan Mahasiswa",

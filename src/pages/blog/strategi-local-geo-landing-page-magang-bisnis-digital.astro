@@ -1,0 +1,468 @@
+---
+// src/pages/blog/strategi-local-geo-landing-page-magang-bisnis-digital.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Strategi Local GEO dan Landing Page Magang Bisnis Digital";
+const pageDesc = "Pelajari strategi local GEO dan landing page konversi dalam magang bisnis digital di Malang. Hubungi tim kami lewat WhatsApp untuk info pendaftaran.";
+const publishDate = "2026-12-01";
+const publishIsoDate = "2026-12-01T12:00:00+07:00";
+const pageSlug = "/blog/strategi-local-geo-landing-page-magang-bisnis-digital";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const ogImageUrl = "https://infomagangmalang.web.id/assets/img/merancang-strategi-local-seo-magang.webp";
+const secondImageUrl = "https://infomagangmalang.web.id/assets/img/peserta-magang-merancang-local-geo-landing-page-magang.webp";
+const authorName = "Sholikhatun Nikmah";
+const reviewerName = "Aldi Rionaldi Simanullang";
+const keywordsList = "strategi local GEO landing page, magang bisnis digital malang, landing page konversi lokal, local SEO GEO malang, batu offroad adventure";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": pageTitle,
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": reviewerName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan SEO lokal dan local GEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO lokal berfokus pada tampil di pencarian berbasis lokasi, sedangkan local GEO menambahkan kesiapan konten agar mudah diringkas dan dikutip oleh mesin jawaban berbasis AI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa jumlah bagian yang ideal dalam landing page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak ada angka pasti. Yang penting, setiap bagian memiliki fungsi jelas dan membantu pengunjung mengambil keputusan. Halaman yang ringkas sering lebih efektif daripada halaman yang panjang tanpa arah."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah landing page harus dibuat ulang jika layanan berubah?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sebaiknya diperbarui sesuai perubahan layanan agar informasi tetap akurat. Pembaruan berkala juga membantu menjaga kepercayaan pengunjung."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image="/assets/img/merancang-strategi-local-seo-magang.webp"
+  imageAlt="Laptop menampilkan halaman layanan usaha wisata di Batu dengan foto kegiatan outdoor"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Laptop menampilkan halaman layanan usaha wisata di Batu dengan foto kegiatan outdoor" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Local GEO & Landing Page" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Local GEO &amp; Landing Page</span>
+            <time datetime={publishIsoDate}>1 Desember 2026 • 12:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Magang Bisnis Digital dan Pemasaran Strategi Optimasi Local GEO dan Landing Page Konversi
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Strategi local GEO dan landing page konversi membantu bisnis lokal di Malang tampil relevan bagi pencari sekaligus mendorong calon pelanggan menghubungi.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src="/assets/img/merancang-strategi-local-seo-magang.webp" 
+            alt="Laptop menampilkan halaman layanan usaha wisata di Batu dengan foto kegiatan outdoor" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Perancangan strategi local GEO dan halaman layanan usaha lokal saat magang bisnis digital.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#apa-itu-local-geo" class="hover:text-tc-accent transition-colors">1. Apa Itu Local GEO dan Mengapa Relevan untuk Bisnis di Malang?</a></li>
+              <li><a href="#peran-landing-page" class="hover:text-tc-accent transition-colors">2. Apa Peran Landing Page dalam Mendorong Konversi?</a></li>
+              <li><a href="#struktur-landing-page" class="hover:text-tc-accent transition-colors">3. Bagaimana Menyusun Struktur Landing Page yang Jelas?</a></li>
+              <li><a href="#contoh-usaha-batu" class="hover:text-tc-accent transition-colors">4. Bagaimana Contoh Penerapan untuk Usaha Wisata di Batu?</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">5. Apa Saja Kesalahan Umum pada Landing Page Lokal?</a></li>
+              <li><a href="#rencana-revisi" class="hover:text-tc-accent transition-colors">6. Bagaimana Peserta Menyusun Rencana Revisi Halaman?</a></li>
+              <li><a href="#mengukur-keberhasilan" class="hover:text-tc-accent transition-colors">7. Bagaimana Mengukur Keberhasilan Landing Page?</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">8. FAQ Local GEO &amp; Landing Page</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Local GEO menggabungkan optimasi lokal dengan kesiapan konten agar mudah diringkas dan dikutip mesin jawaban.</li>
+              <li>Landing page yang baik memiliki satu tujuan utama, struktur yang jelas, dan ajakan bertindak yang tidak memaksa.</li>
+              <li>Keberhasilan diukur dari tindakan lanjutan pengunjung, seperti klik tombol WhatsApp atau pengisian formulir.</li>
+              <li>Peserta magang belajar menguji, mencatat, dan memperbaiki halaman secara bertahap.</li>
+            </ul>
+          </div>
+
+          <section id="apa-itu-local-geo" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu Local GEO dan Mengapa Relevan untuk Bisnis di Malang?</h2>
+            <p>
+              Local GEO menggabungkan optimasi lokal dengan kesiapan konten agar mudah diringkas dan dikutip mesin jawaban, dengan fokus pada wilayah tertentu seperti Malang Raya.
+            </p>
+            <p>
+              Pencari di Malang sering menambahkan nama kota dalam kueri mereka. Bisnis yang menjelaskan layanan, lokasi, dan area jangkauannya secara jelas lebih mudah dipahami oleh mesin pencari dan mesin jawaban berbasis AI.
+            </p>
+            <p>
+              Pendekatan ini juga membantu peserta magang belajar berpikir dari sisi pengguna lokal. Mereka perlu memahami kebutuhan orang yang tinggal di sekitar Malang, bukan hanya kata kunci yang populer secara umum.
+            </p>
+          </section>
+
+          <section id="peran-landing-page" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Peran Landing Page dalam Mendorong Konversi?</h2>
+            <p>
+              Landing page adalah halaman yang dirancang untuk satu tujuan utama, misalnya mendorong pengunjung menghubungi tim melalui WhatsApp atau mengisi formulir pendaftaran.
+            </p>
+            <p>
+              Berbeda dengan artikel informatif, landing page berfokus pada keputusan. Isinya harus menjawab pertanyaan dasar calon pelanggan dengan ringkas, lalu memberi jalan yang mudah untuk melanjutkan.
+            </p>
+            <p>
+              Dalam magang, peserta belajar bahwa landing page yang terlalu banyak tujuan sering membuat pengunjung bingung. Fokus yang jelas biasanya menghasilkan interaksi yang lebih terarah.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src="/assets/img/peserta-magang-merancang-local-geo-landing-page-magang.webp" 
+              alt="Peserta magang meninjau struktur landing page di meja kerja dengan catatan wireframe" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Peserta magang meninjau struktur landing page konversi dengan catatan wireframe dan poin layanan.
+            </figcaption>
+          </figure>
+
+          <section id="struktur-landing-page" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Menyusun Struktur Landing Page yang Jelas?</h2>
+            <p>
+              Struktur landing page yang baik dimulai dari judul yang menyebutkan layanan dan wilayah, diikuti penjelasan singkat tentang manfaat, bukti kepercayaan, dan ajakan bertindak yang jelas.
+            </p>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Apa saja bagian wajib dalam landing page layanan?</h3>
+              <p>
+                Bagian wajib umumnya meliputi judul utama, penjelasan layanan, daftar manfaat, informasi cara pemesanan atau pendaftaran, pertanyaan yang sering diajukan, dan informasi kontak. Setiap bagian sebaiknya berdiri sendiri dan mudah dipahami.
+              </p>
+              <p>
+                Informasi kontak perlu ditampilkan secara konsisten di seluruh halaman, sehingga pengunjung tidak perlu mencari-cari cara menghubungi tim.
+              </p>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <h3 class="text-lg font-bold text-white">Bagaimana menulis ajakan bertindak yang tidak memaksa?</h3>
+              <p>
+                Ajakan bertindak yang baik menjelaskan manfaat langkah berikutnya dengan bahasa yang tenang, misalnya mengajak pengunjung berdiskusi terlebih dahulu. Hindari kalimat yang mendesak atau menjanjikan hasil tertentu.
+              </p>
+            </div>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/program-pkl-magang-digital-marketing-malang" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA DIGITAL MARKETING MALANG</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Program PKL dan Magang Digital Marketing di Malang &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="contoh-usaha-batu" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Contoh Penerapan untuk Usaha Wisata di Batu?</h2>
+            <p>
+              Sebagai contoh ilustrasi, usaha wisata di Batu seperti Batu Offroad Adventure dapat menggunakan halaman layanan yang menjelaskan jenis kegiatan, lokasi, dan cara pemesanan dengan jelas. Contoh ini bukan klaim tentang hasil bisnis tersebut.
+            </p>
+            <p>
+              Halaman seperti ini membantu pengunjung lokal membandingkan pilihan kegiatan dengan cepat. Peserta magang dapat berlatih menulis deskripsi kegiatan, menyusun daftar manfaat, dan memastikan informasi lokasi tertulis dengan jelas.
+            </p>
+            <p>
+              Peserta juga belajar bahwa setiap kegiatan wisata memiliki kebutuhan informasi yang berbeda. Ada calon pengunjung yang ingin tahu lokasi dan waktu terbaik datang, ada pula yang fokus pada perlengkapan dan ketentuan keselamatan. Halaman yang baik menjawab kebutuhan tersebut secara bertahap, tanpa membuat pembaca kewalahan.
+            </p>
+            <p>
+              Penerapan semacam ini juga mengajarkan pentingnya konsistensi informasi. Nama usaha, alamat, dan cara kontak sebaiknya sama di setiap halaman dan platform.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Saja Kesalahan Umum pada Landing Page Lokal?</h2>
+            <p>
+              Kesalahan umum mencakup tidak menyebut wilayah layanan, memakai terlalu banyak tombol ajakan, dan menampilkan informasi yang tidak diperbarui. Ketiganya dapat membuat pengunjung ragu untuk menghubungi.
+            </p>
+            <p>
+              Kesalahan lain adalah menulis teks yang terlalu umum sehingga bisa dipakai oleh bisnis mana pun. Teks lokal yang spesifik membantu pembaca merasa halaman tersebut memang dibuat untuk kebutuhan mereka.
+            </p>
+          </section>
+
+          <section id="rencana-revisi" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Peserta Menyusun Rencana Revisi Halaman?</h2>
+            <p>
+              Rencana revisi halaman sebaiknya disusun dari daftar prioritas. Bagian yang paling memengaruhi keputusan pengunjung, seperti judul, penjelasan layanan, dan tombol ajakan, diperbaiki lebih dahulu sebelum bagian pendukung lainnya.
+            </p>
+            <p>
+              Setiap revisi dicatat dengan tanggal dan alasan yang jelas. Catatan ini membantu tim memahami mengapa sebuah halaman berubah dan memudahkan evaluasi saat meninjau hasilnya bersama mentor.
+            </p>
+          </section>
+
+          <section id="mengukur-keberhasilan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Mengukur Keberhasilan Landing Page?</h2>
+            <p>
+              Keberhasilan landing page dapat diukur dari jumlah pengunjung yang melanjutkan ke tindakan, misalnya klik tombol WhatsApp atau pengisian formulir. Angka ini dibaca bersama tren beberapa periode, bukan dari satu hari saja.
+            </p>
+            <p>
+              Peserta magang biasanya diajak mencatat setiap perubahan pada halaman, lalu membandingkan hasilnya. Cara ini membuat pembelajaran lebih terukur dan mudah dievaluasi bersama mentor.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-2 mt-4">
+              <p class="text-white font-semibold text-sm">Kesimpulan Praktis</p>
+              <p class="text-tc-muted text-xs leading-relaxed">
+                Strategi local GEO dan landing page konversi adalah kombinasi yang kuat untuk bisnis lokal. Konsep ini berkaitan erat dengan pembahasan pada artikel <a href="/blog/program-pkl-magang-digital-marketing-malang" class="text-tc-accent hover:underline">Program PKL dan Magang Digital Marketing di Malang</a>, dasar optimasi halaman pada <a href="/blog/belajar-seo-on-page-google-search-console-saat-magang" class="text-tc-accent hover:underline">Belajar SEO On-Page dan Google Search Console Saat Magang</a>, kesiapan konten mesin jawaban pada <a href="/blog/praktik-aeo-schema-magang-konten-digital" class="text-tc-accent hover:underline">Praktik AEO dan Schema dalam Magang Konten Digital</a>, serta jalur siswa SMK pada halaman <a href="/program/pkl-smk" class="text-tc-accent hover:underline">Program PKL Siswa SMK</a>.
+              </p>
+            </blockquote>
+          </section>
+
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            SN
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten edukasi karier digital dan panduan strategi Local GEO serta landing page konversi di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Belajar Strategi Local GEO &amp; Landing Page Bisnis Digital?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Untuk berdiskusi tentang program magang bisnis digital dan pemasaran di Malang, hubungi tim Gemilang Training melalui WhatsApp sekarang.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20magang%20Bisnis%20Digital%20dan%20strategi%20Local%20GEO." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Program via WA (0819-4343-1484)</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Local GEO dan Landing Page Konversi</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa perbedaan SEO lokal dan local GEO?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                SEO lokal berfokus pada tampil di pencarian berbasis lokasi, sedangkan local GEO menambahkan kesiapan konten agar mudah diringkas dan dikutip oleh mesin jawaban berbasis AI.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa jumlah bagian yang ideal dalam landing page?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak ada angka pasti. Yang penting, setiap bagian memiliki fungsi jelas dan membantu pengunjung mengambil keputusan. Halaman yang ringkas sering lebih efektif daripada halaman yang panjang tanpa arah.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah landing page harus dibuat ulang jika layanan berubah?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Sebaiknya diperbarui sesuai perubahan layanan agar informasi tetap akurat. Pembaruan berkala juga membantu menjaga kepercayaan pengunjung.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Magang Bisnis Digital &amp; GEO</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Belajar menyusun landing page konversi, optimasi wilayah Malang Raya, dan riset kebutuhan lokal bersama mentor praktisi.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20magang%20Bisnis%20Digital." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/schema-magang-konten-bisnis-digital.webp" alt="Peserta magang menyusun kerangka artikel dengan jawaban singkat di awal bagian" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">AEO &amp; Schema • 1 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/praktik-aeo-schema-magang-konten-digital">
+                    Mengenal Praktik AEO dan Schema dalam Program Magang Konten Digital
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/seo-on-page-vibe-coding-magang.webp" alt="Peserta magang membuka laptop berisi daftar halaman website untuk optimasi SEO on-page" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">SEO On-Page • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/belajar-seo-on-page-google-search-console-saat-magang">
+                    Belajar SEO On-Page dan Google Search Console Saat Magang
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>
