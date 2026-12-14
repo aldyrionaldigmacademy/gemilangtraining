@@ -1,0 +1,575 @@
+---
+// src/pages/blog/tempat-pkl-informatika-malang.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Tempat PKL SMK Informatika Malang dan Panduan Tugas PKL Informatika";
+const pageDesc = "Cari tempat PKL informatika Malang? Pelajari tugas anak informatika saat PKL, skill coding yang dipakai, dan cara memilih tempat. Konsultasi via WhatsApp sekarang.";
+const publishDate = "2026-12-11";
+const publishIsoDate = "2026-12-11T09:00:00+07:00";
+const pageSlug = "/blog/tempat-pkl-informatika-malang";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/tempat-pkl-informatika-malang-1.webp";
+const img2Path = "/assets/img/tempat-pkl-informatika-malang-2.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Sholikhatun Nikmah";
+const keywordsList = "tempat pkl informatika malang, pkl smk informatika malang, tugas pkl informatika, skill pkl informatika, memilih tempat pkl";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Tempat PKL Informatika Malang untuk Siswa SMK Jurusan Informatika",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Anak informatika PKL mengerjakan apa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anak informatika saat PKL umumnya mengerjakan pembuatan dan perbaikan halaman web, penambahan fitur sederhana, pengujian aplikasi, pengelolaan basis data, serta pencatatan jurnal kegiatan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah PKL informatika hanya menulis kode?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak. PKL informatika juga mencakup pengujian, desain antarmuka, basis data, kerja tim, dan dokumentasi, tergantung jenis tempat PKL dan kebutuhan kerja di sana."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Skill apa yang dipakai saat PKL informatika?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skill yang umum dipakai adalah logika pemrograman, HTML, CSS, JavaScript, basis data dasar, Git, serta kemampuan membaca pesan galat dan mencari solusinya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah siswa informatika harus menguasai framework tertentu saat PKL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak selalu. Banyak tempat PKL hanya meminta pemahaman dasar, namun penguasaan konsep web dan logika pemrograman membantu siswa beradaptasi lebih cepat bila tempat PKL memakai framework."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa bedanya PKL informatika di software house dan di lembaga digital?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PKL di software house berfokus pada pengembangan produk perangkat lunak pesanan klien, sedangkan di lembaga digital berfokus pada proyek web, konten, domain, hosting, dan keamanan akun."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi PKL di Gemilang Training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi standar PKL di Gemilang Training berkisar 3 hingga 6 bulan, menyesuaikan kalender PKL sekolah dan ketentuan dari pihak sekolah masing-masing."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Siswa SMK informatika membuat aplikasi web saat PKL di Malang"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Siswa SMK informatika membuat aplikasi web saat PKL di Malang" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="PKL Informatika Malang" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">PKL Informatika Malang</span>
+            <time datetime={publishIsoDate}>11 Desember 2026 • 09:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Tempat PKL Informatika Malang untuk Siswa SMK Jurusan Informatika
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Tempat PKL informatika Malang yang baik memberi tugas nyata seperti pemrograman, pengembangan web, dan pengelolaan sistem, dibimbing mentor, serta sesuai ketentuan sekolah.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Siswa SMK informatika membuat aplikasi web saat PKL di Malang" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Siswa SMK informatika membuat aplikasi web dan mendiskusikan wireframe saat PKL di Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#apa-itu-pkl-informatika" class="hover:text-tc-accent transition-colors">1. Apa itu PKL informatika dan mengapa tempatnya penting?</a></li>
+              <li><a href="#anak-informatika-mengerjakan-apa" class="hover:text-tc-accent transition-colors">2. Anak informatika PKL mengerjakan apa saja?</a></li>
+              <li><a href="#apakah-hanya-kode" class="hover:text-tc-accent transition-colors">3. Apakah anak informatika PKL hanya menulis kode?</a></li>
+              <li><a href="#skill-dipakai" class="hover:text-tc-accent transition-colors">4. Skill apa yang dipakai saat PKL informatika?</a></li>
+              <li><a href="#perlu-framework" class="hover:text-tc-accent transition-colors">5. Apakah siswa informatika harus menguasai framework tertentu?</a></li>
+              <li><a href="#software-house-vs-digital" class="hover:text-tc-accent transition-colors">6. Apa bedanya PKL informatika di software house dan di lembaga digital?</a></li>
+              <li><a href="#pilihan-tempat" class="hover:text-tc-accent transition-colors">7. Apa saja pilihan tempat PKL informatika di Malang?</a></li>
+              <li><a href="#cara-memilih" class="hover:text-tc-accent transition-colors">8. Bagaimana cara memilih tempat PKL informatika yang tepat?</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">9. Apa kesalahan umum saat memilih dan menjalani PKL informatika?</a></li>
+              <li><a href="#tips-berhasil" class="hover:text-tc-accent transition-colors">10. Bagaimana tips agar PKL informatika berhasil?</a></li>
+              <li><a href="#pkl-di-gemilang" class="hover:text-tc-accent transition-colors">11. Bagaimana PKL informatika di Gemilang Training?</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">12. FAQ Tempat PKL Informatika Malang</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Anak informatika saat PKL mengerjakan pemrograman, pengembangan web, pengujian aplikasi, pengelolaan basis data, dan dokumentasi.</li>
+              <li>PKL informatika tidak hanya menulis kode, karena mencakup desain antarmuka, pengujian, basis data, dan kerja tim.</li>
+              <li>Menguasai satu framework tertentu bukan syarat mutlak, tetapi logika pemrograman dan dasar web menjadi nilai tambah.</li>
+              <li>Software house berfokus pada produk perangkat lunak pesanan klien, sedangkan lembaga digital berfokus pada proyek web, konten, dan pemasaran online.</li>
+              <li>Pilih tempat PKL berdasarkan kesesuaian tugas, mentor, administrasi, dan legalitas.</li>
+            </ul>
+          </div>
+
+          <section id="apa-itu-pkl-informatika" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa itu PKL informatika dan mengapa tempatnya penting?</h2>
+            <p>
+              PKL informatika adalah praktik kerja lapangan bagi siswa SMK bidang informatika, seperti Rekayasa Perangkat Lunak (RPL) atau jurusan sejenis, untuk menerapkan keterampilan pemrograman dan teknologi informasi di lingkungan kerja nyata.
+            </p>
+            <p>
+              Jurusan informatika di SMK mempelajari logika pemrograman, basis data, pengembangan web dan aplikasi, serta dasar jaringan komputer. Nama jurusan bisa berbeda di tiap sekolah, tetapi intinya sama: siswa dibekali kemampuan membangun dan mengelola sistem berbasis komputer. PKL memberi siswa kesempatan memakai kemampuan itu pada kondisi kerja sesungguhnya, dengan target, tenggat, dan pengguna yang nyata.
+            </p>
+            <p>
+              Skalanya besar. Menurut data Pusdatin Kemendikbud tahun ajaran 2019/2020, Indonesia memiliki 14.301 SMK dengan 5.249.149 siswa, naik dari 7.586 SMK pada tahun ajaran 2008/2009. Data tersebut dibahas dalam <a href="https://pskp.kemdikbud.go.id/assets_front/images/produk/1-gtk/materi/Sesi_I_K1_Analisis_Daya_Serap_Lulusan_SMK_Berdasarkan_Kompetensi_Keahlian_-_Sudiyono_dkk.pdf" target="_blank" rel="noopener noreferrer" class="text-tc-accent hover:underline">materi analisis daya serap lulusan SMK dari Kemendikbud</a>. Data yang lebih baru dapat diperiksa melalui publikasi resmi Kemendikbud atau Dapodik.
+            </p>
+            <p>
+              Tempat PKL menentukan kualitas belajar. Sebuah penelitian pada siswa TKJ di SMK Negeri 5 Jember tahun ajaran 2016/2017 menemukan bahwa praktik kerja industri berpengaruh signifikan terhadap penguasaan hardskill siswa, seperti dimuat dalam <a href="https://jurnal.unej.ac.id/index.php/JPE/article/download/6452/4703" target="_blank" rel="noopener noreferrer" class="text-tc-accent hover:underline">jurnal penelitian Universitas Jember</a>. Penelitian itu meneliti jurusan TKJ, tetapi dapat menjadi gambaran bahwa praktik di dunia kerja membantu penguasaan keterampilan bidang komputer. Artinya, tempat dengan tugas yang relevan memberi hasil belajar yang lebih nyata.
+            </p>
+          </section>
+
+          <section id="anak-informatika-mengerjakan-apa" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Anak informatika PKL mengerjakan apa saja?</h2>
+            <p>
+              Anak informatika saat PKL mengerjakan pemrograman, pembuatan dan perbaikan halaman web, pengujian aplikasi, pengelolaan basis data, dokumentasi, serta tugas pendukung sesuai kebutuhan tempat PKL.
+            </p>
+            <p>
+              Pada minggu awal, siswa biasanya mengenal lingkungan kerja, alat yang dipakai, alur kerja tim, dan aturan keamanan data. Setelah itu siswa mulai menerima tugas teknis, seperti memperbaiki tampilan halaman web, menambah fitur sederhana, menguji formulir, atau merapikan data pada basis data.
+            </p>
+            <p>
+              Tugas juga mencakup pencatatan. Siswa informatika umumnya diminta menulis jurnal harian, mendokumentasikan kode, dan menyusun catatan perubahan. Panduan lengkap tentang kegiatan harian dibahas dalam artikel <a href="/blog/anak-informatika-pkl-ngapain" class="text-tc-accent hover:underline">anak informatika PKL ngapain, lengkap dengan daftar tugas dan kegiatan harian</a>.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Siswa informatika menulis kode dan menguji tampilan website bersama mentor" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Siswa informatika menulis kode dan menguji tampilan website bersama mentor saat PKL di Malang.
+            </figcaption>
+          </figure>
+
+          <section id="apakah-hanya-kode" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apakah anak informatika PKL hanya menulis kode?</h2>
+            <p>
+              Tidak, PKL informatika tidak hanya menulis kode. Tugasnya juga mencakup desain antarmuka, pengujian, pengelolaan basis data, keamanan akun dasar, kerja tim, dan dokumentasi pekerjaan.
+            </p>
+            <p>
+              Menulis kode memang menjadi bagian utama dari PKL informatika, terutama di tempat yang memproduksi aplikasi atau situs web. Namun siswa juga membutuhkan kemampuan membaca kode orang lain, mencari penyebab galat (bug), dan berkomunikasi dengan anggota tim, sehingga tugas seperti menguji fitur, menulis catatan perubahan, dan menyiapkan data uji sering ikut dikerjakan.
+            </p>
+            <p>
+              Pada lembaga yang bekerja dengan proyek online, siswa informatika dapat terlibat pada pembuatan halaman web, pengelolaan konten pada CMS, pemahaman domain dan hosting, serta pengecekan kecepatan dan keamanan situs. Cakupan tugas bergantung pada jenis tempat PKL dan kebutuhan proyek yang berjalan.
+            </p>
+          </section>
+
+          <section id="skill-dipakai" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Skill apa yang dipakai saat PKL informatika?</h2>
+            <p>
+              Skill yang umum dipakai saat PKL informatika meliputi logika pemrograman, HTML, CSS, JavaScript, basis data, Git, dan kemampuan mencari serta memperbaiki galat.
+            </p>
+            <p>
+              Skill dasar yang paling sering diminta adalah memahami struktur halaman web (HTML dan CSS), logika pemrograman seperti percabangan dan perulangan, serta basis data sederhana seperti MySQL. Siswa juga perlu terbiasa memakai editor kode, membaca pesan galat, dan mencari solusi lewat dokumentasi resmi.
+            </p>
+            <p>
+              Skill lanjutan bergantung pada tempat PKL. Sebagian tempat memakai framework tertentu, sebagian lain hanya membutuhkan kemampuan menyunting situs yang sudah ada. Pembahasan rinci tersedia dalam artikel <a href="/blog/skill-pkl-informatika" class="text-tc-accent hover:underline">skill PKL informatika dan kebutuhan framework serta Git</a>.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/skill-pkl-informatika" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA SKILL &amp; GIT</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Skill PKL Informatika dan Kebutuhan Framework serta Git &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="perlu-framework" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apakah siswa informatika harus menguasai framework tertentu?</h2>
+            <p>
+              Siswa informatika tidak selalu harus menguasai framework tertentu, tetapi logika pemrograman, dasar web, dan kebiasaan memakai Git menjadi nilai tambah.
+            </p>
+            <p>
+              Banyak tempat PKL tidak menuntut siswa membangun aplikasi dari nol. Tempat yang memakai CMS atau templat biasanya cukup meminta kemampuan HTML, CSS, dan logika dasar. Meski begitu, siswa yang memahami konsep dasar seperti HTTP, basis data relasional, dan pemisahan antara tampilan dan logika biasanya lebih cepat beradaptasi ketika tempat PKL memakai framework seperti Laravel atau React.
+            </p>
+            <p>
+              Jika tempat PKL memiliki kode produksi, siswa umumnya bekerja di cabang terpisah dengan tinjauan mentor. Prinsip kehati-hatian ini penting, karena kesalahan pada kode dapat mengganggu situs atau layanan yang dipakai banyak orang.
+            </p>
+          </section>
+
+          <section id="software-house-vs-digital" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa bedanya PKL informatika di software house dan di lembaga digital?</h2>
+            <p>
+              PKL informatika di software house berfokus pada pengembangan produk perangkat lunak pesanan klien, sedangkan di lembaga digital berfokus pada proyek web, konten, dan layanan online.
+            </p>
+            <p>
+              Software house adalah perusahaan yang membuat aplikasi atau sistem sesuai pesanan. PKL di sana umumnya berkaitan dengan pengembangan fitur, pengujian, dan perbaikan galat, sehingga siswa banyak bersentuhan dengan kode, alur kerja tim, dan permintaan klien.
+            </p>
+            <p>
+              Lembaga digital adalah organisasi yang mengerjakan proyek web, konten, dan pemasaran online. PKL informatika di sana lebih dekat ke pembuatan dan pemeliharaan situs, pengelolaan domain dan hosting, serta keamanan akun. Perbedaan PKL informatika di software house dan lembaga digital tersebut dapat menjadi acuan menentukan minat kariermu.
+            </p>
+          </section>
+
+          <section id="pilihan-tempat" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa saja pilihan tempat PKL informatika di Malang?</h2>
+            <p>
+              Tempat PKL informatika di Malang dapat berupa software house, perusahaan teknologi, kantor instansi, sekolah, startup, atau lembaga digital berbasis proyek.
+            </p>
+            <p>
+              Malang memiliki beragam jenis organisasi di wilayah seperti Lowokwaru, Klojen, Blimbing, Sukun, dan Kedungkandang, serta di Kabupaten Malang dan Kota Batu. Setiap jenis tempat memberi pengalaman berbeda.
+            </p>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong class="text-white">Software house dan startup:</strong> pengembangan aplikasi, pengujian, dan kerja tim produk.</li>
+              <li><strong class="text-white">Kantor dan instansi:</strong> pengelolaan sistem informasi internal, data, dan dukungan pengguna.</li>
+              <li><strong class="text-white">Toko dan layanan teknologi:</strong> pemeliharaan situs, instalasi, dan dukungan teknis.</li>
+              <li><strong class="text-white">Lembaga digital:</strong> proyek web, konten, domain, hosting, dan dokumentasi.</li>
+            </ul>
+            <p>
+              Siswa dapat menyesuaikan pilihan dengan minat karier, jarak tempat tinggal, dan ketentuan sekolah.
+            </p>
+          </section>
+
+          <section id="cara-memilih" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana cara memilih tempat PKL informatika yang tepat?</h2>
+            <p>
+              Pilih tempat PKL informatika dengan memeriksa kesesuaian tugas dengan jurusan, kualitas bimbingan mentor, kejelasan administrasi, dukungan jurnal PKL, dan legalitas penyelenggara.
+            </p>
+            <p>
+              Mulailah dari tugas. Tanyakan pekerjaan apa yang akan diberikan, apakah ada mentor yang mendampingi, dan apakah hasil kerja dapat dijadikan portofolio. Tempat yang hanya meminta siswa menjaga kantor, memfotokopi, atau mengerjakan tugas tidak terkait jurusan biasanya kurang cocok.
+            </p>
+            <p>
+              Periksa juga kejelasan administrasi, seperti surat balasan, penandatanganan dokumen sekolah, dan kesediaan menerima monitoring guru. Selain itu, kenali ciri tawaran yang perlu diwaspadai, misalnya permintaan biaya yang tidak jelas atau kontak yang sulit diverifikasi.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa kesalahan umum saat memilih dan menjalani PKL informatika?</h2>
+            <p>
+              Kesalahan umum PKL informatika adalah memilih tempat hanya karena dekat, menerima tugas tidak relevan, tidak membuat jurnal rutin, dan tidak mendokumentasikan hasil kerja.
+            </p>
+            <p>
+              Kesalahan lain adalah mengubah kode atau pengaturan situs tanpa izin, menunda bertanya ketika menemui galat, menyalin kode tanpa memahaminya, dan tidak mencatat langkah perbaikan. Perilaku ini dapat menyebabkan gangguan kerja sekaligus menghilangkan bahan belajar yang berharga.
+            </p>
+            <p>
+              Siswa juga sering melupakan komunikasi dengan guru pembimbing. Padahal laporan berkala membantu sekolah memahami perkembangan siswa dan menilai kesesuaian tugas dengan kompetensi informatika.
+            </p>
+          </section>
+
+          <section id="tips-berhasil" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana tips agar PKL informatika berhasil?</h2>
+            <p>
+              PKL informatika berhasil bila siswa menyiapkan dasar pemrograman, aktif bertanya, mencatat jurnal harian, menjaga disiplin, dan membangun portofolio dari hasil kerja.
+            </p>
+            <p>
+              Sebelum PKL, ulangi materi logika pemrograman, HTML dan CSS, serta basis data. Latihan membuat halaman web sederhana dan memakai Git juga membantu siswa lebih percaya diri pada hari pertama. Selama PKL, jaga kebiasaan sederhana: datang tepat waktu, bertanya sebelum mengubah bagian penting, dan menulis jurnal setiap hari.
+            </p>
+            <p>
+              Ambil dokumentasi pekerjaan yang diperbolehkan, misalnya tangkapan layar fitur yang dibuat atau catatan perubahan kode tanpa membuka data rahasia, lalu simpan sebagai portofolio.
+            </p>
+          </section>
+
+          <section id="pkl-di-gemilang" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana PKL informatika di Gemilang Training?</h2>
+            <p>
+              Gemilang Training di Malang menerima siswa SMK informatika untuk PKL berbasis proyek nyata dengan mentor praktisi, jurnal PKL, pendampingan guru, dan sertifikat kelulusan.
+            </p>
+            <p>
+              Gemilang Training adalah penyelenggara program magang dan PKL di Mojolangu, Lowokwaru, Kota Malang. Program PKL SMK dibimbing bertahap dari dasar, dengan kolaborasi lintas jurusan dan fokus pada proyek di bidang web dan konten digital. Sistem pelaksanaan dapat berupa WFH, hybrid, atau onsite di Malang, dengan durasi standar 3 hingga 6 bulan sesuai ketentuan sekolah.
+            </p>
+            <p>
+              Bagi siswa informatika yang ingin tahu bagaimana kemampuan pemrograman dan web dipakai dalam proyek digital, tersedia ruang konsultasi. Siswa atau guru dapat <a href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20mendaftar%20Program%20Magang%20%26%20PKL." target="_blank" rel="noopener noreferrer" class="text-tc-accent hover:underline">berkonsultasi soal PKL informatika lewat WhatsApp admin Gemilang Training</a> untuk menanyakan kecocokan program dengan jurusan dan jadwal PKL sekolah.
+            </p>
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan Tempat PKL Informatika Malang</p>
+              <p class="text-tc-muted text-xs italic">Tempat PKL informatika Malang yang tepat adalah tempat yang memberi tugas sesuai jurusan, mentor yang membimbing, serta administrasi yang jelas. PKL informatika tidak terbatas pada menulis kode, karena siswa juga belajar pengujian, basis data, kerja tim, dan dokumentasi.</p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            SN
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten edukasi karier digital dan panduan magang mahasiswa Informatika serta PKL SMK teknologi di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Ingin Diskusi Kecocokan Program PKL Informatika di Malang?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Siapkan dasar pemrograman, tentukan minatmu, lalu tim Gemilang Training siap membantu lewat konsultasi singkat di WhatsApp.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20mendaftar%20Program%20Magang%20%26%20PKL." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi PKL Informatika via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Tempat PKL Informatika Malang</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Anak informatika PKL mengerjakan apa?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Anak informatika saat PKL umumnya mengerjakan pembuatan dan perbaikan halaman web, penambahan fitur sederhana, pengujian aplikasi, pengelolaan basis data, serta pencatatan jurnal kegiatan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah PKL informatika hanya menulis kode?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak. PKL informatika juga mencakup pengujian, desain antarmuka, basis data, kerja tim, dan dokumentasi, tergantung jenis tempat PKL dan kebutuhan kerja di sana.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Skill apa yang dipakai saat PKL informatika?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Skill yang umum dipakai adalah logika pemrograman, HTML, CSS, JavaScript, basis data dasar, Git, serta kemampuan membaca pesan galat dan mencari solusinya.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah siswa informatika harus menguasai framework tertentu saat PKL?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak selalu. Banyak tempat PKL hanya meminta pemahaman dasar, namun penguasaan konsep web dan logika pemrograman membantu siswa beradaptasi lebih cepat bila tempat PKL memakai framework.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa bedanya PKL informatika di software house dan di lembaga digital?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                PKL di software house berfokus pada pengembangan produk perangkat lunak pesanan klien, sedangkan di lembaga digital berfokus pada proyek web, konten, domain, hosting, dan keamanan akun.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi PKL di Gemilang Training?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi standar PKL di Gemilang Training berkisar 3 hingga 6 bulan, menyesuaikan kalender PKL sekolah dan ketentuan dari pihak sekolah masing-masing.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">PKL SMK Informatika Malang</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Praktik pengembangan web, basis data, Git, dan dokumentasi proyek nyata lengkap dengan monitoring guru pembimbing.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20PKL%20jurusan%20Informatika." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/anak-informatika-pkl-ngapain-2.webp" alt="Contoh jurnal PKL siswa informatika berisi tugas harian" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Tugas Harian PKL IT • 11 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/anak-informatika-pkl-ngapain">
+                    Anak Informatika PKL Ngapain? Gambaran Tugas dan Kegiatan Harian
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/skill-pkl-informatika-1.webp" alt="Siswa informatika menulis kode HTML dan CSS di editor kode" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Skill &amp; Git PKL IT • 11 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/skill-pkl-informatika">
+                    Skill PKL Informatika dan Kebutuhan Framework serta Git
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

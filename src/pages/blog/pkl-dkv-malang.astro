@@ -1,0 +1,695 @@
+---
+// src/pages/blog/pkl-dkv-malang.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "PKL DKV Malang untuk Video, Grafis, dan Layout Web";
+const pageDesc = "PKL DKV Malang berisi produksi video promosi, edukasi, jurnalistik, desain grafis, dan layout web. Cek alur daftar dan kuotanya di Info Magang Malang.";
+const publishDate = "2026-12-12";
+const publishIsoDate = "2026-12-12T13:00:00+07:00";
+const pageSlug = "/blog/pkl-dkv-malang";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/pkl-dkv-malang-produksi-video.webp";
+const img2Path = "/assets/img/pkl-dkv-malang-desain-grafis.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Yolanda Deva Apriliana Putri";
+const keywordsList = "pkl dkv malang, magang dkv malang, tempat pkl dkv di malang, prakerin dkv malang, pkl desain komunikasi visual malang, tugas pkl dkv, pkl produksi video malang, magang desain grafis malang";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "PKL DKV Malang untuk Video, Grafis, dan Layout Web",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru",
+          "addressLocality": "Kota Malang",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "65141",
+          "addressCountry": "ID"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ],
+      "about": [
+        "PKL DKV",
+        "Produksi video promosi, edukasi, dan jurnalistik",
+        "Desain grafis",
+        "Layout web"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah anak PKL DKV pasti bikin video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya, produksi video menjadi inti PKL DKV Malang di Info Magang Malang, tetapi bukan satu-satunya tugas. Peserta mengerjakan tiga kategori video (promosi, edukasi, jurnalistik), aset desain grafis, dan layout web. Porsinya 70% video dan grafis serta 30% layout web, sehingga portofolio tidak hanya berisi video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Output apa saja yang didapat setelah selesai PKL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta PKL DKV Malang membawa portofolio video dalam tiga kategori (promosi, edukasi, jurnalistik), kumpulan aset desain grafis, dan layout web hasil rancangan sendiri. Di akhir periode, Info Magang Malang menerbitkan sertifikat resmi kelulusan, sedangkan sekolah memperoleh bahan penilaian akhir dari hasil karya dan jurnal kegiatan harian."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara cek ketersediaan kuota PKL DKV Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cek kuota PKL DKV Malang dengan mengirim surat permohonan resmi sekolah atau surat pengantar kampus ke admin Info Magang Malang melalui WhatsApp atau halaman Kontak. Sampaikan jumlah siswa, jurusan, dan periode PKL. Kantor melayani Senin sampai Jumat pukul 08.00 sampai 17.00 WIB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah siswa DKV yang belum mahir boleh mendaftar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Siswa DKV dan Multimedia yang belum mahir tetap boleh mendaftar PKL DKV Malang. Mentor praktisi Info Magang Malang membimbing dari dasar secara bertahap, sehingga peserta tidak wajib mahir lebih dulu. Peserta cukup membawa laptop pribadi dan buku jurnal PKL dari sekolah untuk mulai berpraktik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi PKL DKV di Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi PKL DKV Malang adalah 3 sampai 6 bulan, mengikuti kalender akademik sekolah masing-masing. Pengajuan bisa dilakukan individu atau kelompok berisi 2 sampai 5 siswa. Surat permohonan sebaiknya dikirim 2 sampai 4 minggu sebelum tanggal penerjunan agar kuota dan surat balasan sempat diproses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah mahasiswa DKV bisa magang di Info Magang Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mahasiswa DKV dapat menanyakan program magang praktik langsung ke admin Info Magang Malang. Halaman resmi jalur mahasiswa saat ini mencantumkan jurusan Informatika, sedangkan formulir kontak menyediakan rumpun Creative Arts untuk DKV dan Multimedia. Kirim surat pengantar kampus dan CV untuk konfirmasi kuota serta kesesuaian program."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${pageUrl}#howto`,
+      "name": "Cara Daftar PKL DKV Malang Jalur Siswa SMK",
+      "description": "Delapan tahap pendaftaran PKL DKV Malang jalur siswa SMK di Info Magang Malang.",
+      "totalTime": "P3D",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Cek kuota jurusan dan periode PKL",
+          "text": "Siswa atau guru pembimbing meninjau kesesuaian jurusan DKV atau Multimedia dan jadwal gelombang PKL sekolah (1 sampai 2 hari).",
+          "url": "https://infomagangmalang.web.id/alur-pendaftaran/?jalur=smk"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Siapkan surat permohonan PKL",
+          "text": "Sekolah menerbitkan surat resmi yang ditandatangani Kepala Sekolah, Kaprog, atau Pokja PKL, lengkap dengan nama, NIS/NISN, kompetensi keahlian, dan durasi (2 sampai 5 hari kerja).",
+          "url": "https://infomagangmalang.web.id/alur-pendaftaran/?jalur=smk"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Kirim surat ke admin lewat WhatsApp",
+          "text": "Foto atau PDF surat dikirim ke admin Info Magang Malang untuk konfirmasi kuota (15 sampai 30 menit).",
+          "url": "https://infomagangmalang.web.id/alur-pendaftaran/?jalur=smk"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Ikuti perkenalan singkat dan pembagian kelompok",
+          "text": "Mentor memetakan minat siswa dan membagi tim kolaborasi antara jurusan teknis dan kreatif (1 sampai 2 hari kerja).",
+          "url": "https://infomagangmalang.web.id/alur-pendaftaran/?jalur=smk"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Terima surat balasan kesediaan PKL",
+          "text": "Info Magang Malang menerbitkan surat balasan resmi untuk diserahkan ke Pokja PKL atau Tata Usaha sekolah (1 sampai 2 hari kerja).",
+          "url": "https://infomagangmalang.web.id/alur-pendaftaran/?jalur=smk"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Siapkan laptop dan buku jurnal PKL",
+          "text": "Siswa membawa laptop pribadi dan buku jurnal kegiatan atau absensi dari sekolah (H-2 sebelum mulai).",
+          "url": "https://infomagangmalang.web.id/alur-pendaftaran/?jalur=smk"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Mulai penerjunan dan praktik",
+          "text": "Hari pertama berisi pengarahan aturan kerja, instalasi aplikasi pendukung, dan mulai praktik proyek.",
+          "url": "https://infomagangmalang.web.id/alur-pendaftaran/?jalur=smk"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Ikuti monitoring, penilaian, dan sertifikat",
+          "text": "Mentor mengevaluasi proyek mingguan, guru pembimbing melakukan kunjungan monitoring, lalu sertifikat resmi PKL diterbitkan di akhir periode.",
+          "url": "https://infomagangmalang.web.id/alur-pendaftaran/?jalur=smk"
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Peserta pkl dkv malang memproduksi video promosi, edukasi, dan jurnalistik di Info Magang Malang"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta pkl dkv malang memproduksi video promosi, edukasi, dan jurnalistik di Info Magang Malang" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="PKL DKV Malang" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">PKL DKV Malang</span>
+            <time datetime={publishIsoDate}>12 Desember 2026 • 13:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            PKL DKV di Malang untuk Video, Grafis, dan Layout Web
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            PKL DKV Malang di Info Magang Malang adalah praktik berbasis proyek nyata dengan produksi video promosi, edukasi, jurnalistik, aset desain grafis, dan layout web dengan skema kolaborasi 70:30.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Peserta pkl dkv malang memproduksi video promosi, edukasi, dan jurnalistik di Info Magang Malang" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta PKL DKV Malang memproduksi video promosi, edukasi, dan jurnalistik di Info Magang Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#pengertian-bedanya" class="hover:text-tc-accent transition-colors">1. Apa itu PKL DKV Malang dan bedanya dengan magang mahasiswa?</a></li>
+              <li><a href="#tugas-harian" class="hover:text-tc-accent transition-colors">2. Anak DKV PKL mengerjakan apa? Rincian tugas video, grafis, dan layout web</a></li>
+              <li><a href="#output-portofolio" class="hover:text-tc-accent transition-colors">3. Output dan portofolio apa yang didapat peserta PKL DKV?</a></li>
+              <li><a href="#alur-pendaftaran" class="hover:text-tc-accent transition-colors">4. Bagaimana alur pendaftaran PKL DKV jalur SMK dan mahasiswa?</a></li>
+              <li><a href="#langkah-selanjutnya" class="hover:text-tc-accent transition-colors">5. Langkah selanjutnya untuk daftar PKL DKV Malang</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ Seputar PKL DKV di Malang</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <p>
+            PKL DKV Malang di <a href="/" class="text-tc-accent hover:underline">Info Magang Malang</a> menjawab pertanyaan yang paling sering diajukan siswa dan guru pembimbing. Ya, peserta membuat video, tetapi video hanya sebagian dari kerja. Skema praktik 70:30 membagi waktu menjadi 70% produksi video serta desain grafis dan 30% perancangan layout web, dengan portofolio dan sertifikat resmi di akhir periode.
+          </p>
+          <p>
+            Info Magang Malang adalah tempat magang dan PKL berbasis proyek nyata di Kota Malang dengan bimbingan mentor praktisi. Rincian jurusan yang diterima tersedia di halaman <a href="/program/pkl-smk" class="text-tc-accent hover:underline">program PKL DKV</a> dan <a href="/program" class="text-tc-accent hover:underline">daftar program magang Malang</a>.
+          </p>
+
+          <section id="pengertian-bedanya" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu PKL DKV Malang dan Apa Bedanya dengan Magang Mahasiswa?</h2>
+            <p>
+              PKL adalah praktik kerja lapangan siswa SMK, sedangkan magang adalah jalur mahasiswa. Keduanya berbasis proyek nyata dengan mentor praktisi selama 3 sampai 6 bulan. PKL DKV Malang adalah program praktik kerja lapangan bagi siswa SMK jurusan Desain Komunikasi Visual (DKV) dan Multimedia yang berlangsung selama 3 sampai 6 bulan. Di sekolah, kegiatan ini juga disebut prakerin, sedangkan mahasiswa menjalani jalur terpisah bernama magang dengan surat pengantar dari kampus dan konversi nilai SKS.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Perbedaan Istilah DKV, Multimedia, Desain Grafis, PKL, dan Magang?</h3>
+            <p>
+              Lima istilah ini sering tertukar saat siswa mencari tempat PKL DKV di Malang. Tabel berikut merangkum arti masing-masing istilah dan posisinya di Info Magang Malang.
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Istilah</th>
+                    <th class="p-3 font-bold">Arti</th>
+                    <th class="p-3 font-bold">Posisi di Info Magang Malang</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">DKV (Desain Komunikasi Visual)</td>
+                    <td class="p-3">Jurusan SMK dan program studi kampus yang mempelajari penyampaian pesan lewat visual, seperti grafis, ilustrasi, dan video</td>
+                    <td class="p-3">Jurusan SMK diterima di jalur PKL</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Multimedia</td>
+                    <td class="p-3">Jurusan SMK yang menggabungkan video, animasi, audio, dan desain digital</td>
+                    <td class="p-3">Jurusan SMK diterima di jalur PKL</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Desain grafis</td>
+                    <td class="p-3">Keahlian membuat aset visual seperti poster, banner, dan thumbnail</td>
+                    <td class="p-3">Bagian dari porsi 70% praktik DKV</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">PKL atau prakerin</td>
+                    <td class="p-3">Praktik kerja lapangan siswa SMK selama 3 sampai 6 bulan dengan surat permohonan dari sekolah</td>
+                    <td class="p-3">Jalur siswa SMK</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Magang</td>
+                    <td class="p-3">Program praktik mahasiswa selama 3 sampai 6 bulan dengan surat pengantar kampus</td>
+                    <td class="p-3">Jalur mahasiswa</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>
+              Halaman resmi jalur mahasiswa saat ini mencantumkan jurusan Informatika. Mahasiswa DKV dan desain grafis yang mencari magang praktik dapat menanyakan kesesuaian program langsung lewat halaman Kontak, karena formulir kontak menyediakan rumpun Creative Arts untuk DKV dan Multimedia.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Berapa Porsi Video, Grafis, dan Layout Web di PKL DKV?</h3>
+            <p>
+              Komposisi praktik PKL DKV Malang adalah 70% produksi video dan desain grafis serta 30% perancangan layout web. Beranda Info Magang Malang menyebut skema silang 70:30 sebagai kolaborasi rumpun Tech (Web Dev) dengan rumpun Digital Business dan Creative Media:
+            </p>
+            <ul class="list-disc pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">70% produksi video dan desain grafis</strong> untuk tiga kategori video dan aset visual pendukung.</li>
+              <li><strong class="text-white">30% layout web</strong> untuk merancang tampilan halaman website yang responsif.</li>
+            </ul>
+            <p>
+              Pembagian ini membuat peserta DKV tidak berhenti di satu keahlian. Peserta belajar bagaimana video, grafis, dan halaman web saling melengkapi dalam satu proyek.
+            </p>
+          </section>
+
+          <section id="tugas-harian" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Anak DKV PKL Mengerjakan Apa? Rincian Tugas Harian</h2>
+            <p>
+              Peserta PKL DKV mengerjakan tiga kategori video, aset desain grafis, dan layout web, dengan porsi 70% video dan grafis serta 30% layout web. Tugas peserta dibagi menjadi tiga blok kerja yang dievaluasi mentor praktisi setiap minggu. Setiap blok menghasilkan karya yang bisa dilihat, diperiksa guru pembimbing, dan dimasukkan ke portofolio.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Saja 3 Kategori Video yang Diproduksi Saat PKL?</h3>
+            <p>
+              Peserta PKL DKV Malang memproduksi video dalam tiga kategori yang tujuannya berbeda. Video promosi mengajak orang membeli, video edukasi menjelaskan, dan video jurnalistik melaporkan fakta.
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Kategori</th>
+                    <th class="p-3 font-bold">Tujuan</th>
+                    <th class="p-3 font-bold">Contoh tugas peserta</th>
+                    <th class="p-3 font-bold">Output</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Video promosi</td>
+                    <td class="p-3">Mengajak calon pelanggan mengenal produk atau jasa</td>
+                    <td class="p-3">Teaser produk, video profil usaha, materi promosi untuk landing page</td>
+                    <td class="p-3">Video promosi pendek</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Video edukasi</td>
+                    <td class="p-3">Menjelaskan materi atau cara kerja secara runtut</td>
+                    <td class="p-3">Video tutorial, penjelasan program, panduan langkah demi langkah</td>
+                    <td class="p-3">Video edukasi</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Video jurnalistik</td>
+                    <td class="p-3">Menyampaikan informasi faktual dan terverifikasi</td>
+                    <td class="p-3">Liputan singkat, wawancara, laporan kegiatan untuk portal media digital</td>
+                    <td class="p-3">Video berita atau liputan</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>
+              Kategori jurnalistik punya contoh nyata di portofolio beranda, yaitu kemitraan jurnalistik dan portal media digital bersama Jawa Pos Radar Kediri. Alumni PKL DKV dan Multimedia, Dion Arisandi, menyebut produksi video konten dan pengelolaan media web direview langsung oleh mentor praktisi.
+            </p>
+
+            <!-- Gambar 2 -->
+            <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+              <img 
+                src={img2Path} 
+                alt="Aset desain grafis hasil pkl dkv malang berupa poster dan thumbnail video" 
+                class="w-full h-auto max-h-[380px] object-cover"
+                loading="lazy"
+              />
+              <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+                Aset desain grafis hasil PKL DKV Malang berupa poster, banner, dan thumbnail video siap pakai web.
+              </figcaption>
+            </figure>
+
+            <h3 class="text-lg font-bold text-white">Apa Saja Aset Desain Grafis yang Dibuat Peserta?</h3>
+            <p>
+              Desain grafis termasuk dalam porsi 70% dan berfungsi sebagai pendukung video serta halaman web. Contoh asetnya meliputi poster promosi, banner, thumbnail video, dan materi visual untuk halaman penawaran. Info Magang Malang membiasakan peserta menyiapkan gambar dalam format .webp yang ringan, sehingga aset siap dipakai di website tanpa memperlambat halaman.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apakah Peserta PKL DKV Juga Merancang Layout Web?</h3>
+            <p>
+              Ya. Peserta menyusun layout web sebagai porsi 30% praktik, memakai Bootstrap 5, HTML, dan CSS agar tampilan rapi di HP maupun laptop. Materi ini tercantum untuk jurusan RPL, DKV, dan Multimedia di halaman program resmi.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/tempat-magang-malang" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA PANDUAN MEMILIH TEMPAT</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Tempat Magang di Malang dan Cara Memilihnya &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="output-portofolio" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Output dan Portofolio Apa yang Didapat Peserta PKL DKV?</h2>
+            <p>
+              Peserta PKL DKV membawa portofolio video tiga kategori, aset desain grafis, layout web, sertifikat resmi, dan pengalaman alur kerja dengan review mentor setiap minggu.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Saja Karya yang Masuk Portofolio?</h3>
+            <p>Peserta PKL DKV Malang membawa lima bukti belajar setelah periode selesai:</p>
+            <ul class="list-disc pl-5 space-y-2 text-xs md:text-sm">
+              <li>Video promosi, video edukasi, dan video jurnalistik hasil produksi sendiri.</li>
+              <li>Kumpulan aset desain grafis, seperti poster, banner, dan thumbnail.</li>
+              <li>Layout web responsif yang dirancang dengan Bootstrap 5.</li>
+              <li>Sertifikat resmi kelulusan PKL dari Info Magang Malang.</li>
+              <li>Bahan penilaian sekolah berupa jurnal kegiatan harian dan lembar nilai akhir PKL.</li>
+            </ul>
+            <p>
+              Seluruh hasil karya menjadi bukti portofolio setelah peserta lulus SMK, sehingga siap dilampirkan saat melamar kerja atau kuliah.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Pengalaman Alur Kerja Industri Kreatif Seperti Apa yang Didapat?</h3>
+            <p>
+              Peserta merasakan alur kerja proyek, bukan tugas administratif. Mentor praktisi mengecek hasil kerja setiap minggu, sementara guru pembimbing dapat melakukan kunjungan monitoring dan mengisi penilaian PKL.
+            </p>
+            <p>
+              Peserta DKV juga berkolaborasi dengan siswa RPL dan TKJ dalam tim lintas jurusan, sehingga terbiasa menyerahkan aset visual kepada rekan yang mengerjakan sisi teknis website. Pengalaman membaca tren ini dibahas lebih luas di panduan <a href="/blog/tempat-magang-malang" class="text-tc-accent hover:underline">tempat magang di Malang dan cara memilihnya</a>.
+            </p>
+          </section>
+
+          <section id="alur-pendaftaran" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Alur Pendaftaran PKL DKV di Malang?</h2>
+            <p>
+              Pendaftaran PKL DKV Malang jalur SMK dimulai dari surat permohonan sekolah, dikirim ke admin untuk cek kuota, lalu berlanjut ke surat balasan dan penerjunan.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Cara Daftar PKL DKV Jalur Siswa SMK?</h3>
+            <p>
+              Alur lengkap tersedia di halaman <a href="/alur-pendaftaran?jalur=smk" class="text-tc-accent hover:underline">alur pendaftaran PKL jalur SMK</a>. Pengajuan boleh individu atau tim berisi 2 sampai 5 siswa. Delapan tahapnya adalah sebagai berikut:
+            </p>
+            <ol class="list-decimal pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Cek kuota jurusan dan periode PKL.</strong> Siswa atau guru pembimbing meninjau kesesuaian jurusan DKV atau Multimedia dan jadwal gelombang PKL sekolah (1 sampai 2 hari).</li>
+              <li><strong class="text-white">Siapkan surat permohonan PKL.</strong> Sekolah menerbitkan surat resmi yang ditandatangani Kepala Sekolah, Kaprog, atau Pokja PKL, lengkap dengan nama, NIS/NISN, kompetensi keahlian, dan durasi (2 sampai 5 hari kerja).</li>
+              <li><strong class="text-white">Kirim surat ke admin lewat WhatsApp.</strong> Foto atau PDF surat dikirim ke admin Info Magang Malang untuk konfirmasi kuota (15 sampai 30 menit).</li>
+              <li><strong class="text-white">Ikuti perkenalan singkat dan pembagian kelompok.</strong> Mentor memetakan minat siswa dan membagi tim kolaborasi antara jurusan teknis dan kreatif (1 sampai 2 hari kerja).</li>
+              <li><strong class="text-white">Terima surat balasan kesediaan PKL.</strong> Info Magang Malang menerbitkan surat balasan resmi untuk diserahkan ke Pokja PKL atau Tata Usaha sekolah (1 sampai 2 hari kerja).</li>
+              <li><strong class="text-white">Siapkan laptop dan buku jurnal PKL.</strong> Siswa membawa laptop pribadi dan buku jurnal kegiatan atau absensi dari sekolah (H-2 sebelum mulai).</li>
+              <li><strong class="text-white">Mulai penerjunan dan praktik.</strong> Hari pertama berisi pengarahan aturan kerja, instalasi aplikasi pendukung, dan mulai praktik proyek.</li>
+              <li><strong class="text-white">Ikuti monitoring, penilaian, dan sertifikat.</strong> Mentor mengevaluasi proyek mingguan, guru pembimbing melakukan kunjungan monitoring, lalu sertifikat resmi PKL diterbitkan di akhir periode.</li>
+            </ol>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Cara Daftar Magang Jalur Mahasiswa?</h3>
+            <p>
+              Jalur mahasiswa mengikuti delapan tahap yang dijelaskan di <a href="/alur-pendaftaran?jalur=mahasiswa" class="text-tc-accent hover:underline">alur pendaftaran magang jalur mahasiswa</a>. Ringkasannya sebagai berikut:
+            </p>
+            <ol class="list-decimal pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Cek persyaratan dan pilih fokus keahlian.</strong> Mahasiswa menentukan durasi magang 3 sampai 6 bulan dan fokus proyek.</li>
+              <li><strong class="text-white">Siapkan CV dan surat pengantar kampus.</strong> Surat ditandatangani Ketua Program Studi, Dekan, atau bagian akademik dan memuat NIM, program studi, jumlah mahasiswa, serta tanggal mulai.</li>
+              <li><strong class="text-white">Ajukan berkas dan konsultasi kuota lewat WhatsApp.</strong> PDF surat dan CV dikirim ke admin untuk cek kuota dan jadwal wawancara.</li>
+              <li><strong class="text-white">Ikuti wawancara singkat dan skill mapping.</strong> Sesi bersama mentor praktisi secara online lewat Google Meet atau langsung di Malang.</li>
+              <li><strong class="text-white">Terima surat balasan penerimaan magang.</strong> Surat diserahkan ke bagian akademik kampus.</li>
+              <li><strong class="text-white">Konfirmasi jadwal masuk dan logbook.</strong> Mahasiswa menyepakati tata tertib, jadwal bimbingan mingguan, dan format logbook harian.</li>
+              <li><strong class="text-white">Onboarding dan setup proyek.</strong> Hari pertama dengan laptop pribadi dan mulai mengerjakan proyek.</li>
+              <li><strong class="text-white">Evaluasi akhir, penilaian kampus, dan sertifikat.</strong> Mentor menilai hasil karya, mengisi lembar penilaian kampus, dan menerbitkan sertifikat resmi.</li>
+            </ol>
+            <p>
+              Detail program kuliah tersedia di halaman <a href="/program/magang-mahasiswa" class="text-tc-accent hover:underline">magang mahasiswa</a>. Pastikan juga membaca <a href="/blog/ciri-tawaran-magang-perlu-diwaspadai" class="text-tc-accent hover:underline">ciri tawaran magang yang mencurigakan</a> agar proses pendaftaran tetap aman.
+            </p>
+          </section>
+
+          <section id="langkah-selanjutnya" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Langkah Selanjutnya untuk Daftar PKL DKV Malang</h2>
+            <p>
+              PKL DKV Malang memberi praktik video, grafis, dan layout web dengan portofolio nyata. Daftar lewat surat permohonan sekolah, lalu konfirmasi kuota ke admin.
+            </p>
+            <p>
+              Alamat Info Magang Malang berada di Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru, Kota Malang, Jawa Timur 65141. Detail lokasi dan jam layanan tersedia di halaman <a href="/kontak" class="text-tc-accent hover:underline">hubungi tim Info Magang Malang</a>.
+            </p>
+            <p>
+              Daftar PKL DKV Malang sekarang lewat <a href="/alur-pendaftaran?jalur=smk" class="text-tc-accent hover:underline">alur pendaftaran PKL jalur SMK</a> atau <a href="/alur-pendaftaran?jalur=mahasiswa" class="text-tc-accent hover:underline">alur pendaftaran magang jalur mahasiswa</a>, atau <a href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20cek%20kuota%20PKL%20DKV%20Malang." target="_blank" rel="noopener noreferrer" class="text-tc-accent hover:underline">hubungi admin lewat WhatsApp</a> untuk cek kuota.
+            </p>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            YP
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName} (YUL)</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim ini menyusun panduan PKL dan magang berdasarkan halaman program, alur pendaftaran, dan portofolio resmi Info Magang Malang. Fokus tulisan adalah informasi kurikulum praktik yang bisa diverifikasi guru pembimbing dan orang tua.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Cek Kuota PKL DKV Malang untuk Siswa atau Kelompok Sekolah</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Kirimkan jumlah siswa, jurusan DKV atau Multimedia, serta jadwal gelombang PKL ke admin Info Magang Malang lewat WhatsApp.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20cek%20kuota%20PKL%20DKV%20Malang." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Hubungi Admin Lewat WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Seputar PKL DKV di Malang</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah anak PKL DKV pasti bikin video?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Ya, produksi video menjadi inti PKL DKV Malang di Info Magang Malang, tetapi bukan satu-satunya tugas. Peserta mengerjakan tiga kategori video (promosi, edukasi, jurnalistik), aset desain grafis, dan layout web. Porsinya 70% video dan grafis serta 30% layout web, sehingga portofolio tidak hanya berisi video.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Output apa saja yang didapat setelah selesai PKL?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta PKL DKV Malang membawa portofolio video dalam tiga kategori (promosi, edukasi, jurnalistik), kumpulan aset desain grafis, dan layout web hasil rancangan sendiri. Di akhir periode, Info Magang Malang menerbitkan sertifikat resmi kelulusan, sedangkan sekolah memperoleh bahan penilaian akhir dari hasil karya dan jurnal kegiatan harian.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana cara cek ketersediaan kuota PKL DKV Malang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Cek kuota PKL DKV Malang dengan mengirim surat permohonan resmi sekolah atau surat pengantar kampus ke admin Info Magang Malang melalui WhatsApp atau halaman Kontak. Sampaikan jumlah siswa, jurusan, dan periode PKL. Kantor melayani Senin sampai Jumat pukul 08.00 sampai 17.00 WIB.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah siswa DKV yang belum mahir boleh mendaftar?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Siswa DKV dan Multimedia yang belum mahir tetap boleh mendaftar PKL DKV Malang. Mentor praktisi Info Magang Malang membimbing dari dasar secara bertahap, sehingga peserta tidak wajib mahir lebih dulu. Peserta cukup membawa laptop pribadi dan buku jurnal PKL dari sekolah untuk mulai berpraktik.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi PKL DKV di Malang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi PKL DKV Malang adalah 3 sampai 6 bulan, mengikuti kalender akademik sekolah masing-masing. Pengajuan bisa dilakukan individu atau kelompok berisi 2 sampai 5 siswa. Surat permohonan sebaiknya dikirim 2 sampai 4 minggu sebelum tanggal penerjunan agar kuota dan surat balasan sempat diproses.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah mahasiswa DKV bisa magang di Info Magang Malang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Mahasiswa DKV dapat menanyakan program magang praktik langsung ke admin Info Magang Malang. Halaman resmi jalur mahasiswa saat ini mencantumkan jurusan Informatika, sedangkan formulir kontak menyediakan rumpun Creative Arts untuk DKV dan Multimedia. Kirim surat pengantar kampus dan CV untuk konfirmasi kuota serta kesesuaian program.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">PKL DKV &amp; Multimedia</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Praktik produksi video 3 kategori, aset desain grafis ringan (.webp), dan layout web Bootstrap 5 dengan mentor praktisi di Kota Malang.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20cek%20kuota%20PKL%20DKV%20Malang." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/format-logbook-pkl-siswa-smk.webp" alt="Siswa SMK jurusan RPL menulis catatan kegiatan harian di buku logbook PKL di samping laptop" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Format Logbook PKL • 12 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/logbook-pkl">
+                    Logbook PKL: Fungsi, Format, dan Cara Mengisinya
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/tempat-magang-malang-1.webp" alt="Ilustrasi Tempat Magang Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Tempat Magang Malang</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/tempat-magang-malang">
+                    Tempat Magang di Malang dan Cara Memilihnya
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

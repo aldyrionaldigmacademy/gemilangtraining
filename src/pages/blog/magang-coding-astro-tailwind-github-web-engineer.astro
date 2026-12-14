@@ -1,0 +1,519 @@
+---
+// src/pages/blog/magang-coding-astro-tailwind-github-web-engineer.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Magang Coding Astro Tailwind dan GitHub untuk Web Engineer";
+const pageDesc = "Kenali bekal teknis magang coding dengan Astro, Tailwind, dan GitHub untuk calon web engineer, dari cara kerja hingga portofolio. Baca panduannya sekarang.";
+const publishDate = "2026-12-09";
+const publishIsoDate = "2026-12-09T13:00:00+07:00";
+const pageSlug = "/blog/magang-coding-astro-tailwind-github-web-engineer";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/magang-coding-astro-tailwind-github-web-engineer-1.webp";
+const img2Path = "/assets/img/magang-coding-astro-tailwind-github-web-engineer-2.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Sholikhatun Nikmah";
+const keywordsList = "magang coding astro, tailwind css magang, github calon web engineer, web engineering malang, portofolio astro bootstrap 5";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Magang Coding Pakai Astro Tailwind dan GitHub sebagai Bekal Teknis Nyata untuk Calon Web Engineer",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah harus sudah bisa JavaScript sebelum magang coding Astro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak wajib mahir. Pemahaman dasar HTML dan CSS sudah cukup untuk memulai, karena mentor membimbing penggunaan Astro secara bertahap selama magang."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah Tailwind CSS termasuk materi resmi magang Gemilang Training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Materi resmi yang tercantum adalah Astro, Bootstrap 5, dan Blogspot. Penggunaan Tailwind CSS dapat didiskusikan dengan mentor sesuai kebutuhan proyek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah repositori hasil magang boleh dijadikan portofolio pribadi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Umumnya boleh, selama tidak memuat data rahasia proyek. Sebaiknya peserta mengonfirmasi batasan publikasi dengan mentor sebelum membuat repositori menjadi publik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama waktu yang dibutuhkan untuk menguasai Astro dasar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Waktu belajar Astro dasar bervariasi, tergantung bekal HTML dan CSS peserta. Dengan praktik rutin dan review mentor, peserta umumnya cepat beradaptasi."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Peserta magang coding membangun website dengan Astro dan GitHub"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta magang coding membangun website dengan Astro dan GitHub" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Astro, Tailwind & GitHub" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Astro, Tailwind &amp; GitHub</span>
+            <time datetime={publishIsoDate}>9 Desember 2026 • 13:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Magang Coding Pakai Astro Tailwind dan GitHub sebagai Bekal Teknis Nyata untuk Calon Web Engineer
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Magang coding dengan Astro, framework CSS modern seperti Tailwind, dan GitHub memberi calon web engineer pengalaman membangun, mengelola versi, dan menerbitkan website nyata.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Peserta magang coding membangun website" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta magang coding membangun website proyek menggunakan Astro, Tailwind, dan GitHub.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#fungsi-astro" class="hover:text-tc-accent transition-colors">1. Apa Fungsi Astro dalam Magang Web Engineering?</a></li>
+              <li><a href="#tailwind-bootstrap" class="hover:text-tc-accent transition-colors">2. Bagaimana Tailwind CSS dan Bootstrap 5 Membantu Membangun Tampilan?</a></li>
+              <li><a href="#git-github" class="hover:text-tc-accent transition-colors">3. Mengapa Git dan GitHub Wajib Dikuasai Calon Web Engineer?</a></li>
+              <li><a href="#alur-kerja-teknis" class="hover:text-tc-accent transition-colors">4. Bagaimana Alur Kerja Teknis Selama Magang Coding?</a></li>
+              <li><a href="#smk-rpl-stack" class="hover:text-tc-accent transition-colors">5. Apakah Siswa SMK RPL Bisa Mempelajari Stack yang Sama?</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">6. Kesalahan Umum Saat Belajar Stack Web Modern</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">7. Pertanyaan yang Sering Diajukan</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Astro dipakai untuk membangun website berbasis konten yang ringan dan cepat.</li>
+              <li>Tailwind CSS adalah framework utility-first, sedangkan Bootstrap 5 adalah framework berbasis komponen yang tercantum resmi di materi Gemilang Training.</li>
+              <li>Git dan GitHub menjadi standar industri untuk mencatat perubahan kode dan berkolaborasi.</li>
+              <li>Stack Overflow Developer Survey 2025 mencatat 84 persen responden sudah atau berencana memakai alat bantu AI dalam pengembangan.</li>
+              <li>Hasil akhir magang berupa website live dan repositori kode yang bisa ditunjukkan kepada rekruter.</li>
+            </ul>
+          </div>
+
+          <section id="fungsi-astro" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Fungsi Astro dalam Magang Web Engineering?</h2>
+            <p>
+              Astro berfungsi sebagai framework untuk membangun website berbasis konten yang cepat, karena halaman dirender menjadi HTML statis dan hanya memuat JavaScript saat benar-benar dibutuhkan.
+            </p>
+            <p>
+              Astro populer untuk blog, company profile, portal informasi, dan landing page. Prinsip utamanya adalah mengirim sesedikit mungkin JavaScript ke browser, sehingga halaman terasa ringan bahkan di koneksi seluler.
+            </p>
+            <p>Dalam program magang mahasiswa Gemilang Training, peserta mempraktikkan pembuatan website multi-halaman dengan Astro, termasuk:</p>
+            <ul class="list-disc pl-5 space-y-2">
+              <li>Menyusun layout dan komponen yang bisa dipakai ulang.</li>
+              <li>Membuat struktur Clean URL tanpa ekstensi .html.</li>
+              <li>Mengatur meta tag dan Open Graph untuk SEO.</li>
+              <li>Melakukan deploy hingga website dapat diakses publik.</li>
+            </ul>
+            <p>
+              Bagi pemula, Astro cukup ramah karena sintaksnya dekat dengan HTML. Peserta yang sudah memahami HTML dan CSS dasar biasanya dapat mengikuti alurnya dengan bimbingan mentor.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Struktur folder proyek Astro pada laptop peserta magang web engineering" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Struktur folder proyek Astro dan komponen UI pada laptop peserta magang web engineering.
+            </figcaption>
+          </figure>
+
+          <section id="tailwind-bootstrap" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Tailwind CSS dan Bootstrap 5 Membantu Membangun Tampilan?</h2>
+            <p>
+              Tailwind CSS dan Bootstrap 5 sama-sama mempercepat pembuatan tampilan responsif, tetapi Tailwind memakai kelas utilitas kecil, sedangkan Bootstrap 5 menyediakan komponen siap pakai.
+            </p>
+            <p>Perbedaan kedua pendekatan dapat diringkas sebagai berikut:</p>
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead>
+                  <tr class="border-b border-tc-border text-white bg-tc-card/60">
+                    <th class="p-3.5 font-bold">Parameter</th>
+                    <th class="p-3.5 font-bold">Tailwind CSS</th>
+                    <th class="p-3.5 font-bold">Bootstrap 5</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60">
+                  <tr>
+                    <td class="p-3.5 font-semibold text-white">Pendekatan</td>
+                    <td class="p-3.5">Utility-first, kelas kecil per properti</td>
+                    <td class="p-3.5">Komponen siap pakai</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-semibold text-white">Kebebasan desain</td>
+                    <td class="p-3.5">Sangat fleksibel</td>
+                    <td class="p-3.5">Cukup fleksibel dengan tema</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-semibold text-white">Kurva belajar</td>
+                    <td class="p-3.5">Perlu hafal pola kelas</td>
+                    <td class="p-3.5">Lebih cepat untuk pemula</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-semibold text-white">Ukuran CSS akhir</td>
+                    <td class="p-3.5">Ringan karena kelas tak terpakai dibuang</td>
+                    <td class="p-3.5">Bergantung kustomisasi</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-semibold text-white">Kecocokan</td>
+                    <td class="p-3.5">Desain unik dan proyek modern</td>
+                    <td class="p-3.5">Prototipe cepat dan antarmuka standar</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Materi resmi yang tercantum di program magang mahasiswa Gemilang Training adalah Bootstrap 5 untuk antarmuka responsif. Pemahaman Tailwind tetap berguna karena banyak tim industri memakainya bersama Astro. Peserta yang ingin mendalami Tailwind sebaiknya mendiskusikannya dengan mentor saat pemetaan proyek, agar penggunaannya sesuai kebutuhan proyek yang sedang berjalan.
+            </p>
+            <p>
+              Kabar baiknya, logika keduanya saling melengkapi. Peserta yang memahami grid, spacing, dan breakpoint di Bootstrap 5 akan lebih mudah beradaptasi ke Tailwind, dan sebaliknya.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/simulasi-kerja-agile-magang-web-developer" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA RITME TIM</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Simulasi Kerja Agile di Magang Web Developer untuk Merasakan Ritme Tim Industri &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="git-github" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Git dan GitHub Wajib Dikuasai Calon Web Engineer?</h2>
+            <p>
+              Git dan GitHub wajib dikuasai karena menjadi standar industri untuk mencatat riwayat kode, bekerja dalam tim tanpa saling menimpa, dan menampilkan karya secara publik.
+            </p>
+            <p>
+              Skala penggunaannya sangat besar. Laporan GitHub Octoverse 2026 mencatat sekitar 6,34 juta developer asal Indonesia di GitHub per September 2026. Angka ini menunjukkan bahwa profil GitHub sudah menjadi semacam CV teknis bagi developer Indonesia.
+            </p>
+            <p>Dalam program magang Gemilang Training, Git dikenalkan sejak onboarding minggu pertama bersama VS Code dan browser developer tools. Alur dasar yang biasanya dilatih meliputi:</p>
+            <ul class="list-disc pl-5 space-y-2">
+              <li>Membuat repositori dan melakukan commit pertama.</li>
+              <li>Menulis pesan commit yang jelas, misalnya "tambah komponen navbar".</li>
+              <li>Membuat branch untuk fitur baru agar kode utama tetap aman.</li>
+              <li>Menggabungkan perubahan setelah dicek mentor.</li>
+              <li>Menyimpan repositori sebagai bukti proses kerja.</li>
+            </ul>
+            <p>
+              Kebiasaan ini membuat portofolio peserta lebih kuat. Rekruter tidak hanya melihat hasil akhir website, tetapi juga cara peserta menyusun dan merawat kode.
+            </p>
+          </section>
+
+          <section id="alur-kerja-teknis" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Alur Kerja Teknis Selama Magang Coding?</h2>
+            <p>
+              Alur kerja teknis selama magang coding dimulai dari persiapan alat, pembangunan halaman, pengujian kecepatan, optimasi SEO, lalu deploy dan dokumentasi sebagai portofolio.
+            </p>
+            <p>Gambaran alur kerja teknis yang umumnya dijalani peserta:</p>
+            <ol class="list-decimal pl-5 space-y-2">
+              <li><strong class="text-white">Persiapan lingkungan kerja.</strong> Instalasi Node.js, VS Code, Git, dan pembuatan proyek Astro.</li>
+              <li><strong class="text-white">Pembangunan struktur halaman.</strong> Menyusun layout, komponen navigasi, dan halaman utama.</li>
+              <li><strong class="text-white">Penataan tampilan.</strong> Menerapkan Bootstrap 5 untuk tata letak responsif di ponsel dan laptop.</li>
+              <li><strong class="text-white">Optimasi aset.</strong> Mengonversi gambar ke format .webp agar halaman tetap ringan.</li>
+              <li><strong class="text-white">Optimasi SEO.</strong> Mengatur meta tag, Open Graph, dan struktur heading.</li>
+              <li><strong class="text-white">Review mentor.</strong> Pengecekan struktur kode dan skor kecepatan halaman setiap minggu.</li>
+              <li><strong class="text-white">Deploy dan pemantauan.</strong> Website ditayangkan, lalu indeksnya dipantau di Google Search Console.</li>
+            </ol>
+            <p>
+              Gambaran lengkap bidang keahlian yang tersedia, mulai dari web development hingga SEO dan konten, dapat dilihat di halaman <a href="/program" class="text-tc-accent hover:underline">semua program keahlian web Gemilang Training</a>.
+            </p>
+          </section>
+
+          <section id="smk-rpl-stack" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apakah Siswa SMK RPL Bisa Mempelajari Stack yang Sama?</h2>
+            <p>
+              Siswa SMK RPL bisa mempelajari stack yang sama, tetapi biasanya dengan bimbingan yang lebih bertahap dari dasar HTML dan CSS sebelum masuk ke framework.
+            </p>
+            <p>
+              Untuk siswa SMK, pendampingan disesuaikan dengan kurikulum dan jurnal PKL sekolah. Fokus awalnya adalah memahami struktur website dan cara membuat halaman responsif, lalu bergerak ke pengelolaan proyek dengan Git. Informasi tentang jalur ini tersedia di halaman <a href="/program/pkl-smk" class="text-tc-accent hover:underline">PKL siswa SMK jurusan RPL dan TKJ</a>.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Kesalahan Umum Saat Belajar Stack Web Modern</h2>
+            <p>
+              Kesalahan umum saat belajar stack web modern adalah langsung lompat ke framework tanpa memahami dasar HTML, CSS, dan JavaScript, sehingga sulit memperbaiki error sendiri.
+            </p>
+            <p>Kesalahan lain yang sering terjadi:</p>
+            <ul class="list-disc pl-5 space-y-2">
+              <li>Menyalin kode dari internet atau alat bantu AI tanpa memahami isinya.</li>
+              <li>Tidak pernah melakukan commit, sehingga riwayat kerja hilang.</li>
+              <li>Mengabaikan ukuran gambar, membuat halaman lambat.</li>
+              <li>Tidak menulis README di repositori, sehingga proyek sulit dipahami orang lain.</li>
+            </ul>
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan Bekal Teknis Web Engineer</p>
+              <p class="text-tc-muted text-xs italic">Astro, framework CSS modern, dan GitHub membentuk fondasi teknis yang relevan bagi calon web engineer. Melalui magang coding berbasis proyek, peserta membangun website live, mencatat perubahan kode, dan menerima review mentor praktisi.</p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            SN
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten edukasi karier digital dan panduan magang mahasiswa Informatika serta PKL SMK teknologi di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Memperdalam Stack Web Modern dengan Bimbingan Langsung?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Pelajari pilihan bidang keahlian di halaman program, lalu hubungi admin Gemilang Training di WhatsApp 0819-4343-1484 untuk konsultasi jalur magang atau PKL yang sesuai.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20magang%20coding%20Astro%20dan%20GitHub." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Magang Coding via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">Pertanyaan yang Sering Diajukan</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah harus sudah bisa JavaScript sebelum magang coding Astro?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak wajib mahir. Pemahaman dasar HTML dan CSS sudah cukup untuk memulai, karena mentor membimbing penggunaan Astro secara bertahap selama magang.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah Tailwind CSS termasuk materi resmi magang Gemilang Training?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Materi resmi yang tercantum adalah Astro, Bootstrap 5, dan Blogspot. Penggunaan Tailwind CSS dapat didiskusikan dengan mentor sesuai kebutuhan proyek.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah repositori hasil magang boleh dijadikan portofolio pribadi?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Umumnya boleh, selama tidak memuat data rahasia proyek. Sebaiknya peserta mengonfirmasi batasan publikasi dengan mentor sebelum membuat repositori menjadi publik.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama waktu yang dibutuhkan untuk menguasai Astro dasar?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Waktu belajar Astro dasar bervariasi, tergantung bekal HTML dan CSS peserta. Dengan praktik rutin dan review mentor, peserta umumnya cepat beradaptasi.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Magang Web Engineering Malang</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Bangun website multi-halaman cepat dengan Astro, tampilan responsif Bootstrap 5 / Tailwind, dan kolaborasi GitHub bersama mentor praktisi.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20kuota%20magang%20web%20engineering." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/simulasi-kerja-agile-magang-web-developer-1.webp" alt="Peserta magang web developer berdiskusi dalam simulasi kerja Agile" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Simulasi Kerja Agile • 9 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/simulasi-kerja-agile-magang-web-developer">
+                    Simulasi Kerja Agile di Magang Web Developer untuk Merasakan Ritme Tim Industri
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/fokus-mengetik-perintah-Git.webp" alt="Git dan GitHub untuk pemula" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Git &amp; GitHub Pemula • 30 Nov 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/git-dan-github-untuk-pemula">
+                    Git dan GitHub untuk Pemula, Siap Magang Web Developer
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

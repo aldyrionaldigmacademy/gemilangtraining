@@ -1,0 +1,697 @@
+---
+// src/pages/blog/pkl-digital-marketing-malang.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "PKL Digital Marketing Malang, Apa yang Dikerjakan?";
+const pageDesc = "PKL digital marketing Malang berisi riset keyword, artikel SEO, dan campaign nyata. Cek portofolio dibawa pulang lalu daftar lewat jalur SMK & kampus.";
+const publishDate = "2026-12-14";
+const publishIsoDate = "2026-12-14T11:00:00+07:00";
+const pageSlug = "/blog/pkl-digital-marketing-malang";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/pkl-digital-marketing-malang-riset-keyword.webp";
+const img2Path = "/assets/img/pkl-digital-marketing-malang-desain-carousel.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Yolanda Deva Apriliana Putri";
+const keywordsList = "pkl digital marketing malang, tempat pkl digital marketing malang, magang digital marketing malang, pkl seo malang, pkl smk bisnis digital malang, magang mahasiswa digital marketing malang, tugas anak pkl digital marketing, program pkl digital marketing malang";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "PKL Digital Marketing Malang, Apa yang Dikerjakan?",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah PKL digital marketing di Malang belajar SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Peserta PKL digital marketing di Info Magang Malang belajar SEO dari dasar, mulai dari riset keyword, pengaturan meta tag, gambar .webp, hingga pemantauan indeks di Google Search Console. Teknik tersebut langsung diterapkan pada website proyek tim, sehingga setiap peserta mempraktikkan SEO pada halaman yang benar-benar online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah siswa SMK tanpa dasar SEO atau coding bisa ikut PKL digital marketing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Info Magang Malang mengajarkan materi secara bertahap dari pengenalan dasar, sehingga siswa SMK tidak wajib mahir koding atau SEO sebelum mendaftar. Mentor praktisi membimbing langkah demi langkah sampai siswa mampu menulis artikel SEO dan membuat website dengan Bootstrap, Astro, atau Blogspot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah artikel SEO dan website hasil PKL bisa dijadikan portofolio untuk CV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa. Artikel SEO dan website yang sudah online direkap pada akhir periode sebagai bukti portofolio, lengkap dengan sertifikat resmi kelulusan. Peserta dapat mencantumkan tautan karya tersebut pada CV atau surat lamaran untuk menunjukkan pengalaman kerja nyata di bidang digital marketing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan fokus materi Digital Marketing dan Optimasi SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Materi Optimasi SEO berfokus pada riset kata kunci, SEO on-page, Open Graph, dan pemantauan indeks di Google Search Console. Materi Digital Marketing berfokus pada materi promosi visual, pengelolaan halaman penawaran, dan strategi pemasaran digital lokal. Peserta PKL mempraktikkan keduanya pada proyek yang sama."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi PKL digital marketing di Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi standar PKL digital marketing di Info Magang Malang berkisar 3 sampai 6 bulan, mengikuti kalender akademik sekolah masing-masing. Pengajuan dapat dilakukan per individu atau per tim berisi 2 sampai 5 siswa, dan sebaiknya dikirim 2 sampai 4 minggu sebelum tanggal penerjunan PKL."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah ada magang digital marketing Malang untuk mahasiswa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mahasiswa Informatika D3, D4, dan S1 dapat mengikuti jalur Magang Mahasiswa selama 3 sampai 6 bulan dengan fokus Pengembangan Website atau Optimasi SEO dan Konten. Jalur ini menyediakan pendampingan logbook harian, konversi nilai SKS kampus, dan sertifikat resmi kelulusan magang."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "EducationalOccupationalProgram",
+      "@id": `${pageUrl}#program`,
+      "name": "PKL Digital Marketing Malang",
+      "description": "Program PKL siswa SMK berbasis proyek nyata selama 3 sampai 6 bulan: riset keyword, artikel SEO, dasar website Bootstrap dan Blogspot, serta campaign digital.",
+      "url": "https://infomagangmalang.web.id/program/pkl-smk",
+      "programType": "Praktik Kerja Lapangan (PKL)",
+      "educationalProgramMode": "Onsite, hybrid, atau WFH",
+      "occupationalCredentialAwarded": "Sertifikat resmi kelulusan PKL",
+      "provider": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru",
+          "addressLocality": "Kota Malang",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "65141",
+          "addressCountry": "ID"
+        }
+      }
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Siswa SMK praktik riset keyword dalam program pkl digital marketing malang"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Siswa SMK praktik riset keyword dalam program pkl digital marketing malang" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="PKL Digital Marketing" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">PKL Digital Marketing</span>
+            <time datetime={publishIsoDate}>14 Desember 2026 • 11:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            PKL Digital Marketing Malang, Apa aja sih yang Dikerjakan?
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            PKL digital marketing Malang di Info Magang Malang mengerjakan riset keyword, artikel SEO, dasar website, dan campaign digital, dengan hasil portofolio online serta sertifikat resmi.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Siswa SMK praktik riset keyword dalam program pkl digital marketing malang" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Siswa SMK mempraktikkan riset keyword dan penulisan artikel SEO dalam program PKL Digital Marketing Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#pengenalan-program" class="hover:text-tc-accent transition-colors">1. Apa itu program PKL Digital Marketing di Malang?</a></li>
+              <li><a href="#rincian-tugas" class="hover:text-tc-accent transition-colors">2. Anak Digital Marketing PKL mengerjakan apa saja?</a></li>
+              <li><a href="#tools-praktik" class="hover:text-tc-accent transition-colors">3. Tools apa yang digunakan selama PKL Digital Marketing?</a></li>
+              <li><a href="#output-portofolio" class="hover:text-tc-accent transition-colors">4. Output dan portofolio apa yang bisa dibawa pulang?</a></li>
+              <li><a href="#alur-daftar" class="hover:text-tc-accent transition-colors">5. Bagaimana cara daftar jalur SMK dan mahasiswa?</a></li>
+              <li><a href="#langkah-selanjutnya" class="hover:text-tc-accent transition-colors">6. Langkah selanjutnya untuk cek kuota PKL</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">7. Pertanyaan yang sering diajukan tentang PKL Digital Marketing</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <p>
+            Program PKL digital marketing Malang di <a href="/" class="text-tc-accent hover:underline">Info Magang Malang</a>, yang dijalankan Gemilang Training, memberi siswa SMK pengalaman mengerjakan proyek nyata, bukan tugas administratif. Peserta meriset keyword, menulis artikel SEO, membuat website dasar, dan mengevaluasi campaign selama 3 sampai 6 bulan.
+          </p>
+          <p>
+            Jawaban singkat untuk tiga pertanyaan utama: anak digital marketing mengerjakan proyek SEO dan konten nyata, program ini mengajarkan SEO dari dasar, dan output yang dibawa pulang berupa artikel terpublikasi, website online, serta sertifikat resmi.
+          </p>
+
+          <section id="pengenalan-program" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu Program PKL Digital Marketing di Malang?</h2>
+            <p>
+              Program PKL digital marketing di Malang adalah praktik kerja lapangan berbasis proyek nyata selama 3 sampai 6 bulan dengan bimbingan mentor praktisi dari dasar. PKL (Praktik Kerja Lapangan) adalah kegiatan praktik di dunia kerja yang menjadi bagian kurikulum SMK. Gemilang Training menyelenggarakan program ini di Mojolangu, Lowokwaru, Kota Malang, dengan jam layanan Senin sampai Jumat pukul 08.00 sampai 17.00 WIB.
+            </p>
+            <p>
+              Sistem pelaksanaan bersifat fleksibel: WFH, hybrid, atau onsite di Malang, menyesuaikan ketentuan sekolah dan kebutuhan proyek. Peserta membawa laptop pribadi dan mengisi jurnal harian yang diparaf pembimbing lapangan.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Skema Silang 70:30 dan Pembagian Materi Praktik</h3>
+            <p>
+              Info Magang Malang menerapkan Skema Silang 70:30, yaitu kolaborasi lintas jurusan antara rumpun Tech (Web Dev) dan rumpun Digital Business &amp; Creative Media. Siswa digital marketing bekerja berdampingan dengan siswa RPL dan TKJ pada proyek website yang sama. Materi praktik disusun bertahap sepanjang periode PKL:
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Periode</th>
+                    <th class="p-3 font-bold">Materi</th>
+                    <th class="p-3 font-bold">Praktik utama</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Bulan 1</td>
+                    <td class="p-3">Pembuatan website</td>
+                    <td class="p-3">Halaman responsif dengan Bootstrap 5, website cepat dengan Astro, pengelolaan portal Blogspot</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Bulan 1 sampai 2</td>
+                    <td class="p-3">Optimasi SEO dan riset keyword</td>
+                    <td class="p-3">Riset keyword, pengaturan meta tag, gambar .webp ringan, Google Search Console</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Bulan 2 sampai 4</td>
+                    <td class="p-3">Artikel SEO dan digital marketing</td>
+                    <td class="p-3">Artikel informatif dan promosi, materi pemasaran digital lokal, pengelolaan konten media</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Rutin mingguan</td>
+                    <td class="p-3">Evaluasi proyek</td>
+                    <td class="p-3">Mentor mengecek hasil kerja siswa dan berkoordinasi dengan guru pembimbing</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="text-lg font-bold text-white">Siapa yang Cocok Mengikuti Program Ini?</h3>
+            <p>
+              Tempat PKL digital marketing Malang ini terbuka untuk siswa SMK jurusan Digital Marketing, Bisnis Digital, Pemasaran, DKV, Multimedia, RPL, dan TKJ. Siswa rumpun bisnis dan kreatif berfokus pada riset keyword, artikel website, dan strategi promosi digital, sedangkan siswa rumpun teknologi berfokus pada pembuatan website dan SEO dasar.
+            </p>
+            <p>
+              Peminat PKL SMK Bisnis Digital Malang dan jurusan lain tidak perlu mahir koding atau SEO terlebih dahulu. Pengajuan dapat dilakukan individu maupun tim berisi 2 sampai 5 siswa melalui halaman <a href="/program/pkl-smk" class="text-tc-accent hover:underline">PKL Siswa SMK</a>.
+            </p>
+            <p>
+              Mahasiswa yang mencari magang mahasiswa digital marketing Malang dapat meninjau <a href="/program/magang-mahasiswa" class="text-tc-accent hover:underline">jalur Magang Mahasiswa</a>. Jalur ini saat ini ditujukan bagi mahasiswa Informatika D3, D4, dan S1 dengan pilihan fokus Pengembangan Website atau Optimasi SEO dan Konten.
+            </p>
+          </section>
+
+          <section id="rincian-tugas" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Anak Digital Marketing PKL Mengerjakan Apa Saja?</h2>
+            <p>
+              Siswa PKL digital marketing mengerjakan empat hal: riset keyword, penulisan artikel SEO, praktik dasar Bootstrap dan Blogspot, serta eksekusi dan evaluasi campaign digital. Tugas anak PKL digital marketing di Info Magang Malang berupa pekerjaan proyek, bukan fotokopi atau administrasi kantor. Setiap tugas diterapkan langsung pada website proyek tim yang tayang di internet.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Riset Keyword dan Pemetaan Search Intent</h3>
+            <p>
+              Riset keyword adalah proses menemukan kata yang diketik calon pelanggan di Google. Peserta meriset keyword populer, lalu memetakan search intent, yaitu tujuan di balik pencarian: ingin tahu, ingin membandingkan, atau siap membeli. Hasil pemetaan menentukan topik artikel dan halaman yang ditulis. Peserta PKL SEO Malang menerapkan hasil riset ini pada website proyek tim, bukan pada latihan di atas kertas.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Penulisan dan Optimasi Artikel SEO On-Page</h3>
+            <p>
+              Optimasi SEO on-page adalah pengaturan elemen dalam halaman, yaitu judul, heading, meta tag, Open Graph, dan gambar, agar mesin pencari memahami isi halaman. Peserta menulis artikel informatif dan copywriting promosi produk dengan struktur tersebut. Fase penulisan artikel berlangsung pada bulan 2 sampai 4 dan memakai gambar .webp ringan agar halaman cepat dibuka.
+            </p>
+
+            <!-- Gambar 2 -->
+            <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+              <img 
+                src={img2Path} 
+                alt="Peserta PKL digital marketing Malang mendesain materi promosi carousel dan visual konten" 
+                class="w-full h-auto max-h-[380px] object-cover"
+                loading="lazy"
+              />
+              <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+                Praktik penyusunan materi promosi visual dan desain carousel peserta PKL Digital Marketing di Malang.
+              </figcaption>
+            </figure>
+
+            <h3 class="text-lg font-bold text-white">Praktik Dasar Bootstrap dan Pengelolaan CMS Blogspot</h3>
+            <p>
+              Bootstrap 5 adalah framework tampilan yang membuat halaman website responsif di HP dan laptop. Blogspot adalah CMS (Content Management System), yaitu aplikasi pengelola konten website, yang dipakai untuk membuat profil usaha dan portal berita lengkap dengan navigasi dan custom domain. Materi ini dimulai dari dasar dan tidak mensyaratkan kemahiran koding, sehingga siswa pemasaran maupun siswa DKV tetap dapat mengikutinya.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Eksekusi dan Evaluasi Campaign Digital</h3>
+            <p>
+              Siswa menyusun materi promosi visual, mengelola halaman penawaran untuk menarik calon pelanggan, dan merancang strategi pemasaran digital lokal. Mentor mengevaluasi hasil kerja setiap minggu, sedangkan guru pembimbing memantau melalui kunjungan monitoring PKL. Pemantauan indeks di Google Search Console menunjukkan apakah halaman hasil kerja sudah terbaca Google, sehingga peserta belajar membaca hasil kerja dari data, bukan dari perkiraan.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/tugas-pkl-digital-marketing-proyek-nyata" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA DAFTAR PROYEK</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Tugas PKL Digital Marketing 10 Proyek Nyata yang Bikin Skill Naik Level &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="tools-praktik" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Tools Apa yang Digunakan Selama PKL Digital Marketing?</h2>
+            <p>
+              Tools PKL digital marketing terdiri dari Google Search Console untuk SEO, Bootstrap 5, Astro, dan Blogspot untuk website, serta laptop pribadi sebagai perangkat kerja peserta. Daftar berikut mencakup tools yang tercantum pada materi resmi Info Magang Malang:
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Tools Riset Keyword dan Optimasi SEO</h3>
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Tools / komponen</th>
+                    <th class="p-3 font-bold">Fungsi</th>
+                    <th class="p-3 font-bold">Dipakai untuk</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Google Search Console</td>
+                    <td class="p-3">Memantau indeks halaman di Google</td>
+                    <td class="p-3">Mengecek apakah artikel dan halaman proyek sudah terindeks</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Meta tag dan Open Graph</td>
+                    <td class="p-3">Mengatur tampilan judul dan deskripsi di hasil pencarian dan media sosial</td>
+                    <td class="p-3">Optimasi SEO on-page artikel</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Riset keyword populer</td>
+                    <td class="p-3">Menemukan kata yang dicari calon pelanggan</td>
+                    <td class="p-3">Menentukan topik dan search intent</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Gambar format .webp</td>
+                    <td class="p-3">Memperkecil ukuran gambar</td>
+                    <td class="p-3">Mempercepat waktu muat halaman</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="text-lg font-bold text-white">Platform CMS dan Pendukung Web Dasar</h3>
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Tools / komponen</th>
+                    <th class="p-3 font-bold">Fungsi</th>
+                    <th class="p-3 font-bold">Dipakai untuk</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Blogspot</td>
+                    <td class="p-3">CMS untuk profil usaha dan portal berita</td>
+                    <td class="p-3">Mengelola konten dan navigasi website</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Bootstrap 5</td>
+                    <td class="p-3">Framework tampilan responsif</td>
+                    <td class="p-3">Menyusun halaman website di HP dan laptop</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Astro</td>
+                    <td class="p-3">Framework website cepat dengan Clean URL tanpa .html</td>
+                    <td class="p-3">Membangun website multi-halaman</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Laptop pribadi</td>
+                    <td class="p-3">Perangkat kerja wajib peserta</td>
+                    <td class="p-3">Riset SEO, penulisan artikel, dan praktik koding</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Peserta jalur mahasiswa juga memakai VS Code dan Git pada tahap onboarding proyek website.
+            </p>
+          </section>
+
+          <section id="output-portofolio" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Output dan Portofolio Apa yang Bisa Dibawa Pulang?</h2>
+            <p>
+              Peserta PKL membawa pulang artikel SEO terpublikasi, aset website online, sertifikat resmi kelulusan, nilai sekolah lengkap, dan jurnal PKL yang sudah diparaf pembimbing. Info Magang Malang merekap seluruh hasil karya yang sudah online pada akhir periode PKL. Rekap tersebut menjadi bukti portofolio yang dapat dibawa peserta setelah lulus SMK.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Portofolio Artikel SEO yang Terpublikasi</h3>
+            <p>
+              Artikel SEO yang tayang di website proyek menjadi bukti kemampuan riset keyword dan penulisan on-page. Seorang alumni PKL Bisnis Digital dan Pemasaran menyebut bahwa riset keyword dan pembuatan artikel dipakai pada kasus nyata dan memperkuat portofolionya.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Aset Website Berbasis Blogspot dan Dasar Bootstrap</h3>
+            <p>
+              Website Blogspot dan halaman Bootstrap hasil praktik tetap online sebagai aset yang bisa dibuka rekruter melalui tautan. Aset ini membuktikan peserta mampu mengelola CMS dan menyusun halaman responsif.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Pengalaman Kerja Nyata dan Kelengkapan Administrasi PKL</h3>
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Output</th>
+                    <th class="p-3 font-bold">Bentuk</th>
+                    <th class="p-3 font-bold">Kegunaan</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Artikel SEO terpublikasi</td>
+                    <td class="p-3">Tautan artikel yang sudah online</td>
+                    <td class="p-3">Portofolio CV dan lamaran kerja</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Aset website</td>
+                    <td class="p-3">Website Blogspot dan halaman Bootstrap</td>
+                    <td class="p-3">Bukti kemampuan CMS dan web dasar</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Sertifikat resmi PKL</td>
+                    <td class="p-3">Sertifikat kelulusan dari Gemilang Training</td>
+                    <td class="p-3">Lampiran CV dan laporan PKL</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Nilai dan jurnal PKL</td>
+                    <td class="p-3">Nilai rapor atau sertifikat sekolah dan jurnal harian</td>
+                    <td class="p-3">Syarat administrasi sekolah</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="alur-daftar" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Cara Daftar PKL Digital Marketing di Malang?</h2>
+            <p>
+              Pendaftaran PKL digital marketing di Malang melewati 8 tahap, dimulai dari cek kuota, surat permohonan resmi, dan pengiriman berkas melalui WhatsApp admin. Pastikan surat pengantar sudah diketahui pihak sekolah atau program studi kampus sebelum berkas dikirim.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Alur Pendaftaran Jalur SMK</h3>
+            <p>Berikut ringkasan 8 tahap pada <a href="/alur-pendaftaran?jalur=smk" class="text-tc-accent hover:underline">alur pendaftaran PKL jalur SMK</a>:</p>
+            <ol class="list-decimal pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Cek kuota jurusan dan periode PKL (1 sampai 2 hari):</strong> guru pembimbing atau siswa meninjau kesesuaian jurusan dan jadwal gelombang.</li>
+              <li><strong class="text-white">Siapkan surat permohonan PKL (2 sampai 5 hari kerja):</strong> surat ditandatangani Kepala Sekolah, Kaprog, atau Pokja PKL dan memuat nama siswa, NIS/NISN, kompetensi keahlian, serta durasi.</li>
+              <li><strong class="text-white">Kirim surat via WhatsApp admin (15 sampai 30 menit):</strong> pengajuan disarankan 2 sampai 4 minggu sebelum penerjunan.</li>
+              <li><strong class="text-white">Perkenalan dan pembagian kelompok (1 sampai 2 hari kerja):</strong> mentor memetakan jurusan dan membentuk tim lintas rumpun.</li>
+              <li><strong class="text-white">Terima surat balasan kesediaan PKL (1 sampai 2 hari kerja):</strong> dokumen ini menjadi dasar penerjunan siswa oleh sekolah.</li>
+              <li><strong class="text-white">Siapkan laptop dan jurnal PKL (H-2 sebelum mulai).</strong></li>
+              <li><strong class="text-white">Penerjunan dan mulai praktik:</strong> pengarahan aturan kerja, instalasi aplikasi, dan praktik website serta artikel SEO.</li>
+              <li><strong class="text-white">Monitoring, penilaian, dan sertifikat:</strong> evaluasi mingguan, kunjungan guru, dan penerbitan sertifikat resmi.</li>
+            </ol>
+
+            <h3 class="text-lg font-bold text-white">Alur Pendaftaran Jalur Mahasiswa</h3>
+            <p>
+              <a href="/alur-pendaftaran?jalur=mahasiswa" class="text-tc-accent hover:underline">Alur pendaftaran magang jalur mahasiswa</a> juga terdiri dari 8 tahap bagi mahasiswa Informatika D3, D4, dan S1:
+            </p>
+            <ol class="list-decimal pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Cek persyaratan dan pilih fokus (1 sampai 2 hari):</strong> durasi 3 sampai 6 bulan, dengan pilihan Pengembangan Website atau Optimasi SEO dan Konten.</li>
+              <li><strong class="text-white">Siapkan CV dan surat pengantar kampus (2 sampai 5 hari kerja):</strong> surat memuat NIM, program studi, jumlah mahasiswa, dan tanggal mulai.</li>
+              <li><strong class="text-white">Kirim berkas via WhatsApp admin (15 sampai 30 menit)</strong> untuk cek kuota dan jadwal wawancara.</li>
+              <li><strong class="text-white">Wawancara dan skill mapping (1 sampai 2 hari kerja):</strong> online lewat Google Meet atau datang langsung ke Malang.</li>
+              <li><strong class="text-white">Terima surat balasan penerimaan magang (1 sampai 2 hari kerja).</strong></li>
+              <li><strong class="text-white">Konfirmasi jadwal dan logbook kampus (H-2 sebelum mulai).</strong></li>
+              <li><strong class="text-white">Onboarding dan setup proyek:</strong> VS Code, Git, dan browser tools pada hari pertama.</li>
+              <li><strong class="text-white">Evaluasi akhir, penilaian kampus, dan sertifikat</strong> setelah periode 3 sampai 6 bulan selesai.</li>
+            </ol>
+          </section>
+
+          <section id="langkah-selanjutnya" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Langkah Selanjutnya untuk PKL Digital Marketing di Malang</h2>
+            <p>
+              PKL digital marketing Malang di Info Magang Malang menggabungkan riset keyword, artikel SEO, dasar website, dan campaign digital dalam satu proyek nyata. Peserta pulang dengan portofolio online dan sertifikat resmi. Pelajari juga <a href="/blog/tempat-magang-malang" class="text-tc-accent hover:underline">panduan memilih tempat magang di Malang</a> untuk membandingkan kebutuhan jurusan, dan lihat <a href="/program" class="text-tc-accent hover:underline">semua program yang tersedia</a>.
+            </p>
+            <p>
+              Sekolah atau kampus dapat berkunjung ke <a href="/kontak" class="text-tc-accent hover:underline">Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru, Kota Malang, Jawa Timur 65141</a> pada hari kerja. Daftar sekarang lewat <a href="/alur-pendaftaran?jalur=smk" class="text-tc-accent hover:underline">alur pendaftaran jalur SMK</a>, <a href="/alur-pendaftaran?jalur=mahasiswa" class="text-tc-accent hover:underline">alur pendaftaran jalur mahasiswa</a>, atau hubungi admin via <a href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20cek%20kuota%20PKL%20Digital%20Marketing%20Malang." target="_blank" rel="noopener noreferrer" class="text-tc-accent hover:underline">WhatsApp untuk cek kuota PKL digital marketing Malang</a>.
+            </p>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            YP
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName} (YUL)</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Penulis konten SEO yang menyusun artikel berbasis riset keyword untuk klien di bidang pendidikan, pariwisata, dan merchandise korporat di Jawa Timur. Terbiasa menerapkan struktur answer capsule agar artikel siap untuk SEO, AEO, dan GEO.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Ingin Praktik Riset Keyword, SEO, dan Website Nyata di Malang?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Cek kuota kelompok sekolah maupun jalur mahasiswa untuk periode PKL berikutnya langsung melalui WhatsApp admin Info Magang Malang.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20cek%20kuota%20PKL%20Digital%20Marketing%20Malang." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Cek Kuota via WhatsApp Admin</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">Pertanyaan yang Sering Diajukan tentang PKL Digital Marketing di Malang</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah PKL digital marketing di Malang belajar SEO?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Ya. Peserta PKL digital marketing di Info Magang Malang belajar SEO dari dasar, mulai dari riset keyword, pengaturan meta tag, gambar .webp, hingga pemantauan indeks di Google Search Console. Teknik tersebut langsung diterapkan pada website proyek tim, sehingga setiap peserta mempraktikkan SEO pada halaman yang benar-benar online.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah siswa SMK tanpa dasar SEO atau coding bisa ikut PKL digital marketing?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Bisa. Info Magang Malang mengajarkan materi secara bertahap dari pengenalan dasar, sehingga siswa SMK tidak wajib mahir koding atau SEO sebelum mendaftar. Mentor praktisi membimbing langkah demi langkah sampai siswa mampu menulis artikel SEO dan membuat website dengan Bootstrap, Astro, atau Blogspot.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah artikel SEO dan website hasil PKL bisa dijadikan portofolio untuk CV?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Bisa. Artikel SEO dan website yang sudah online direkap pada akhir periode sebagai bukti portofolio, lengkap dengan sertifikat resmi kelulusan. Peserta dapat mencantumkan tautan karya tersebut pada CV atau surat lamaran untuk menunjukkan pengalaman kerja nyata di bidang digital marketing.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa perbedaan fokus materi Digital Marketing dan Optimasi SEO?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Materi Optimasi SEO berfokus pada riset kata kunci, SEO on-page, Open Graph, dan pemantauan indeks di Google Search Console. Materi Digital Marketing berfokus pada materi promosi visual, pengelolaan halaman penawaran, dan strategi pemasaran digital lokal. Peserta PKL mempraktikkan keduanya pada proyek yang sama.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi PKL digital marketing di Malang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi standar PKL digital marketing di Info Magang Malang berkisar 3 sampai 6 bulan, mengikuti kalender akademik sekolah masing-masing. Pengajuan dapat dilakukan per individu atau per tim berisi 2 sampai 5 siswa, dan sebaiknya dikirim 2 sampai 4 minggu sebelum tanggal penerjunan PKL.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah ada magang digital marketing Malang untuk mahasiswa?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Mahasiswa Informatika D3, D4, dan S1 dapat mengikuti jalur Magang Mahasiswa selama 3 sampai 6 bulan dengan fokus Pengembangan Website atau Optimasi SEO dan Konten. Jalur ini menyediakan pendampingan logbook harian, konversi nilai SKS kampus, dan sertifikat resmi kelulusan magang.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">PKL Digital Marketing Malang</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Belajar SEO on-page, Google Search Console, Bootstrap 5, Astro, dan Blogspot lewat proyek nyata bersama tim lintas jurusan.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20cek%20kuota%20PKL%20Digital%20Marketing%20Malang." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/Siswa-SMK-mengerjakan-tugas-PKL.webp" alt="Siswa SMK mengerjakan tugas PKL bisnis digital Malang bersama mentor di Gemilang Training" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">PKL Bisnis Digital • 14 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/pkl-bisnis-digital-malang">
+                    PKL Bisnis Digital Malang, Tugas dan Beda dari BDP
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/tugas-pkl-digital-marketing-proyek-nyata.webp" alt="Siswa SMK mengerjakan tugas PKL digital marketing berupa proyek nyata bersama mentor di Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Tugas &amp; Proyek PKL • 14 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/tugas-pkl-digital-marketing-proyek-nyata">
+                    Tugas PKL Digital Marketing 10 Proyek Nyata yang Bikin Skill Naik Level
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

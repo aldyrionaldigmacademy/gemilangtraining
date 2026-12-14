@@ -1,0 +1,582 @@
+---
+// src/pages/blog/contoh-isi-logbook-pkl-rpl.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Contoh Isi Logbook PKL RPL per Hari";
+const pageDesc = "Lihat contoh isi logbook PKL RPL per hari lengkap dengan templat catatan kegiatan, cara menulis kendala dan solusi, serta aturan pengisian harian.";
+const publishDate = "2026-12-12";
+const publishIsoDate = "2026-12-12T11:00:00+07:00";
+const pageSlug = "/blog/contoh-isi-logbook-pkl-rpl";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/contoh-isi-logbook-pkl-rpl-per-hari.webp";
+const img2Path = "/assets/img/menulis-kendala-dan-solusi-logbook-rpl.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "contoh isi logbook pkl rpl, contoh logbook pkl anak rpl, cara menulis kegiatan harian pkl di logbook, apakah logbook pkl harus diisi setiap hari";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Contoh Isi Logbook PKL RPL per Hari",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Seperti apa contoh isi logbook PKL anak RPL per hari yang baik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contoh isi logbook PKL anak RPL per hari yang baik adalah catatan harian yang memuat tanggal pelaksanaan, tahapan pengerjaan teknis secara spesifik, alat atau bahasa pemrograman yang dipakai, serta hasil nyata yang dicapai pada hari tersebut."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara menulis kegiatan harian PKL di logbook agar terukur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gunakan pola kata kerja aktif yang diikuti objek pengerjaan, alat atau teknologi yang digunakan, serta capaian akhirnya dalam dua hingga tiga kalimat ringkas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Seberapa rinci uraian kegiatan yang sebaiknya ditulis setiap hari?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Panjang ideal untuk satu hari kegiatan umumnya berkisar antara dua sampai empat kalimat efektif yang mencakup inti tugas, proses pengerjaan, dan hasilnya tanpa menyalin potongan kode panjang."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah logbook PKL harus diisi setiap hari?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Logbook PKL sebaiknya diisi setiap hari kerja sebelum jam pulang agar detail tugas, nama berkas, serta solusi perbaikan teknis masih segar di ingatan."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Siswa SMK jurusan RPL menulis rincian kegiatan harian pada buku logbook PKL di samping laptop kerja"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Siswa SMK jurusan RPL menulis rincian kegiatan harian pada buku logbook PKL di samping laptop kerja" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Contoh Logbook RPL" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Contoh Logbook RPL</span>
+            <time datetime={publishIsoDate}>12 Desember 2026 • 11:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Contoh Isi Logbook PKL RPL per Hari
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Menyusun contoh isi logbook PKL RPL per hari sering membingungkan siswa SMK yang baru pertama kali menjalani praktik kerja lapangan di bidang pengembangan perangkat lunak. Panduan ini menyajikan templat catatan 5 hari kerja serta pola penulisan kendala dan solusi yang terukur.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Siswa SMK jurusan RPL menulis rincian kegiatan harian pada buku logbook PKL di samping laptop kerja" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Siswa SMK jurusan RPL menulis rincian kegiatan harian pada buku logbook PKL di samping laptop kerja.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#contoh-lima-hari" class="hover:text-tc-accent transition-colors">1. Contoh isi logbook PKL anak RPL per hari selama 5 hari kerja</a></li>
+              <li><a href="#pola-menulis-terukur" class="hover:text-tc-accent transition-colors">2. Cara menulis kegiatan harian PKL di logbook agar terukur</a></li>
+              <li><a href="#tingkat-kerincian" class="hover:text-tc-accent transition-colors">3. Seberapa rinci uraian kegiatan yang sebaiknya ditulis setiap hari?</a></li>
+              <li><a href="#kendala-dan-solusi" class="hover:text-tc-accent transition-colors">4. Cara menulis kendala dan solusi di logbook RPL</a></li>
+              <li><a href="#jadwal-templat-ringkas" class="hover:text-tc-accent transition-colors">5. Aturan pengisian harian dan templat ringkas</a></li>
+              <li><a href="#ketentuan-pendampingan" class="hover:text-tc-accent transition-colors">6. Ketentuan pendampingan di Gemilang Training dan konfirmasi sekolah</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">7. FAQ Contoh Isi Logbook PKL RPL</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <p>
+            Banyak peserta hanya menulis kalimat terlalu singkat seperti mengerjakan coding atau memperbaiki tampilan web tanpa menjelaskan modul yang dikerjakan maupun hasil akhirnya. Catatan harian yang runtut sangat membantu pembimbing lapangan memantau perkembangan belajar sekaligus memudahkan kamu merangkum bukti praktik di akhir masa PKL. Sebelum menulis ke buku atau lembar digital, pastikan kamu memahami struktur kolom dasar pada <a href="/blog/logbook-pkl" class="text-tc-accent hover:underline">panduan format jurnal harian PKL SMK</a> agar susunan datanya selaras dengan ketentuan sekolah.
+          </p>
+          <p>
+            Artikel ini memisahkan secara jelas antara fakta pendampingan di Gemilang Training dengan contoh ilustrasi edukasi umum mengenai cara mengisi logbook harian anak RPL, tingkat kerincian uraian kegiatan, penulisan kendala dan solusi, serta templat ringkas yang siap kamu adaptasi.
+          </p>
+
+          <section id="contoh-lima-hari" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Seperti apa contoh isi logbook PKL anak RPL per hari yang baik?</h2>
+            <p>
+              Contoh isi logbook PKL anak RPL per hari yang baik adalah catatan harian yang memuat tanggal pelaksanaan, tahapan pengerjaan teknis secara spesifik, alat atau bahasa pemrograman yang dipakai, serta hasil nyata yang dicapai pada hari tersebut. Uraian yang jelas membuat pembimbing langsung memahami bagian proyek yang kamu kerjakan.
+            </p>
+            <p>
+              Sebagai gambaran ilustrasi edukasi umum (bukan jadwal baku maupun format resmi Gemilang Training), berikut contoh pengisian kegiatan harian selama lima hari kerja berturut-turut untuk siswa jurusan Rekayasa Perangkat Lunak yang mengikuti alur <a href="/blog/apa-yang-dikerjakan-anak-rpl-saat-pkl" class="text-tc-accent hover:underline">gambaran kegiatan PKL RPL</a> di bidang pengembangan web antarmuka:
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Hari / Tanggal</th>
+                    <th class="p-3 font-bold">Uraian Kegiatan Harian (Ilustrasi RPL)</th>
+                    <th class="p-3 font-bold">Kendala dan Solusi Teknis</th>
+                    <th class="p-3 font-bold">Status Hasil</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Senin, 12 Okt 2026</td>
+                    <td class="p-3">Mengikuti pengarahan awal pembagian tugas modul web, menyiapkan struktur folder proyek, dan membuat kerangka HTML bagian navigasi serta hero halaman beranda.</td>
+                    <td class="p-3">Sempat keliru mengatur jalur pemanggilan berkas CSS lokal; diselesaikan dengan merapikan struktur direktori aset dan memeriksa ulang tautan.</td>
+                    <td class="p-3">Selesai dan ditinjau mentor</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Selasa, 13 Okt 2026</td>
+                    <td class="p-3">Menyusun tata letak bagian daftar layanan menggunakan CSS Flexbox dan Grid serta menyesuaikan ukuran tipografi agar mudah dibaca di layar desktop.</td>
+                    <td class="p-3">Jarak antar kartu terlihat terlalu rapat pada resolusi menengah; diperbaiki dengan menambahkan properti gap dan padding yang seragam.</td>
+                    <td class="p-3">Selesai</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Rabu, 14 Okt 2026</td>
+                    <td class="p-3">Melakukan penyesuaian tampilan responsif untuk layar ponsel pada halaman beranda dan memperbaiki susunan tombol menu lipat menggunakan JavaScript dasar.</td>
+                    <td class="p-3">Tombol menu sempat tidak menutup otomatis setelah diklik; diatasi dengan menambahkan event listener pada setiap tautan navigasi.</td>
+                    <td class="p-3">Selesai dan diuji di peramban</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Kamis, 15 Okt 2026</td>
+                    <td class="p-3">Membangun halaman formulir pendaftaran sederhana lengkap dengan validasi kolom input wajib serta pesan peringatan saat format surel belum sesuai.</td>
+                    <td class="p-3">Pesan kesalahan muncul bertumpuk ketika tombol kirim ditekan berulang; diperbaiki dengan mengatur ulang status elemen peringatan sebelum validasi.</td>
+                    <td class="p-3">Dalam tahap revisi ringan</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white whitespace-nowrap">Jumat, 16 Okt 2026</td>
+                    <td class="p-3">Menerapkan masukan mentor pada bagian formulir, merapikan penamaan kelas CSS, serta mengunggah pembaruan kode ke repositori Git dengan pesan commit jelas.</td>
+                    <td class="p-3">Terjadi konflik kecil saat menarik pembaruan cabang utama; diselesaikan melalui pemeriksaan baris perubahan dan sinkronisasi ulang repositori.</td>
+                    <td class="p-3">Selesai mingguan</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="text-xs italic">
+              Catatan: Tabel di atas merupakan contoh fiktif berlabel ilustrasi edukasi umum untuk membantu siswa SMK RPL menyusun kalimat logbook harian, bukan bukti kegiatan resmi maupun fasilitas program tertentu.
+            </p>
+          </section>
+
+          <section id="pola-menulis-terukur" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana cara menulis kegiatan harian PKL di logbook agar terukur?</h2>
+            <p>
+              Cara menulis kegiatan harian PKL di logbook agar terukur adalah dengan menggunakan pola kata kerja aktif yang diikuti objek pengerjaan, alat atau teknologi yang digunakan, serta capaian akhirnya dalam dua hingga tiga kalimat ringkas. Pola ini menjaga catatan tetap padat namun informatif saat diperiksa pembimbing.
+            </p>
+            <p>
+              Agar setiap entri harian mencerminkan praktik kerja nyata seperti pada <a href="/blog/anak-rpl-pkl-ngapain-aja" class="text-tc-accent hover:underline">contoh tugas harian PKL RPL</a>, terapkan empat langkah penulisan berikut sebelum menutup aktivitas kerja setiap sore:
+            </p>
+            <ul class="list-disc pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Awali dengan kata kerja teknis yang spesifik:</strong> Gunakan kata seperti menyusun, memperbaiki, menguji, merapikan, atau mendokumentasikan sebagai pengganti kata umum seperti belajar.</li>
+              <li><strong class="text-white">Sebutkan nama bagian atau modul yang dikerjakan:</strong> Jelaskan secara jelas apakah kamu sedang menangani halaman beranda, komponen formulir, tabel data, atau penyesuaian tampilan seluler.</li>
+              <li><strong class="text-white">Cantumkan alat atau teknologi yang dipakai:</strong> Tuliskan perangkat lunak atau bahasa yang relevan pada hari itu, misalnya HTML, CSS, JavaScript, alat desain antarmuka, atau Git.</li>
+              <li><strong class="text-white">Tutup dengan status penyelesaian tugas:</strong> Pastikan pembaca mengetahui apakah pekerjaan hari tersebut sudah tuntas sepenuhnya, menunggu tinjauan pembimbing, atau berlanjut besok.</li>
+            </ul>
+          </section>
+
+          <section id="tingkat-kerincian" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Seberapa rinci uraian kegiatan yang sebaiknya ditulis setiap hari?</h2>
+            <p>
+              Uraian kegiatan di dalam logbook sebaiknya ditulis cukup rinci untuk menggambarkan alur kerja harian tanpa menyalin potongan kode panjang yang membuat lembar catatan penuh sesak. Panjang ideal untuk satu hari kegiatan umumnya berkisar antara dua sampai empat kalimat efektif yang mencakup inti tugas, proses pengerjaan, dan hasilnya.
+            </p>
+            <p>
+              Jika uraian terlalu singkat, pembimbing tidak dapat menilai bobot pekerjaanmu; sebaliknya, jika terlalu bertele-tele, poin utama kegiatan justru sulit ditangkap saat rekapitulasi. Catatan yang seimbang juga mempermudah pengolahan data ketika kamu mulai menyusun <a href="/blog/contoh-laporan-pkl-rpl" class="text-tc-accent hover:underline">laporan PKL informatika</a> di akhir periode praktik.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Siswa SMK RPL memeriksa kode program di laptop sambil mencatat kendala dan solusi harian pada logbook" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Siswa SMK RPL memeriksa kode program di laptop sambil mencatat kendala dan solusi harian pada logbook.
+            </figcaption>
+          </figure>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/logbook-pkl" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA PANDUAN FORMAT</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Logbook PKL: Fungsi, Format, dan Cara Mengisinya &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="kendala-dan-solusi" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana cara menulis kendala dan solusi di logbook RPL?</h2>
+            <p>
+              Cara menulis kendala dan solusi di logbook RPL adalah dengan menyebutkan masalah teknis spesifik yang menghambat pekerjaan secara jujur, lalu menuliskan langkah perbaikan yang dilakukan hingga masalah teratasi. Bagian ini menunjukkan proses pemecahan masalah selama praktik, bukan tanda bahwa kamu kurang mampu.
+            </p>
+            <p>
+              Dalam pengembangan perangkat lunak, menemui kesalahan tata letak atau logika skrip yang belum berjalan adalah hal wajar. Dengan mencatat proses perbaikan sejak awal, kamu memiliki bahan diskusi yang kuat saat menyiapkan bahan persiapan presentasi hasil PKL di hadapan penguji. Berikut contoh ilustrasi penulisan kendala dan solusi:
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Situasi Lapangan (Ilustrasi)</th>
+                    <th class="p-3 font-bold">Cara Menulis Kendala</th>
+                    <th class="p-3 font-bold">Cara Menulis Solusi</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Tampilan halaman berantakan di layar ponsel</td>
+                    <td class="p-3">Elemen kartu layanan melebar keluar layar saat dibuka pada lebar tampilan di bawah 480 piksel.</td>
+                    <td class="p-3">Menambahkan aturan media query CSS dan mengubah susunan grid menjadi satu kolom untuk layar kecil.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Validasi formulir belum berjalan sesuai harapan</td>
+                    <td class="p-3">Formulir tetap terkirim meskipun kolom nomor telepon masih kosong atau berisi huruf.</td>
+                    <td class="p-3">Menambahkan pengecekan pola angka pada skrip validasi sebelum fungsi pengiriman dijalankan.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Revisi desain dari pembimbing lapangan</td>
+                    <td class="p-3">Kontras warna teks pada tombol utama kurang terbaca di atas latar belakang terang.</td>
+                    <td class="p-3">Menyesuaikan kode warna latar tombol menjadi lebih gelap dan menguji ulang keterbacaannya.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="jadwal-templat-ringkas" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apakah logbook PKL harus diisi setiap hari dan seperti apa templat ringkasnya?</h2>
+            <p>
+              Logbook PKL sebaiknya diisi setiap hari kerja sebelum jam pulang agar detail tugas, nama berkas, serta solusi perbaikan teknis masih segar di ingatan. Menunda pengisian hingga akhir pekan berisiko membuat catatan harian menjadi seragam dan kehilangan rincian penting.
+            </p>
+            <p>
+              Untuk memudahkan pencatatan harian di draf pribadi sebelum dipindahkan ke buku resmi sekolah, kamu dapat memakai templat ringkas ilustrasi berikut dan mengecek struktur kolom lengkapnya di <a href="/blog/logbook-pkl" class="text-tc-accent hover:underline">panduan format logbook PKL</a>:
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Bagian Isian Harian</th>
+                    <th class="p-3 font-bold">Panduan Pengisian Singkat (Ilustrasi)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Hari dan Tanggal</td>
+                    <td class="p-3">Tulis hari, tanggal, bulan, dan tahun secara lengkap sesuai hari kerja aktif.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Fokus Tugas Utama</td>
+                    <td class="p-3">Sebutkan satu atau dua aktivitas teknis utama yang dikerjakan pada hari tersebut.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Alat atau Teknologi</td>
+                    <td class="p-3">Catat perangkat lunak, bahasa pemrograman, atau alat pendukung yang digunakan.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Kendala dan Solusi</td>
+                    <td class="p-3">Uraikan hambatan teknis yang muncul beserta langkah perbaikan yang dilakukan.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-semibold text-white">Hasil dan Tindak Lanjut</td>
+                    <td class="p-3">Tulis status akhir tugas hari ini serta rencana lanjutan untuk hari kerja berikutnya.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="ketentuan-pendampingan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa saja ketentuan pendampingan di Gemilang Training dan hal yang perlu dikonfirmasi?</h2>
+            <p>
+              Setiap sekolah memiliki format buku jurnal serta aturan jadwal paraf yang berbeda, sehingga penting memisahkan hal yang sudah pasti berlaku di Gemilang Training dengan hal yang perlu kamu konfirmasi sebelum praktik dimulai. Tabel berikut merangkum batasan fakta tersebut secara ringkas:
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Sudah pasti</th>
+                    <th class="p-3 font-bold">Sebaiknya dikonfirmasi ke tim / sekolah</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr>
+                    <td class="p-3">Kantor Gemilang Training berlokasi di Jl. Lowokwaru, Kota Malang dengan jam operasional Senin sampai Jumat pukul 08.00 hingga 17.00 WIB.</td>
+                    <td class="p-3">Format buku atau lembar logbook resmi yang diwajibkan oleh sekolah asal (cetak, digital, atau aplikasi jurnal sekolah).</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3">Satu mentor utama mendampingi seluruh peserta, memberikan tugas, meninjau hasil kerja, serta memberikan masukan selama program berjalan.</td>
+                    <td class="p-3">Jadwal rutin penandatanganan atau pengesahan logbook oleh pembimbing lapangan (harian, mingguan, atau menjelang penarikan).</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3">Pola kerja dilakukan di kantor pada hari kerja, sedangkan hari Sabtu umumnya WFH (atau WFH pada hari kerja bila mentor meminta dengan rapat melalui Zoom).</td>
+                    <td class="p-3">Ketentuan pencatatan aktivitas pada hari kerja WFH serta format lampiran bukti tangkapan layar pada laporan akhir sekolah.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3">Jalur praktik resmi mencakup Frontend Web, UI/UX, Data dan AI, Digital Marketing, serta SEO dan Analitik tanpa biaya pendaftaran maupun pembinaan bulanan.</td>
+                    <td class="p-3">Durasi total masa PKL serta batas minimal kehadiran yang dipersyaratkan oleh program keahlian di sekolah masing-masing.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>
+              Dengan membiasakan pencatatan harian yang runtut, spesifik, dan jujur dalam menuliskan kendala maupun solusinya, proses penyusunan laporan akhir akan terasa jauh lebih ringan. Jika kamu sedang mempersiapkan penempatan praktik keahlian Rekayasa Perangkat Lunak di Kota Malang, pelajari informasi lengkap mengenai <a href="/program/pkl-smk" class="text-tc-accent hover:underline">program magang SMK di Gemilang Training</a> serta pahami ketentuan formatnya di <a href="/blog/logbook-pkl" class="text-tc-accent hover:underline">halaman panduan format logbook PKL</a>.
+            </p>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan teknis PKL SMK RPL, dokumentasi jurnal harian, dan pembinaan proyek web di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Ingin PKL RPL dengan Tugas Nyata yang Terdokumentasi Rapi?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Ajukan surat permohonan PKL sekolahmu atau konsultasikan kuota dan jadwal bimbingan bersama tim Gemilang Training lewat WhatsApp.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20mengenai%20PKL%20SMK%20RPL." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi PKL RPL via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Contoh Isi Logbook PKL RPL</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Seperti apa contoh isi logbook PKL anak RPL per hari yang baik?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Contoh isi logbook PKL anak RPL per hari yang baik adalah catatan harian yang memuat tanggal pelaksanaan, tahapan pengerjaan teknis secara spesifik, alat atau bahasa pemrograman yang dipakai, serta hasil nyata yang dicapai pada hari tersebut.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana cara menulis kegiatan harian PKL di logbook agar terukur?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Gunakan pola kata kerja aktif yang diikuti objek pengerjaan, alat atau teknologi yang digunakan, serta capaian akhirnya dalam dua hingga tiga kalimat ringkas.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Seberapa rinci uraian kegiatan yang sebaiknya ditulis setiap hari?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Panjang ideal untuk satu hari kegiatan umumnya berkisar antara dua sampai empat kalimat efektif yang mencakup inti tugas, proses pengerjaan, dan hasilnya tanpa menyalin potongan kode panjang.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah logbook PKL harus diisi setiap hari?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Logbook PKL sebaiknya diisi setiap hari kerja sebelum jam pulang agar detail tugas, nama berkas, serta solusi perbaikan teknis masih segar di ingatan.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Jurnal Harian PKL RPL</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Catat progres coding, perbaikan bug, dan revisi tampilan setiap hari supaya laporan akhir PKL sekolah lebih mudah disusun.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20bertanya%20mengenai%20Program%20Magang%20%26%20PKL." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/format-logbook-pkl-siswa-smk.webp" alt="Siswa SMK jurusan RPL menulis catatan kegiatan harian di buku logbook PKL di samping laptop" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Format Logbook PKL • 12 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/logbook-pkl">
+                    Logbook PKL: Fungsi, Format, dan Cara Mengisinya
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/skill-pkl-informatika-1.webp" alt="Siswa informatika menulis kode HTML dan CSS di editor kode" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Skill &amp; Git PKL IT • 11 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/skill-pkl-informatika">
+                    Skill PKL Informatika dan Kebutuhan Framework serta Git
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

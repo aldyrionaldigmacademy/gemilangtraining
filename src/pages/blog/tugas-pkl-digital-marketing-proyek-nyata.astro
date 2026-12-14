@@ -1,0 +1,666 @@
+---
+// src/pages/blog/tugas-pkl-digital-marketing-proyek-nyata.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Tugas PKL Digital Marketing 10 Proyek Nyata Malang";
+const pageDesc = "Tugas PKL digital marketing dari riset keyword hingga analisis data. Kenali 10 proyek nyata lalu daftar PKL SMK berbasis proyek di Info Magang Malang!";
+const publishDate = "2026-12-14";
+const publishIsoDate = "2026-12-14T13:00:00+07:00";
+const pageSlug = "/blog/tugas-pkl-digital-marketing-proyek-nyata";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/tugas-pkl-digital-marketing-proyek-nyata.webp";
+const img2Path = "/assets/img/jobdesk-pkl-digital-marketing-10-proyek.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Yolanda Deva Apriliana Putri";
+const keywordsList = "tugas PKL digital marketing, jobdesk pkl digital marketing, kegiatan magang digital marketing smk, tugas magang digital marketing mahasiswa, realita pkl digital marketing, skill pkl digital marketing, pengalaman magang digital marketing malang, proyek nyata pkl digital marketing";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Tugas PKL Digital Marketing 10 Proyek Nyata yang Bikin Skill Naik Level",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Person",
+        "name": authorName
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": `${pageUrl}#itemlist`,
+      "name": "10 Proyek Nyata Tugas PKL Digital Marketing",
+      "numberOfItems": 10,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Riset Keyword dan Membaca Pola Pencarian Audiens" },
+        { "@type": "ListItem", "position": 2, "name": "Menulis Artikel SEO yang Terstruktur dan Siap Tayang" },
+        { "@type": "ListItem", "position": 3, "name": "Merancang Kalender Konten Media Sosial Berbasis Tren" },
+        { "@type": "ListItem", "position": 4, "name": "Menulis Copywriting untuk Caption, Promo, dan Halaman Penawaran" },
+        { "@type": "ListItem", "position": 5, "name": "Mendesain Konten Visual Feed dan Carousel Sesuai Identitas Brand" },
+        { "@type": "ListItem", "position": 6, "name": "Membuat Konsep, Skrip, dan Editing Video Pendek (Reels / TikTok)" },
+        { "@type": "ListItem", "position": 7, "name": "Melakukan Audit Konten dan Membedah Strategi Kompetitor" },
+        { "@type": "ListItem", "position": 8, "name": "Mengelola Publikasi dan Optimasi Teknis di CMS Website" },
+        { "@type": "ListItem", "position": 9, "name": "Membaca Data Performa Konten Lewat Insight dan Search Console" },
+        { "@type": "ListItem", "position": 10, "name": "Membantu Eksekusi Kampanye Digital dan Optimasi Profil Bisnis Online" }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${pageUrl}#howto`,
+      "name": "Cara Mendokumentasikan Tugas PKL sebagai Bukti Kompetensi",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Membuat logbook kerja berbasis target dan output nyata",
+          "text": "Catat target, tindakan, output, dan catatan evaluasi setiap hari."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Menyusun ringkasan proyek untuk laporan akhir dan CV",
+          "text": "Ringkas setiap proyek dengan pola masalah, tindakan, dan hasil berangka."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Menjaga batasan etika data proyek",
+          "text": "Hindari data rahasia dan minta persetujuan mentor sebelum mempublikasikan angka."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa saja tugas PKL digital marketing yang umum dikerjakan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tugas PKL digital marketing yang umum mencakup riset keyword, penulisan artikel SEO, penyusunan kalender konten, copywriting, desain feed dan carousel, pembuatan video pendek, audit konten, pengelolaan CMS website, analisis data performa, dan bantuan eksekusi kampanye digital. Setiap tugas idealnya menghasilkan output yang bisa dibuktikan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa bedanya PKL digital marketing berkualitas dengan PKL administratif?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PKL digital marketing berkualitas menghasilkan output publik dan terukur, seperti artikel tayang, konten terjadwal, dan laporan performa, serta dibimbing mentor praktisi. PKL administratif berisi pekerjaan berulang seperti menyalin data atau mengurus berkas, tanpa review dan tanpa hasil yang layak masuk portofolio atau CV peserta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah siswa SMK pemula bisa langsung mengerjakan proyek nyata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bisa, selama tempat PKL menyediakan bimbingan bertahap dari dasar. Peserta mulai dari tugas kecil dengan arahan langsung, lalu memegang satu proyek penuh dengan revisi mentor, dan akhirnya mengelola beberapa proyek sendiri. Pengalaman sebelumnya tidak wajib, yang dibutuhkan adalah kemauan belajar dan disiplin mencatat progres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana mencatat progres PKL agar terlihat terukur di laporan dan CV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Catat logbook harian dengan empat kolom, yaitu target, tindakan, output, dan catatan evaluasi. Lampirkan bukti berupa tautan atau tangkapan layar. Pada laporan akhir dan CV, ringkas setiap proyek dengan pola masalah, tindakan, hasil, serta angka milik peserta sendiri, dan hindari data rahasia perusahaan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama pemula beradaptasi sampai bisa memegang proyek mandiri?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pada program PKL berdurasi 3 sampai 6 bulan, alur belajar yang realistis adalah dua minggu pertama untuk pengenalan, minggu ketiga sampai keenam untuk memegang satu proyek penuh, dan bulan kedua untuk bekerja lebih mandiri. Kecepatan tiap peserta berbeda dan bergantung pada bimbingan serta konsistensi latihan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Di mana tempat PKL digital marketing berbasis proyek nyata di Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Info Magang Malang menyediakan program PKL Siswa SMK dan Magang Mahasiswa berbasis proyek nyata di Kota Malang dengan bimbingan mentor praktisi, jurnal PKL, dan sertifikat kelulusan. Alamat operasionalnya ada di halaman Kontak, dengan jam layanan Senin sampai Jumat pukul 08.00 sampai 17.00 WIB."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Siswa SMK mengerjakan tugas PKL digital marketing berupa proyek nyata bersama mentor di Malang"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Siswa SMK mengerjakan tugas PKL digital marketing berupa proyek nyata bersama mentor di Malang" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Tugas & Proyek PKL" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Tugas &amp; Proyek PKL</span>
+            <time datetime={publishIsoDate}>14 Desember 2026 • 13:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Tugas PKL Digital Marketing 10 Proyek Nyata yang Bikin Skill Naik Level
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Tugas PKL digital marketing yang berkualitas berisi proyek nyata seperti riset keyword, artikel SEO, kalender konten, desain, video, dan analisis data, bukan sekadar pekerjaan administratif.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Siswa SMK mengerjakan tugas PKL digital marketing berupa proyek nyata bersama mentor di Malang" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Siswa SMK mengerjakan tugas PKL Digital Marketing berbasis proyek nyata bersama mentor di Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#perbedaan-pkl" class="hover:text-tc-accent transition-colors">1. Tugas PKL digital marketing berkualitas vs PKL administratif</a></li>
+              <li><a href="#sepuluh-proyek" class="hover:text-tc-accent transition-colors">2. 10 proyek nyata tugas PKL digital marketing di dunia industri</a></li>
+              <li><a href="#mental-siap-kerja" class="hover:text-tc-accent transition-colors">3. Proyek yang paling cepat melatih mental siap kerja</a></li>
+              <li><a href="#adaptasi-pemula" class="hover:text-tc-accent transition-colors">4. Apakah pemula bisa langsung mengerjakan proyek nyata?</a></li>
+              <li><a href="#skill-terlatih" class="hover:text-tc-accent transition-colors">5. Hard skill dan soft skill yang terlatih</a></li>
+              <li><a href="#dokumentasi-kompetensi" class="hover:text-tc-accent transition-colors">6. Cara mendokumentasikan tugas PKL sebagai bukti kompetensi</a></li>
+              <li><a href="#contoh-hasil" class="hover:text-tc-accent transition-colors">7. Contoh hasil nyata proyek PKL digital marketing</a></li>
+              <li><a href="#langkah-selanjutnya" class="hover:text-tc-accent transition-colors">8. Langkah selanjutnya memilih PKL berbasis proyek di Malang</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">9. FAQ Seputar Tugas PKL Digital Marketing</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <p>
+            Tugas PKL digital marketing adalah pekerjaan praktik di bidang pemasaran digital yang menghasilkan output nyata dan terukur selama Praktik Kerja Lapangan (PKL). Panduan ini merangkum 10 proyek yang umum dikerjakan di industri, proyek yang paling cepat melatih kesiapan kerja, skill yang terbentuk, serta cara mencatatnya sebagai bukti kompetensi di laporan akhir dan CV.
+          </p>
+
+          <section id="perbedaan-pkl" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Saja Tugas PKL Digital Marketing yang Sebenarnya Dikerjakan?</h2>
+            <p>
+              Tugas PKL digital marketing sebenarnya mencakup produksi konten, optimasi SEO, analisis data, dan kampanye dengan output terukur, berbeda dari PKL administratif yang membantu urusan kantor. Perbedaan paling jelas antara PKL berkualitas dan PKL administratif terletak pada output: peserta PKL berkualitas menghasilkan sesuatu yang tayang, terjadwal, atau terukur setiap minggu dengan review mentor praktisi, sedangkan PKL administratif berisi pekerjaan berulang tanpa hasil portofolio yang layak dicantumkan di CV.
+            </p>
+            <p>
+              Kebutuhan pasar menjelaskan mengapa pengalaman proyek nyata penting. Wakil Menteri Komunikasi dan Digital Nezar Patria menyampaikan pada Februari 2026 bahwa Indonesia membutuhkan sekitar 12 juta talenta digital pada 2030, sementara pasokan yang tersedia baru sekitar 3 juta orang (dilaporkan Bisnis.com). Komdigi juga menargetkan sedikitnya 450 ribu talenta digital baru per tahun hingga 2030 (dilaporkan Selular.ID, Juni 2025). Lulusan yang sudah memegang proyek nyata berada di posisi lebih kuat untuk mengisi kesenjangan tersebut.
+            </p>
+            <p>
+              <a href="/" class="text-tc-accent hover:underline">Info Magang Malang</a> menjalankan program <a href="/program/pkl-smk" class="text-tc-accent hover:underline">PKL Siswa SMK</a> dan <a href="/program/magang-mahasiswa" class="text-tc-accent hover:underline">Magang Mahasiswa</a> berbasis proyek nyata di Kota Malang. PKL Siswa SMK terbuka untuk jurusan Digital Marketing, Bisnis Digital, Pemasaran, DKV, Multimedia, RPL, dan TKJ, sedangkan Magang Mahasiswa difokuskan untuk jurusan Informatika. Durasi standar program adalah 3 hingga 6 bulan dengan sistem WFH, hybrid, atau onsite di Malang sesuai ketentuan sekolah atau kampus.
+            </p>
+          </section>
+
+          <section id="sepuluh-proyek" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">10 Proyek Nyata Tugas PKL Digital Marketing di Dunia Industri</h2>
+            <p>
+              Sepuluh proyek tugas PKL digital marketing meliputi riset keyword, artikel SEO, kalender konten, copywriting, desain, video pendek, audit kompetitor, CMS, analisis data, dan kampanye. Daftar ini juga menjadi gambaran jobdesk PKL digital marketing yang sehat bagi siswa SMK maupun mahasiswa.
+            </p>
+
+            <!-- Gambar 2 -->
+            <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+              <img 
+                src={img2Path} 
+                alt="Daftar 10 proyek tugas PKL digital marketing mulai dari riset keyword sampai analisis data" 
+                class="w-full h-auto max-h-[380px] object-cover"
+                loading="lazy"
+              />
+              <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+                Ringkasan 10 proyek nyata tugas PKL Digital Marketing dari riset keyword hingga analisis data performa.
+              </figcaption>
+            </figure>
+
+            <div class="space-y-4">
+              <div>
+                <h3 class="text-lg font-bold text-white">1. Riset Keyword dan Membaca Pola Pencarian Audiens</h3>
+                <p>Keyword research adalah proses mencari kata dan frasa yang diketik audiens di mesin pencari. Peserta mengumpulkan puluhan keyword, mengelompokkannya berdasarkan tujuan pencarian (informational, commercial, transactional), lalu menyusunnya menjadi daftar topik konten dengan output spreadsheet keyword siap pakai.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">2. Menulis Artikel SEO yang Terstruktur dan Siap Tayang</h3>
+                <p>SEO (Search Engine Optimization) adalah upaya membuat halaman web mudah ditemukan di Google. Peserta menulis artikel dengan struktur heading jelas, jawaban langsung di awal, dan data terverifikasi sesuai panduan Google Search Central dengan output artikel tayang dan terpantau di Search Console.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">3. Merancang Kalender Konten Media Sosial Berbasis Tren</h3>
+                <p>Content calendar adalah jadwal publikasi konten yang memuat tanggal, platform, tema, format, dan tujuan unggahan. Peserta memantau tren, menentukan tema utama konten, lalu menyusun jadwal satu bulan sebagai acuan produksi tim.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">4. Menulis Copywriting untuk Caption, Promo, dan Halaman Penawaran</h3>
+                <p>Copywriting adalah penulisan teks yang mendorong pembaca mengambil tindakan, seperti membeli, mendaftar, atau bertanya. Peserta menulis caption, teks promo, dan kerangka halaman penawaran dengan ajakan bertindak jelas yang sudah direvisi mentor.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">5. Mendesain Konten Visual Feed dan Carousel Sesuai Identitas Brand</h3>
+                <p>Peserta membuat desain feed dan carousel dengan warna, font, dan gaya visual konsisten sesuai identitas brand, melatih kemampuan menyampaikan satu pesan jelas per slide dengan output file desain siap unggah.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">6. Membuat Konsep, Skrip, dan Editing Video Pendek (Reels / TikTok)</h3>
+                <p>Peserta menyusun ide, menulis skrip tiga bagian (hook, isi, ajakan bertindak), merekam, lalu mengedit video di bawah satu menit sesuai jadwal produksi dengan output video siap publikasi.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">7. Melakukan Audit Konten dan Membedah Strategi Kompetitor</h3>
+                <p>Audit konten memeriksa konten yang sudah ada untuk menentukan mana yang perlu diperbarui atau digabung, sekaligus membandingkan topik dan frekuensi unggahan pesaing bisnis klien dengan output laporan temuan dan rekomendasi perbaikan.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">8. Mengelola Publikasi dan Optimasi Teknis di CMS Website</h3>
+                <p>CMS (Content Management System) seperti WordPress atau Blogspot dipakai untuk mengunggah artikel, mengisi title tag, meta description, slug, alt text gambar, dan tautan internal hingga halaman tayang dengan pengaturan teknis lengkap.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">9. Membaca Data Performa Konten Lewat Insight dan Search Console</h3>
+                <p>Peserta merangkum metrik mingguan dari insight media sosial dan klik, impresi, serta posisi halaman di Google Search Console untuk menyimpulkan konten mana yang layak diulang dalam laporan performa satu halaman.</p>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-white">10. Membantu Eksekusi Kampanye Digital dan Optimasi Profil Bisnis Online</h3>
+                <p>Peserta membantu menjalankan kampanye promosi, merapikan profil bisnis di Google Maps serta media sosial, dan memantau respons audiens dengan output catatan kampanye dan profil bisnis teroptimasi.</p>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Proyek</th>
+                    <th class="p-3 font-bold">Output yang Bisa Dibuktikan</th>
+                    <th class="p-3 font-bold">Skill Utama</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr><td class="p-3 font-semibold text-white">Riset keyword</td><td class="p-3">Spreadsheet keyword dan daftar topik</td><td class="p-3">Analisis dan riset</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Artikel SEO</td><td class="p-3">Artikel tayang dan terindeks</td><td class="p-3">Menulis dan SEO</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Kalender konten</td><td class="p-3">Jadwal publikasi satu bulan</td><td class="p-3">Perencanaan</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Copywriting</td><td class="p-3">Caption dan teks promo</td><td class="p-3">Persuasi tulisan</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Desain visual</td><td class="p-3">Feed dan carousel</td><td class="p-3">Desain grafis</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Video pendek</td><td class="p-3">Reels atau TikTok tayang</td><td class="p-3">Storytelling visual</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Audit dan kompetitor</td><td class="p-3">Laporan temuan</td><td class="p-3">Berpikir kritis</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">CMS website</td><td class="p-3">Halaman tayang dan rapi</td><td class="p-3">Teknis web</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Analisis data</td><td class="p-3">Laporan performa</td><td class="p-3">Membaca angka</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Kampanye dan profil bisnis</td><td class="p-3">Catatan kampanye</td><td class="p-3">Eksekusi dan evaluasi</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="mental-siap-kerja" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Tugas PKL Digital Marketing Mana yang Paling Cepat Melatih Mental Siap Kerja?</h2>
+            <p>
+              Penulisan artikel SEO dan analisis data performa konten paling cepat melatih mental siap kerja karena hasilnya publik, terukur, dan langsung dievaluasi mentor. Ada tiga alasan dua proyek tersebut efektif bagi peserta pemula: hasilnya publik sehingga melatih tanggung jawab kualitas sebelum tayang, tenggat serta revisi mentor membiasakan ritme kerja profesional, dan metrik klik, impresi, serta status indeks menunjukkan dampak kerja secara objektif.
+            </p>
+            <p>
+              Proyek lain tetap penting sebagai pelengkap: desain dan video melatih sisi kreatif, sedangkan kalender konten melatih perencanaan. Calon peserta dapat melihat gambaran program berbasis proyek di <a href="/program" class="text-tc-accent hover:underline">daftar program Info Magang Malang</a>.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/logbook-pkl" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA DOKUMENTASI PROGRES</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Logbook PKL: Fungsi, Format, dan Cara Mengisinya &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="adaptasi-pemula" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apakah Pemula Bisa Langsung Mengerjakan Tugas PKL Digital Marketing?</h2>
+            <p>
+              Pemula bisa mengerjakan proyek nyata sejak minggu pertama bila dibimbing bertahap oleh mentor, dengan target bergerak dari tugas terarah menuju proyek mandiri. Info Magang Malang membimbing peserta PKL SMK dari nol sampai mampu membuat website dan artikel SEO, dengan pendampingan jurnal PKL dan monitoring guru.
+            </p>
+            <ul class="list-disc pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Minggu 1 sampai 2:</strong> Peserta mengenal alat kerja, membaca contoh hasil kerja, dan mengerjakan tugas kecil dengan arahan langsung.</li>
+              <li><strong class="text-white">Minggu 3 sampai 6:</strong> Peserta memegang satu proyek penuh, misalnya satu artikel SEO atau satu kalender konten, dengan revisi dari mentor.</li>
+              <li><strong class="text-white">Bulan kedua dan seterusnya:</strong> Peserta mengelola beberapa proyek paralel, menyusun laporan performa, dan mulai bekerja dengan arahan minimal.</li>
+            </ul>
+            <p class="text-xs italic">
+              Angka minggu bersifat contoh alur belajar realistis pada program berdurasi 3 hingga 6 bulan, bukan jaminan hasil seragam setiap peserta.
+            </p>
+          </section>
+
+          <section id="skill-terlatih" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Skill Apa Saja yang Terlatih dari Tugas PKL Digital Marketing?</h2>
+            <p>
+              Tugas PKL digital marketing melatih hard skill seperti keyword research, SEO writing, desain, editing video, dan analisis data, serta soft skill komunikasi dan manajemen waktu.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Hard Skills Teknis yang Dicari Industri Digital</h3>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Keyword research dan penulisan artikel SEO.</li>
+              <li>Copywriting untuk media sosial dan halaman penawaran.</li>
+              <li>Desain visual dan editing video pendek.</li>
+              <li>Pengelolaan CMS website dan optimasi on-page (title, meta description, alt text, tautan internal).</li>
+              <li>Pembacaan data lewat insight platform dan Google Search Console.</li>
+            </ul>
+
+            <h3 class="text-lg font-bold text-white">Soft Skills Komunikasi, Manajemen Waktu, dan Problem Solving</h3>
+            <p>
+              Selama PKL, komunikasi terlatih lewat revisi dan diskusi dengan mentor, manajemen waktu terlatih lewat tenggat publikasi, dan problem solving terlatih ketika performa konten belum sesuai target sehingga peserta menelusuri penyebabnya. Program Info Magang Malang juga mempertemukan peserta lintas jurusan teknis dan kreatif, sehingga kolaborasi tim menjadi latihan harian.
+            </p>
+          </section>
+
+          <section id="dokumentasi-kompetensi" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Cara Mendokumentasikan Tugas PKL sebagai Bukti Kompetensi?</h2>
+            <p>
+              Dokumentasikan tugas PKL dengan logbook harian berisi target, tindakan, dan output berbukti, lalu rangkum menjadi satu halaman proyek untuk laporan akhir dan CV.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Membuat Logbook Kerja Berbasis Target dan Output Nyata</h3>
+            <p>Gunakan empat kolom pada setiap entri harian di <a href="/blog/logbook-pkl" class="text-tc-accent hover:underline">logbook PKL</a>:</p>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li><strong class="text-white">Target hari ini:</strong> misalnya menulis satu artikel SEO sepanjang 1.000 kata.</li>
+              <li><strong class="text-white">Tindakan:</strong> misalnya riset keyword, menyusun outline, menulis draf, dan revisi.</li>
+              <li><strong class="text-white">Output:</strong> misalnya tautan artikel tayang atau tangkapan layar hasil desain.</li>
+              <li><strong class="text-white">Catatan evaluasi:</strong> misalnya masukan mentor dan hal yang diperbaiki besok.</li>
+            </ul>
+
+            <h3 class="text-lg font-bold text-white">Menyusun Ringkasan Proyek untuk Laporan Akhir PKL dan CV</h3>
+            <p>
+              Ringkas setiap proyek dengan pola masalah, tindakan, dan hasil. Contoh format untuk CV: <em class="text-white">"Menulis 8 artikel SEO selama 2 bulan, 6 artikel terindeks Google dan mulai menerima impresi di Search Console."</em> Angka pada contoh ini hanya ilustrasi format sehingga peserta wajib mengganti dengan data miliknya sendiri.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Batasan Etika Saat Mencatat Data Proyek Perusahaan</h3>
+            <p>
+              Data klien dan perusahaan bersifat rahasia kecuali ada izin tertulis atau lisan dari pembimbing. Hindari mencantumkan data keuangan, kata sandi, akses akun, dan data pribadi pelanggan di logbook atau laporan. Bila angka perlu ditampilkan, gunakan rentang atau persentase dan minta persetujuan mentor sebelum mempublikasikannya.
+            </p>
+          </section>
+
+          <section id="contoh-hasil" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Seperti Apa Contoh Hasil Nyata dari Proyek PKL Digital Marketing?</h2>
+            <p>
+              Hasil nyata proyek PKL digital marketing berupa artikel terindeks Google, konten media sosial terjadwal konsisten, dan laporan performa yang memuat angka klik serta jangkauan.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Contoh Output Proyek Penulisan Artikel SEO yang Terindeks Google</h3>
+            <p>
+              Artikel dianggap berhasil bila memenuhi tiga indikator: halaman tayang di website dengan struktur heading rapi, status halaman terindeks dapat dicek lewat fitur URL Inspection di Google Search Console, serta halaman mulai menerima impresi pencarian bersama posisi rata-rata keyword dan jumlah klik per bulan.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Contoh Output Perencanaan dan Eksekusi Konten Media Sosial</h3>
+            <p>
+              Tabel berikut memuat contoh format target bulanan yang dapat disesuaikan dengan arahan mentor, bukan data hasil peserta tertentu:
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-tc-border bg-tc-bg">
+              <table class="w-full text-left text-xs md:text-sm border-collapse">
+                <thead class="bg-tc-card text-white border-b border-tc-border">
+                  <tr>
+                    <th class="p-3 font-bold">Indikator</th>
+                    <th class="p-3 font-bold">Contoh Format Target Bulanan</th>
+                    <th class="p-3 font-bold">Cara Membuktikan</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-tc-border/60 text-tc-muted">
+                  <tr><td class="p-3 font-semibold text-white">Artikel tayang</td><td class="p-3">Jumlah artikel sesuai arahan mentor</td><td class="p-3">Tautan artikel</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Artikel terindeks</td><td class="p-3">Persentase artikel terindeks</td><td class="p-3">URL Inspection di Search Console</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Konsistensi publikasi</td><td class="p-3">Unggahan sesuai kalender konten</td><td class="p-3">Tangkapan layar jadwal dan unggahan</td></tr>
+                  <tr><td class="p-3 font-semibold text-white">Jangkauan konten</td><td class="p-3">Kenaikan reach dibanding bulan lalu</td><td class="p-3">Insight platform</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="langkah-selanjutnya" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Langkah Selanjutnya Setelah Memahami Tugas PKL Digital Marketing</h2>
+            <p>
+              Pilih tempat PKL yang memberi tugas PKL digital marketing berbasis proyek nyata, mentor praktisi, dan output terukur. Kunjungi <a href="/" class="text-tc-accent hover:underline">Info Magang Malang</a> untuk melihat pilihan program <a href="/program/pkl-smk" class="text-tc-accent hover:underline">PKL Siswa SMK</a> dan <a href="/program/magang-mahasiswa" class="text-tc-accent hover:underline">Magang Mahasiswa</a>, lalu buka halaman <a href="/kontak" class="text-tc-accent hover:underline">Kontak Info Magang Malang</a> untuk melihat lokasi operasional di Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru, Kota Malang, Jawa Timur 65141.
+            </p>
+            <p>
+              Untuk menanyakan kuota terbaru dan jalur pendaftaran, <a href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20tanya%20kuota%20PKL%20Digital%20Marketing." target="_blank" rel="noopener noreferrer" class="text-tc-accent hover:underline">chat tim Info Magang Malang via WhatsApp</a> pada hari kerja pukul 08.00 sampai 17.00 WIB.
+            </p>
+
+            <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2 text-xs">
+              <h3 class="text-sm font-bold text-white">Sumber Data &amp; Referensi</h3>
+              <ul class="list-disc pl-5 space-y-1">
+                <li>Bisnis.com, &quot;Komdigi Sebut Urgensi Siapkan Talenta Digital&quot;, 11 Februari 2026 (kebutuhan sekitar 12 juta talenta digital pada 2030 dan pasokan sekitar 3 juta).</li>
+                <li>Selular.ID, &quot;Pemerintah Targetkan 450 Ribu Talenta Digital Per Tahun&quot;, Juni 2025.</li>
+                <li>Google Search Central, dokumentasi panduan konten yang bermanfaat dan Search Console.</li>
+                <li>Halaman resmi program Info Magang Malang (durasi, sistem pelaksanaan, jurusan, dan layanan peserta).</li>
+              </ul>
+            </div>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            YP
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName} (YUL)</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Verified Author</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim Editorial Info Magang Malang. Menyusun panduan PKL dan magang bidang digital marketing, SEO, dan pengembangan web berdasarkan alur program praktik berbasis proyek nyata di Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Ingin Merasakan Tugas PKL Digital Marketing Berbasis Proyek Nyata?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Konsultasikan kuota penerimaan siswa SMK dan alur pengajuan surat permohonan ke admin Info Magang Malang via WhatsApp.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20tanya%20kuota%20PKL%20Digital%20Marketing." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Tanya Kuota PKL via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">Pertanyaan yang Sering Diajukan Seputar Tugas PKL Digital Marketing</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa saja tugas PKL digital marketing yang umum dikerjakan?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tugas PKL digital marketing yang umum mencakup riset keyword, penulisan artikel SEO, penyusunan kalender konten, copywriting, desain feed dan carousel, pembuatan video pendek, audit konten, pengelolaan CMS website, analisis data performa, dan bantuan eksekusi kampanye digital. Setiap tugas idealnya menghasilkan output yang bisa dibuktikan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa bedanya PKL digital marketing berkualitas dengan PKL administratif?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                PKL digital marketing berkualitas menghasilkan output publik dan terukur, seperti artikel tayang, konten terjadwal, dan laporan performa, serta dibimbing mentor praktisi. PKL administratif berisi pekerjaan berulang seperti menyalin data atau mengurus berkas, tanpa review dan tanpa hasil yang layak masuk portofolio atau CV peserta.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah siswa SMK pemula bisa langsung mengerjakan proyek nyata?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Bisa, selama tempat PKL menyediakan bimbingan bertahap dari dasar. Peserta mulai dari tugas kecil dengan arahan langsung, lalu memegang satu proyek penuh dengan revisi mentor, dan akhirnya mengelola beberapa proyek sendiri. Pengalaman sebelumnya tidak wajib, yang dibutuhkan adalah kemauan belajar dan disiplin mencatat progres.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana mencatat progres PKL agar terlihat terukur di laporan dan CV?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Catat logbook harian dengan empat kolom, yaitu target, tindakan, output, dan catatan evaluasi. Lampirkan bukti berupa tautan atau tangkapan layar. Pada laporan akhir dan CV, ringkas setiap proyek dengan pola masalah, tindakan, hasil, serta angka milik peserta sendiri, dan hindari data rahasia perusahaan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama pemula beradaptasi sampai bisa memegang proyek mandiri?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Pada program PKL berdurasi 3 sampai 6 bulan, alur belajar yang realistis adalah dua minggu pertama untuk pengenalan, minggu ketiga sampai keenam untuk memegang satu proyek penuh, dan bulan kedua untuk bekerja lebih mandiri. Kecepatan tiap peserta berbeda dan bergantung pada bimbingan serta konsistensi latihan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Di mana tempat PKL digital marketing berbasis proyek nyata di Malang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Info Magang Malang menyediakan program PKL Siswa SMK dan Magang Mahasiswa berbasis proyek nyata di Kota Malang dengan bimbingan mentor praktisi, jurnal PKL, dan sertifikat kelulusan. Alamat operasionalnya ada di halaman Kontak, dengan jam layanan Senin sampai Jumat pukul 08.00 sampai 17.00 WIB.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">10 Proyek Nyata PKL</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Riset keyword, artikel SEO, desain carousel, video pendek, CMS, dan analisis Search Console sebagai bekal portofolio kerja.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Info%20Magang%20Malang%2C%20saya%20ingin%20tanya%20kuota%20PKL%20Digital%20Marketing." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/pkl-digital-marketing-malang-riset-keyword.webp" alt="Siswa SMK praktik riset keyword dalam program pkl digital marketing malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">PKL Digital Marketing • 14 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/pkl-digital-marketing-malang">
+                    PKL Digital Marketing Malang, Apa aja sih yang Dikerjakan?
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/Siswa-SMK-mengerjakan-tugas-PKL.webp" alt="Siswa SMK mengerjakan tugas PKL bisnis digital Malang bersama mentor di Gemilang Training" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">PKL Bisnis Digital • 14 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/pkl-bisnis-digital-malang">
+                    PKL Bisnis Digital Malang, Tugas dan Beda dari BDP
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>
