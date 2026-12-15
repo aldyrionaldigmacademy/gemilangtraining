@@ -522,7 +522,7 @@ export const portofolios: PortofolioItem[] = [
     subtitle: "Kolaborasi dan integrasi kurikulum magang terapan Gemilang Training bersama 3 mahasiswa Universitas Yudharta Pasuruan berfokus pada pengembangan platform web modern dan proyek industri riil.",
     desc: "Kolaborasi dan integrasi kurikulum magang terapan Gemilang Training bersama 3 mahasiswa Universitas Yudharta Pasuruan. Berfokus pada pengembangan platform web modern, optimasi ekosistem digital, serta eksekusi proyek riil industri.",
     tags: ["Kemitraan Universitas", "Magang Mahasiswa", "Informatika", "Web Engineering", "Project Industri"],
-    img: "/assets/img/yudharta.webp",
+    img: "/assets/img/magang-mahasiswa-informatika-malang-1.webp",
     stats: [
       { icon: "speedometer", value: "3 Proyek", label: "Platform Web Produksi Live" },
       { icon: "clock", value: "6 Bulan", label: "Masa Magang Terstruktur Penuh" },

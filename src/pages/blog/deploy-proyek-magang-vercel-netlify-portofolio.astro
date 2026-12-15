@@ -1,0 +1,453 @@
+---
+// src/pages/blog/deploy-proyek-magang-vercel-netlify-portofolio.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Deploy Proyek Magang ke Vercel dan Netlify";
+const pageDesc = "Pelajari cara deploy proyek magang ke Vercel dan Netlify untuk portofolio siap pakai. Hubungi tim kami lewat WhatsApp untuk info program magang.";
+const publishDate = "2026-12-15";
+const publishIsoDate = "2026-12-15T11:00:00+07:00";
+const pageSlug = "/blog/deploy-proyek-magang-vercel-netlify-portofolio";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/deploy-proyek-magang-vercel-netlify-1.webp";
+const img2Path = "/assets/img/deploy-proyek-magang-vercel-netlify-2.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "deploy proyek magang ke Vercel, deploy Netlify, deployment website, build, variabel lingkungan, portofolio website live";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Deploy Proyek Magang ke Vercel dan Netlify untuk Portofolio Siap Pakai",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${pageUrl}#howto`,
+      "name": "Langkah Deploy Proyek Magang ke Vercel dan Netlify",
+      "description": "Tahapan mempublikasikan proyek website magang agar siap menjadi tautan portofolio live.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Pastikan build lokal bersih dan kode tersimpan di repositori",
+          "text": "Jalankan perintah build di lingkungan pengembangan tanpa kesalahan sebelum mempublikasikan kode."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Hubungkan repositori dan atur konfigurasi build",
+          "text": "Sambungkan repositori Git ke platform hosting, tentukan perintah build, direktori hasil build, dan atur variabel lingkungan rahasia di dashboard."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Verifikasi hasil publikasi dan catat untuk portofolio",
+          "text": "Periksa seluruh halaman utama, tautan internal, tampilan seluler, serta fitur interaktif atau API setelah tautan live terbuka."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah deploy ke Vercel dan Netlify berbayar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kebijakan harga platform dapat berubah dan bergantung pada paket yang dipilih. Peserta sebaiknya memeriksa kebijakan terbaru di situs resmi masing-masing platform sebelum memutuskan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah harus menggunakan domain sendiri?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak wajib. Domain bawaan dari platform sudah cukup untuk latihan dan portofolio awal. Domain khusus dapat ditambahkan jika proyek sudah siap digunakan lebih luas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana jika website tidak tampil setelah deploy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Periksa log build, pastikan direktori hasil build sudah benar, dan pastikan rute halaman tidak rusak. Pemeriksaan bertahap biasanya membantu menemukan penyebab masalah."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Mahasiswa informatika memantau proses publikasi proyek website di laptop"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Mahasiswa informatika memantau proses publikasi proyek website di laptop" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Deployment &amp; Hosting" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Deployment &amp; Hosting</span>
+            <time datetime={publishIsoDate}>15 Desember 2026 • 11:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Deploy Proyek Magang ke Vercel dan Netlify untuk Portofolio Siap Pakai
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Deploy proyek magang ke Vercel dan Netlify berarti mempublikasikan website dari lingkungan pengembangan ke internet agar bisa diakses dan ditunjukkan sebagai portofolio.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Mahasiswa informatika memantau proses publikasi proyek website di laptop" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Mahasiswa informatika memantau proses publikasi proyek website ke server hosting di laptop.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#pengertian-deployment" class="hover:text-tc-accent transition-colors">1. Apa itu deployment dan mengapa penting untuk mahasiswa?</a></li>
+              <li><a href="#perbedaan-vercel-netlify" class="hover:text-tc-accent transition-colors">2. Perbedaan Vercel dan Netlify secara umum</a></li>
+              <li><a href="#langkah-deploy" class="hover:text-tc-accent transition-colors">3. Langkah deploy proyek magang dan menyiapkan variabel lingkungan</a></li>
+              <li><a href="#keunggulan-live" class="hover:text-tc-accent transition-colors">4. Mengapa website live lebih kuat dan contoh penerapan lokal</a></li>
+              <li><a href="#kesalahan-pengecekan" class="hover:text-tc-accent transition-colors">5. Kesalahan umum, pengecekan pasca-deploy, dan menangani error</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ Deploy Proyek Magang</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Deployment adalah proses menaruh proyek website di server atau platform hosting agar dapat diakses publik.</li>
+              <li>Vercel dan Netlify sering dipakai untuk website modern karena proses publikasinya terhubung dengan repositori kode.</li>
+              <li>Website yang sudah live lebih mudah ditunjukkan kepada perekrut daripada tangkapan layar.</li>
+              <li>Pemilihan platform mengikuti arahan mentor dan kebutuhan proyek masing-masing.</li>
+            </ul>
+          </div>
+
+          <section id="pengertian-deployment" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu Deployment dan Mengapa Penting untuk Mahasiswa?</h2>
+            <p>
+              Deployment adalah tahap ketika proyek website dipindahkan dari komputer pengembang ke platform yang terhubung dengan internet. Setelah tahap ini selesai, siapa pun yang memiliki tautannya dapat membuka website tersebut.
+            </p>
+            <p>
+              Bagi mahasiswa, deployment menunjukkan bahwa proyek benar-benar siap dipakai. Banyak tugas kuliah berhenti di folder laptop, sedangkan proyek yang live memperlihatkan kemampuan menyelesaikan pekerjaan sampai ke tahap akhir. Deployment juga melatih kebiasaan berpikir tentang lingkungan kerja karena kode yang berjalan di laptop belum tentu berjalan sama di server tanpa konfigurasi yang tepat.
+            </p>
+          </section>
+
+          <section id="perbedaan-vercel-netlify" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Perbedaan Vercel dan Netlify secara Umum?</h2>
+            <p>
+              Vercel dan Netlify sama-sama menyediakan layanan hosting untuk website modern dengan proses publikasi yang relatif sederhana. Keduanya dapat membaca repositori kode dan menjalankan proses build secara otomatis setiap ada perubahan.
+            </p>
+            <p>
+              Perbedaannya terletak pada fitur tambahan, cara konfigurasi, serta ekosistem framework yang paling sering didukung. Karena itu, pemilihan platform sebaiknya mempertimbangkan jenis proyek dan arahan mentor. Peserta yang sudah memahami konsep dasar satu platform biasanya lebih cepat beradaptasi dengan platform lain karena alur kerjanya serupa.
+            </p>
+          </section>
+
+          <section id="langkah-deploy" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Langkah Deploy Proyek Magang Agar Siap Portofolio?</h2>
+            <p>
+              Langkah pertama adalah memastikan proyek sudah tersimpan dalam repositori kode dan dapat dijalankan dengan perintah build tanpa kesalahan. Tahap ini penting karena sebagian besar kegagalan publikasi berawal dari build yang belum bersih. Langkah berikutnya adalah menghubungkan repositori dengan platform hosting, mengatur perintah build, lalu menentukan direktori hasil build sebelum memantau proses melalui log.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Cara Menyiapkan Variabel Lingkungan dan Membaca Build Gagal?</h3>
+            <p>
+              Variabel lingkungan dipakai untuk menyimpan informasi sensitif seperti kunci akses API. Nilainya sebaiknya diatur langsung di dashboard platform, bukan ditulis di dalam kode yang dipublikasikan, sehingga konfigurasi pengembangan dan produksi terpisah aman. Jika build gagal, buka log build dan cari baris pertama yang menunjukkan kesalahan, lalu perbaiki di lingkungan pengembangan sebelum mengirim ulang pembaruan.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Tampilan website portofolio yang sudah live di layar tablet di meja kerja" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Tampilan website portofolio yang sudah live dan responsif di layar perangkat mobile.
+            </figcaption>
+          </figure>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/magang-web-engineering-integrasi-api-deployment" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA KURIKULUM ENGINEERING</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Magang Web Engineering Integrasi API, Deployment Vercel, dan Optimasi PageSpeed &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="keunggulan-live" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Website Live Lebih Kuat daripada Tangkapan Layar?</h2>
+            <p>
+              Website yang live memungkinkan perekrut mencoba fitur secara langsung. Mereka dapat melihat kecepatan muat, responsivitas tampilan, dan cara website merespons interaksi tanpa perlu percaya pada klaim tertulis. Tautan yang berfungsi menjadi bukti nyata kesiapan mengelola publikasi.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Contoh Penerapan pada Website Usaha Lokal di Batu?</h3>
+            <p>
+              Sebagai contoh ilustrasi, website usaha wisata di Batu seperti Batu Offroad Adventure dapat dipublikasikan dengan struktur halaman sederhana yang menjelaskan kegiatan, lokasi, dan cara menghubungi. Contoh ini hanya untuk latihan teknis dan bukan klaim tentang website bisnis tersebut, guna melatih pemahaman akan tampilan seluler yang cepat serta informasi kontak yang mudah diakses.
+            </p>
+          </section>
+
+          <section id="kesalahan-pengecekan" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Saja Kesalahan Umum saat Deploy Proyek Magang?</h2>
+            <p>
+              Kesalahan umum mencakup mengunggah kunci akses ke repositori publik, lupa memperbarui konfigurasi setelah berpindah lingkungan, dan tidak menguji hasil build di perangkat seluler. Kesalahan lain adalah menganggap deployment selesai begitu tautan terbuka tanpa memeriksa rute internal maupun respons formulir.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Saja yang Perlu Dicek Setelah Website Berhasil Dipublikasikan?</h3>
+            <p>
+              Setelah tautan terbuka, periksa semua halaman utama, tautan internal, tampilan layar kecil, serta formulir dan respons API (baik dalam kondisi normal maupun gagal merespons). Langkah terakhir adalah mencatat tautan final, teknologi yang digunakan, dan peran pribadi dalam proyek untuk memudahkan penjelasan saat wawancara.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Menghadapi Kesalahan Saat Proyek Berjalan?</h3>
+            <p>
+              Catat gejala secara sistematis dan lakukan perubahan satu per satu agar penyebab kesalahan mudah dilacak. Apabila kendala belum terselesaikan, siapkan ringkasan masalah berisi pesan error, langkah yang sudah dicoba, dan hasil yang diharapkan sebelum berkonsultasi ke mentor.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan Praktis</p>
+              <p class="text-tc-muted text-xs italic">
+                Deploy proyek magang ke Vercel atau Netlify mengubah tugas laptop menjadi portofolio live siap tunjuk. Untuk memahami program yang melatih praktik ini, kunjungi <a href="/program/magang-mahasiswa" class="text-tc-accent hover:underline">Program Magang Mahasiswa</a>.
+              </p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan teknis deployment website, build pipeline, dan pengembangan portofolio live mahasiswa di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Mau Bangun Portofolio Website Live Saat Magang di Malang?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Pelajari deployment, GitHub workflow, dan optimasi website nyata di Program Magang Mahasiswa. Hubungi admin kami lewat WhatsApp untuk info kuota.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20program%20Magang%20Mahasiswa%20dan%20proyek%20deployment." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Tanya Program Magang via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Deploy Proyek Magang ke Vercel &amp; Netlify</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah deploy ke Vercel dan Netlify berbayar?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Kebijakan harga platform dapat berubah dan bergantung pada paket yang dipilih. Peserta sebaiknya memeriksa kebijakan terbaru di situs resmi masing-masing platform sebelum memutuskan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah harus menggunakan domain sendiri?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Tidak wajib. Domain bawaan dari platform sudah cukup untuk latihan dan portofolio awal. Domain khusus dapat ditambahkan jika proyek sudah siap digunakan lebih luas.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana jika website tidak tampil setelah deploy?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Periksa log build, pastikan direktori hasil build sudah benar, dan pastikan rute halaman tidak rusak. Pemeriksaan bertahap biasanya membantu menemukan penyebab masalah.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Deploy &amp; Portofolio Live</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Publikasikan proyek Astro atau web modernmu secara langsung ke Vercel maupun Netlify dengan bimbingan mentor praktisi.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20program%20Magang%20Mahasiswa." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/magang-web-engineering-api-deployment-1.webp" alt="Mahasiswa informatika meninjau kode proyek website di laptop saat sesi bimbingan mentor" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Web Engineering • 15 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/magang-web-engineering-integrasi-api-deployment">
+                    Magang Web Engineering Integrasi API dan Deployment
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/fokus-mengetik-perintah-Git.webp" alt="Mahasiswa mengetik perintah Git di terminal" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Alur Kerja Git</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/git-dan-github-untuk-pemula">
+                    Git dan GitHub untuk Pemula Saat Magang Web
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

@@ -6,7 +6,14 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://infomagangmalang.web.id',
-  integrations: [sitemap()],
+  trailingSlash: 'never',
+  integrations: [
+    sitemap({
+      filter: (page) =>
+        !page.endsWith('/portfolio/detail') &&
+        !page.endsWith('/sitemap.xml')
+    })
+  ],
   redirects: {
     '/sitemap.xml': '/sitemap-index.xml',
     '/portfolio/detail': '/portofolio/redesain-website-bisnis-edukasi'

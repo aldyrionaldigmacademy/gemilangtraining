@@ -1,0 +1,495 @@
+---
+// src/pages/blog/magang-web-engineering-integrasi-api-deployment.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Magang Web Engineering Integrasi API dan Deployment";
+const pageDesc = "Ikuti magang web engineering untuk mahasiswa informatika dengan praktik integrasi API, deployment, dan optimasi PageSpeed. Konsultasi pendaftaran via WhatsApp.";
+const publishDate = "2026-12-15";
+const publishIsoDate = "2026-12-15T09:00:00+07:00";
+const pageSlug = "/blog/magang-web-engineering-integrasi-api-deployment";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/magang-web-engineering-api-deployment-1.webp";
+const img2Path = "/assets/img/magang-web-engineering-api-deployment-2.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "magang web engineering, integrasi API, deployment website, optimasi PageSpeed, magang mahasiswa informatika, portofolio website, Agile lintas jurusan";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Magang Web Engineering Tingkat Lanjut Integrasi API, Deployment Vercel, dan Optimasi PageSpeed",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah magang web engineering cocok untuk mahasiswa semester awal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Program ini umumnya lebih sesuai bagi mahasiswa yang sudah memiliki dasar pemrograman. Mahasiswa semester awal tetap bisa mempersiapkan diri dengan memperkuat dasar HTML, CSS, dan JavaScript sebelum mendaftar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa saja yang perlu disiapkan sebelum mengikuti program?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta sebaiknya menyiapkan laptop yang memadai, akun pengembangan dasar, dan kemampuan membaca dokumentasi dalam bahasa Inggris. Kebutuhan teknis lain dapat dikonfirmasi saat proses pendaftaran."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi magang web engineering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi umumnya berkisar 3 sampai 6 bulan, namun jadwal final mengikuti kalender kampus masing-masing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah hasil proyek bisa dimasukkan ke portofolio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya, hasil proyek yang sudah dipublikasikan dan disetujui pihak terkait dapat dimasukkan ke portofolio. Peserta perlu menjelaskan peran dan kontribusinya secara jujur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah program ini membantu persiapan kerja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Program membantu melatih kemampuan teknis, komunikasi tim, dan pengelolaan proyek. Kemampuan tersebut dapat dijelaskan saat melamar pekerjaan atau mengikuti seleksi."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Mahasiswa informatika meninjau kode proyek website di laptop saat sesi bimbingan mentor"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Mahasiswa informatika meninjau kode proyek website di laptop saat sesi bimbingan mentor" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Web Engineering" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Web Engineering</span>
+            <time datetime={publishIsoDate}>15 Desember 2026 • 09:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Magang Web Engineering Tingkat Lanjut Integrasi API, Deployment Vercel, dan Optimasi PageSpeed
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Magang web engineering tingkat lanjut melatih mahasiswa informatika membangun integrasi API, deployment, dan optimasi PageSpeed pada proyek website nyata bersama mentor praktisi.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Mahasiswa informatika meninjau kode proyek website di laptop saat sesi bimbingan mentor" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Mahasiswa informatika meninjau kode proyek website di laptop saat sesi bimbingan mentor.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#pengertian-web-engineering" class="hover:text-tc-accent transition-colors">1. Apa itu magang web engineering dan untuk siapa program ini cocok?</a></li>
+              <li><a href="#alur-kerja-proyek" class="hover:text-tc-accent transition-colors">2. Bagaimana alur kerja proyek, integrasi API, PageSpeed, dan deployment?</a></li>
+              <li><a href="#portofolio-keberhasilan" class="hover:text-tc-accent transition-colors">3. Membangun portofolio, faktor keberhasilan, dan kesalahan umum</a></li>
+              <li><a href="#memilih-program" class="hover:text-tc-accent transition-colors">4. Tips memilih program dan perbedaan dengan kursus biasa</a></li>
+              <li><a href="#persiapan-peserta" class="hover:text-tc-accent transition-colors">5. Persiapan peserta sebelum mulai magang dan kesimpulan praktis</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ Magang Web Engineering Tingkat Lanjut</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Inti</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Magang web engineering tingkat lanjut berfokus pada tiga kemampuan: menghubungkan website dengan API, mempublikasikan proyek secara live, dan menjaga kecepatan halaman.</li>
+              <li>Peserta bekerja pada proyek nyata sehingga hasilnya bisa dimasukkan ke portofolio website.</li>
+              <li>Mentor praktisi memberi review mingguan agar kualitas kode dan keputusan teknis dapat dievaluasi secara rutin.</li>
+              <li>Program berjalan dalam skema WFH, Hybrid, atau Onsite di Malang dengan durasi umumnya 3 sampai 6 bulan.</li>
+            </ul>
+          </div>
+
+          <section id="pengertian-web-engineering" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Itu Magang Web Engineering dan Mengapa Istilah Ini Dipakai?</h2>
+            <p>
+              Magang web engineering adalah program praktik yang mengajak mahasiswa memahami proses membangun website dari sisi teknis, mulai dari perancangan fitur, penghubungan data melalui API, hingga proses publikasi yang bisa diakses pengguna.
+            </p>
+            <p>
+              Istilah engineering dipakai karena fokusnya bukan sekadar membuat tampilan. Peserta belajar bagaimana komponen website saling terhubung, bagaimana data berpindah, dan bagaimana keputusan teknis memengaruhi pengalaman pengguna serta kestabilan sistem. Bagi mahasiswa Informatika dan Sistem Informasi, program ini menjadi jembatan antara materi kuliah dan kebutuhan industri. Konsep yang selama ini hanya dipelajari di kelas dapat langsung diuji pada proyek yang berjalan.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Untuk Siapa Program Magang Web Engineering Ini Cocok?</h3>
+            <p>
+              Program ini cocok untuk mahasiswa Informatika dan Sistem Informasi yang sudah memiliki dasar pemrograman dan ingin mendapatkan pengalaman proyek yang lebih mendekati dunia kerja. Peserta yang baru mulai belajar tetap dapat mengikuti, asalkan memiliki kemauan untuk membaca dokumentasi, bertanya ketika menemui kendala, dan menyelesaikan tugas tepat waktu. Tingkat kesulitan disesuaikan dengan arahan mentor dan kebutuhan proyek.
+            </p>
+            <p>
+              Program juga relevan bagi mahasiswa yang ingin memperkuat portofolio. Proyek yang sudah berjalan secara live lebih mudah dijelaskan saat wawancara dibandingkan kumpulan tugas yang hanya tersimpan di laptop.
+            </p>
+          </section>
+
+          <section id="alur-kerja-proyek" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Alur Kerja Proyek Magang Berjalan?</h2>
+            <p>
+              Alur kerja dimulai dari pemahaman kebutuhan proyek, dilanjutkan dengan perancangan fitur, pengerjaan kode, pengujian, dan publikasi. Setiap tahap dibahas bersama mentor agar peserta tidak bekerja tanpa arah.
+            </p>
+            <p>
+              Peserta juga terbiasa bekerja dalam simulasi tim Agile lintas jurusan. Rumpun Tech yang berisi web developer berkolaborasi dengan rekan dari rumpun Digital Business dan Creative Media, sehingga keputusan teknis selalu mempertimbangkan kebutuhan pengguna dan tujuan bisnis.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Peran Integrasi API dan Deployment Sejak Awal?</h3>
+            <p>
+              Integrasi API membuat website dapat mengambil dan mengirim data dari layanan lain, misalnya data pengguna, formulir, atau informasi produk. Peserta belajar membaca dokumentasi API, menguji permintaan data, dan menangani kondisi ketika layanan tidak merespons. Sementara itu, deployment yang dipikirkan sejak awal membuat proses publikasi tidak menjadi hambatan di akhir; peserta belajar menyiapkan konfigurasi, variabel lingkungan, dan struktur proyek yang mudah dipublikasikan ulang setiap ada perbaikan.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Peran Integrasi API dalam Website Modern?</h3>
+            <p>
+              Integrasi API adalah cara website berkomunikasi dengan layanan lain melalui aturan pertukaran data yang sudah disepakati. Hampir semua website modern memerlukan integrasi ini untuk menampilkan data dinamis atau memproses transaksi.
+            </p>
+            <p>
+              Dalam magang, peserta biasanya mulai dari API sederhana yang mengembalikan data dalam format JSON. Setelah itu, tantangan dinaikkan ke penanganan autentikasi sederhana, pengelolaan kesalahan, dan pembatasan jumlah permintaan. Praktik yang baik menjaga kunci akses tetap tersembunyi, tidak menaruhnya langsung di kode publik, dan memisahkan konfigurasi antara lingkungan pengembangan dengan lingkungan produksi.
+            </p>
+
+            <!-- Gambar 2 -->
+            <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+              <img 
+                src={img2Path} 
+                alt="Layar dua monitor menampilkan halaman website dan hasil pengujian kecepatan" 
+                class="w-full h-auto max-h-[380px] object-cover"
+                loading="lazy"
+              />
+              <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+                Layar dua monitor menampilkan halaman website dan hasil pengujian kecepatan PageSpeed.
+              </figcaption>
+            </figure>
+
+            <h3 class="text-lg font-bold text-white">Mengapa PageSpeed Penting untuk Website Magang?</h3>
+            <p>
+              PageSpeed adalah ukuran seberapa cepat halaman website dapat dimuat dan merespons interaksi pengguna. Kecepatan yang baik membuat pengunjung lebih nyaman dan membantu performa website di mesin pencari. Peserta belajar mengenali penyebab halaman lambat, seperti gambar berukuran besar, skrip yang tidak perlu, atau permintaan data yang berulang, lalu melakukan perbaikan satu per satu sambil mencatat dampaknya. Optimasi performa melatih disiplin berpikir karena setiap perubahan perlu diuji ulang agar tidak merusak fungsi yang sudah berjalan.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Itu Deployment dan Apa Manfaatnya bagi Portofolio?</h3>
+            <p>
+              Deployment adalah proses mempublikasikan proyek dari lingkungan pengembangan ke server atau platform hosting sehingga dapat diakses pengguna melalui internet. Platform seperti Vercel dan Netlify sering dipakai untuk proyek website statis maupun berbasis framework modern.
+            </p>
+            <p>
+              Bagi mahasiswa, website yang sudah live menjadi bukti nyata bahwa proyek benar-benar selesai. Tautan yang dapat dibuka langsung oleh perekrut jauh lebih meyakinkan daripada tangkapan layar. Peserta dilatih memahami perbedaan konfigurasi, cara membaca log publikasi, dan cara memperbaiki kesalahan build.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/deploy-proyek-magang-vercel-netlify-portofolio" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA PANDUAN DEPLOYMENT</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Deploy Proyek Magang ke Vercel dan Netlify untuk Portofolio Siap Pakai &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="portofolio-keberhasilan" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Pengalaman Membangun Portofolio Selama Magang?</h2>
+            <p>
+              Hasil kerja selama magang dapat dirapikan menjadi portofolio yang memuat deskripsi proyek, tantangan yang dihadapi, keputusan teknis, dan tautan website yang sudah live. Susunan seperti ini membantu perekrut memahami cara berpikir peserta, dengan tetap menjelaskan peran pribadi secara jujur bila dikerjakan dalam tim. Untuk melihat contoh karya alumni, pembaca dapat membuka halaman <a href="/portofolio" class="text-tc-accent hover:underline">Portofolio Karya Alumni</a> yang memuat hasil proyek yang telah diselesaikan peserta.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Saja Faktor yang Menentukan Keberhasilan Magang Web Engineering?</h3>
+            <p>
+              Keberhasilan magang bergantung pada kemampuan membaca dokumentasi, kebiasaan menulis kode yang rapi, dan keberanian bertanya ketika menemui kendala teknis. Faktor lain adalah kemampuan berkomunikasi dengan tim serta konsistensi dalam menguji hasil kerja di berbagai perangkat dan kondisi.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Saja Kesalahan Umum dalam Proyek Web Mahasiswa?</h3>
+            <p>
+              Kesalahan umum mencakup menyimpan kunci akses di kode publik, mengabaikan pengujian di perangkat seluler, dan mengunggah gambar tanpa kompresi. Kesalahan lain adalah membuat banyak perubahan sekaligus tanpa catatan sehingga penyebab masalah sulit ditelusuri. Adapun soal fitur, penggunaan layanan pihak ketiga melalui API sering lebih efisien daripada membangun semuanya sendiri, asalkan peserta memahami batasan dan kebijakan penggunaannya.
+            </p>
+          </section>
+
+          <section id="memilih-program" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Tips Memilih Program Magang Informatika yang Sesuai</h2>
+            <p>
+              Pilih program yang menjelaskan proyek apa yang dikerjakan, bagaimana bimbingan dilakukan, dan hasil apa yang bisa dibawa pulang berupa portofolio atau sertifikat. Panduan lebih lengkap tentang memilih tempat magang di Malang tersedia pada artikel <a href="/blog/tempat-magang-malang" class="text-tc-accent hover:underline">Tempat Magang di Malang dan Cara Memilihnya</a>, termasuk checklist verifikasi sederhana sebelum mendaftar. Pastikan juga skema pelaksanaan (WFH, Hybrid, atau Onsite) dan durasinya sesuai kalender kampus.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Topik Deployment, PageSpeed, dan Kode Bersih Saling Terhubung?</h3>
+            <p>
+              Ketiga topik tersebut saling melengkapi. Integrasi API menentukan data apa yang dimuat, PageSpeed menentukan seberapa cepat data itu tampil, dan deployment menentukan apakah hasilnya dapat diakses pengguna. Pembahasan lebih mendalam tentang publikasi proyek dapat dibaca di artikel <a href="/blog/deploy-proyek-magang-vercel-netlify-portofolio" class="text-tc-accent hover:underline">Deploy Proyek Magang ke Vercel dan Netlify</a>.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Apa Perbedaan Magang Web Engineering dengan Kursus Pemrograman Biasa?</h3>
+            <p>
+              Kursus pemrograman biasanya berfokus pada materi yang tersusun rapi dengan latihan terpisah. Sebaliknya, magang web engineering bergerak dari kebutuhan proyek dengan pengguna nyata, sehingga setiap keputusan teknis perlu dipertanggungjawabkan kepada mentor dan tim. Umpan balik tidak datang dari nilai ujian, melainkan dari review kode, pengujian bersama, dan evaluasi progres mingguan yang melatih kebiasaan kerja profesional.
+            </p>
+          </section>
+
+          <section id="persiapan-peserta" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Peserta Menyiapkan Diri Sebelum Mulai Magang?</h2>
+            <p>
+              Persiapan yang baik dimulai dari meninjau kembali dasar pemrograman, terutama struktur dokumen web, pengelolaan data sederhana, dan cara membaca pesan kesalahan. Peserta juga disarankan membiasakan diri menggunakan sistem pengelolaan versi (Git) untuk menyimpan riwayat perubahan kode. Ketika bertanya kepada mentor, sampaikan konteks, usaha yang sudah dicoba, dan kendala yang dihadapi agar arahan bisa diberikan tepat sasaran.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Kesimpulan Praktis</h3>
+            <p>
+              Magang web engineering tingkat lanjut adalah cara efektif bagi mahasiswa informatika untuk menguasai integrasi API, deployment, dan optimasi PageSpeed dalam konteks proyek nyata. Pilih program yang transparan, siapkan dasar teknis, dan jadikan setiap proyek sebagai bagian dari portofolio. Untuk berdiskusi tentang pendaftaran program magang, kunjungi halaman <a href="/program/magang-mahasiswa" class="text-tc-accent hover:underline">Magang Mahasiswa</a> atau hubungi tim Gemilang Training melalui <a href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20Magang%20Web%20Engineering." target="_blank" rel="noopener noreferrer" class="text-tc-accent hover:underline">WhatsApp resmi admin</a>.
+            </p>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan teknis magang mahasiswa Informatika, integrasi API, deployment modern, dan optimasi performa web di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Membangun Proyek Website Live &amp; Teroptimasi Saat Magang?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Konsultasikan kuota penempatan, fokus proyek Web Engineering, serta jadwal magang kampusmu dengan tim Gemilang Training lewat WhatsApp.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20Magang%20Web%20Engineering." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Pendaftaran via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Magang Web Engineering Tingkat Lanjut</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah magang web engineering cocok untuk mahasiswa semester awal?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Program ini umumnya lebih sesuai bagi mahasiswa yang sudah memiliki dasar pemrograman. Mahasiswa semester awal tetap bisa mempersiapkan diri dengan memperkuat dasar HTML, CSS, dan JavaScript sebelum mendaftar.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa saja yang perlu disiapkan sebelum mengikuti program?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta sebaiknya menyiapkan laptop yang memadai, akun pengembangan dasar, dan kemampuan membaca dokumentasi dalam bahasa Inggris. Kebutuhan teknis lain dapat dikonfirmasi saat proses pendaftaran.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi magang web engineering?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi umumnya berkisar 3 sampai 6 bulan, namun jadwal final mengikuti kalender kampus masing-masing.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah hasil proyek bisa dimasukkan ke portofolio?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Ya, hasil proyek yang sudah dipublikasikan dan disetujui pihak terkait dapat dimasukkan ke portofolio. Peserta perlu menjelaskan peran dan kontribusinya secara jujur.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah program ini membantu persiapan kerja?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Program membantu melatih kemampuan teknis, komunikasi tim, dan pengelolaan proyek. Kemampuan tersebut dapat dijelaskan saat melamar pekerjaan atau mengikuti seleksi.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Magang Web Engineering</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Pelajari alur API integration, deployment ke platform modern, dan optimasi kecepatan website langsung bersama mentor praktisi.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20Magang%20Web%20Engineering." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/deploy-proyek-magang-vercel-netlify-1.webp" alt="Mahasiswa informatika memantau proses publikasi proyek website di laptop" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Deployment &amp; Hosting • 15 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/deploy-proyek-magang-vercel-netlify-portofolio">
+                    Deploy Proyek Magang ke Vercel dan Netlify untuk Portofolio Siap Pakai
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/magang-mahasiswa-informatika-malang-portofolio-website-live-1.webp" alt="Portofolio website live mahasiswa informatika" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Magang Informatika</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/magang-mahasiswa-informatika-malang-portofolio-website-live">
+                    Program Magang Mahasiswa Informatika di Malang Bangun Portofolio Website Sebelum Lulus
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>
