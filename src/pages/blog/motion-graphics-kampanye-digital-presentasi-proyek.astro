@@ -1,0 +1,419 @@
+---
+// src/pages/blog/motion-graphics-kampanye-digital-presentasi-proyek.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Motion Graphics untuk Kampanye Digital dan Presentasi";
+const pageDesc = "Pelajari eksplorasi motion graphics peserta PKL Multimedia untuk kampanye digital dan presentasi proyek, dari storyboard sampai ekspor video. Simak prosesnya.";
+const publishDate = "2026-12-16";
+const publishIsoDate = "2026-12-16T13:00:00+07:00";
+const pageSlug = "/blog/motion-graphics-kampanye-digital-presentasi-proyek";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/storyboard-presentasi-proyek-pkl.webp";
+const img2Path = "/assets/img/motion-graphics-kampanye-digital.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "motion graphics untuk kampanye digital dan presentasi proyek, storyboard, animasi teks, presentasi proyek, easing animasi, pkl multimedia malang";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Eksplorasi Motion Graphics untuk Mendukung Kampanye Digital dan Presentasi Proyek",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${pageUrl}#howto`,
+      "name": "Langkah Membuat Motion Graphics Kampanye Digital dan Presentasi",
+      "description": "Tujuh tahapan produksi motion graphics peserta PKL Multimedia dari pesan inti hingga ekspor video.",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Tulis pesan inti", "text": "Rumuskan pesan utama video dalam satu kalimat pendek agar alur tetap fokus." },
+        { "@type": "HowToStep", "position": 2, "name": "Susun storyboard", "text": "Buat rangkaian sketsa adegan yang menunjukkan urutan teks dan gambar dari awal sampai akhir." },
+        { "@type": "HowToStep", "position": 3, "name": "Siapkan aset visual", "text": "Siapkan ikon, ilustrasi, dan teks dalam file atau layer terpisah agar mudah dianimasikan." },
+        { "@type": "HowToStep", "position": 4, "name": "Atur animasi dan easing", "text": "Tentukan waktu masuk, bergerak, perlambatan gerak (easing), dan durasi tampil teks yang nyaman dibaca." },
+        { "@type": "HowToStep", "position": 5, "name": "Tambahkan audio pendukung", "text": "Tambahkan musik latar dan efek suara dengan volume yang tidak menutupi pesan utama." },
+        { "@type": "HowToStep", "position": 6, "name": "Review bersama mentor", "text": "Periksa keterbacaan teks, ritme adegan, dan kesesuaian pesan bersama mentor." },
+        { "@type": "HowToStep", "position": 7, "name": "Ekspor sesuai kebutuhan platform", "text": "Sesuaikan rasio dan resolusi ekspor untuk media sosial maupun layar presentasi." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah peserta harus menguasai animasi sebelum mengikuti PKL Multimedia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta tidak harus menguasai animasi sebelum mengikuti program. Pembelajaran dimulai dari prinsip gerak sederhana dan proyek berdurasi pendek. Tingkat kesulitan naik bertahap mengikuti kemampuan peserta, dengan pendampingan mentor pada setiap siklus proyek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa durasi ideal motion graphics untuk kampanye digital?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi ideal tergantung platform dan tujuan kampanye. Untuk konten pembuka media sosial, video umumnya dibuat singkat agar pesan utama tersampaikan sebelum audiens berpindah. Peserta belajar memadatkan satu pesan utama dalam satu video, bukan memasukkan semua informasi sekaligus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan motion graphics dan video animasi cerita?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Motion graphics berfokus pada teks, ikon, dan elemen grafis bergerak untuk menyampaikan informasi atau pesan promosi. Video animasi cerita berfokus pada tokoh dan alur kisah. Dalam proyek PKL, motion graphics lebih sering dipakai karena prosesnya lebih cepat dan tujuannya informatif."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Storyboard motion graphics untuk presentasi proyek PKL"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Storyboard motion graphics untuk presentasi proyek PKL" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Motion Graphics PKL" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Motion Graphics PKL</span>
+            <time datetime={publishIsoDate}>16 Desember 2026 • 13:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Eksplorasi Motion Graphics untuk Mendukung Kampanye Digital dan Presentasi Proyek
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Motion graphics untuk kampanye digital dan presentasi proyek membantu peserta Multimedia menyampaikan pesan melalui teks, ikon, dan gambar bergerak yang singkat, jelas, dan mudah diingat.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Storyboard motion graphics untuk presentasi proyek PKL" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Storyboard motion graphics yang disiapkan peserta PKL Multimedia untuk presentasi proyek akhir.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#efektivitas-kampanye" class="hover:text-tc-accent transition-colors">1. Mengapa motion graphics efektif untuk kampanye digital?</a></li>
+              <li><a href="#langkah-produksi" class="hover:text-tc-accent transition-colors">2. Langkah produksi motion graphics dari storyboard hingga ekspor</a></li>
+              <li><a href="#prinsip-gerakan" class="hover:text-tc-accent transition-colors">3. Prinsip gerakan agar animasi terasa halus dan jelas</a></li>
+              <li><a href="#presentasi-akhir" class="hover:text-tc-accent transition-colors">4. Pemakaian motion graphics dalam presentasi proyek akhir</a></li>
+              <li><a href="#kesalahan-motion" class="hover:text-tc-accent transition-colors">5. Kesalahan yang membuat motion graphics sulit dipahami audiens</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ Motion Graphics PKL Multimedia</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Eksplorasi Motion Graphics</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Motion graphics menggabungkan teks, ikon, ilustrasi, dan musik latar menjadi pesan bergerak berdurasi singkat.</li>
+              <li>Peserta memulai pembuatan dari naskah pesan dan storyboard, bukan langsung dari aplikasi animasi.</li>
+              <li>Gerakan elemen diatur dengan prinsip sederhana agar informasi mudah diikuti dan tidak melelahkan mata.</li>
+              <li>Hasil motion graphics dipakai untuk konten kampanye digital, pembuka presentasi, dan penjelasan alur proyek.</li>
+            </ul>
+          </div>
+
+          <section id="efektivitas-kampanye" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Motion Graphics Efektif untuk Kampanye Digital?</h2>
+            <p>
+              Motion graphics efektif untuk kampanye digital karena gerakan menarik perhatian dalam hitungan detik, membantu audiens memahami urutan pesan, dan membuat informasi penting lebih mudah diingat. Di media sosial, audiens menggulir layar dengan cepat sehingga pesan utama pada detik-detik pertama berperan penting menghentikan perhatian pembaca.
+            </p>
+            <p>
+              DataReportal dalam laporan Digital 2025 mencatat pengguna internet Indonesia mencapai 212 juta orang pada awal tahun 2025 dengan konsumsi video digital terus mendominasi aktivitas daring. Meski efektif, mentor selalu menekankan bahwa setiap gerakan harus melayani pesan—bukan gerakan berlebihan yang justru mengalihkan fokus dari informasi utama atau tombol aksi.
+            </p>
+          </section>
+
+          <section id="langkah-produksi" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Langkah Apa Saja yang Dilalui Peserta saat Membuat Motion Graphics?</h2>
+            <p>
+              Langkah membuat motion graphics meliputi penulisan pesan inti dalam satu kalimat pendek, penyusunan storyboard dari awal sampai akhir, persiapan aset visual terpisah (ikon, ilustrasi, teks), pengaturan waktu masuk/gerak/keluar elemen, penambahan musik latar dan efek suara secukupnya, pemeriksaan bersama mentor, dan ekspor sesuai kebutuhan platform.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Peserta Multimedia membuat motion graphics kampanye digital" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Peserta PKL Multimedia mengatur animasi elemen grafis untuk kebutuhan kampanye digital.
+            </figcaption>
+          </figure>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/pkl-dkv-multimedia-malang-proyek-lintas-jurusan" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA KOLABORASI PROYEK</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    PKL Desain Komunikasi Visual di Malang: Proyek Digital Lintas Jurusan &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="prinsip-gerakan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Prinsip Gerakan Apa yang Membuat Animasi Terasa Halus dan Jelas?</h2>
+            <p>
+              Gerakan yang terasa halus meliputi pengaturan waktu masuk keluar elemen, perlambatan gerak di akhir (easing), jarak antar elemen konsisten, serta durasi tampil teks yang cukup untuk dibaca tuntas. Peserta berlatih membuat dua versi gerakan untuk satu adegan lalu membandingkan kejelasan ritme serta jedanya, sambil menjaga konsistensi arah masuk elemen agar nyaman diikuti sampai akhir.
+            </p>
+          </section>
+
+          <section id="presentasi-akhir" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Motion Graphics Dipakai dalam Presentasi Proyek Akhir?</h2>
+            <p>
+              Motion graphics dipakai dalam presentasi proyek sebagai pembuka yang menampilkan judul dan tujuan, penjelas alur kerja tim yang bertahap secara visual (misalnya diagram tahapan produksi atau perjalanan pengguna), penyorot hasil utama, serta penutup presentasi—lengkap dengan cadangan versi gambar diam di tiap adegan penting.
+            </p>
+          </section>
+
+          <section id="kesalahan-motion" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Kesalahan Apa yang Membuat Motion Graphics Sulit Dipahami Audiens?</h2>
+            <p>
+              Kesalahan motion graphics meliputi teks tampil terlalu singkat (perlu diuji dengan membaca keras), semua elemen bergerak bersamaan sehingga fokus mata pecah, musik latar terlalu keras menutupi narasi, kontras warna rendah, serta resolusi ekspor yang tidak disesuaikan antara format media sosial vertikal dan layar presentasi lebar.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan</p>
+              <p class="text-tc-muted text-xs italic">
+                Motion graphics melatih peserta Multimedia berpikir sebagai penyampai pesan dengan storyboard yang jelas, gerakan terukur, dan review mentor. Pelajari detail jalur SMK di <a href="/program/pkl-smk" class="text-tc-accent hover:underline">Program PKL Siswa SMK</a> atau konsultasikan melalui WhatsApp +62 819-4343-1484.
+              </p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan teknis PKL Multimedia, motion graphics, dan presentasi proyek di Gemilang Training Malang, ditinjau oleh Mentor Program DKV dan Multimedia.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Eksplorasi Motion Graphics &amp; Proyek Multimedia Nyata?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Konsultasikan kuota penerimaan siswa SMK Multimedia atau DKV bersama admin Gemilang Training melalui WhatsApp resmi.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20kuota%20PKL%20Multimedia%20dan%20DKV." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi PKL Multimedia via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Motion Graphics PKL Multimedia</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta harus menguasai animasi sebelum mengikuti PKL Multimedia?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta tidak harus menguasai animasi sebelum mengikuti program. Pembelajaran dimulai dari prinsip gerak sederhana dan proyek berdurasi pendek. Tingkat kesulitan naik bertahap mengikuti kemampuan peserta, dengan pendampingan mentor pada setiap siklus proyek.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa durasi ideal motion graphics untuk kampanye digital?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi ideal tergantung platform dan tujuan kampanye. Untuk konten pembuka media sosial, video umumnya dibuat singkat agar pesan utama tersampaikan sebelum audiens berpindah. Peserta belajar memadatkan satu pesan utama dalam satu video, bukan memasukkan semua informasi sekaligus.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa perbedaan motion graphics dan video animasi cerita?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Motion graphics berfokus pada teks, ikon, dan elemen grafis bergerak untuk menyampaikan informasi atau pesan promosi. Video animasi cerita berfokus pada tokoh dan alur kisah. Dalam proyek PKL, motion graphics lebih sering dipakai karena prosesnya lebih cepat dan tujuannya informatif.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Motion Graphics PKL</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Belajar membuat storyboard, animasi teks dengan easing halus, dan video pendek siap tayang bersama tim kreatif.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20kuota%20PKL%20Multimedia." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/proyek-digital-lintas-jurusan-malang.webp" alt="Peserta PKL DKV mengerjakan proyek digital lintas jurusan" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">PKL DKV &amp; Multimedia • 16 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/pkl-dkv-multimedia-malang-proyek-lintas-jurusan">
+                    PKL Desain Komunikasi Visual di Malang: Proyek Digital Lintas Jurusan
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/wireframe-aset-grafis-terstruktur-1.webp" alt="Peserta DKV membaca brief proyek desain antarmuka" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Desain UI &amp; Aset Grafis • 16 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/mengubah-brief-proyek-menjadi-desain-antarmuka-aset-grafis">
+                    Mengubah Ide Brief Proyek Menjadi Desain Antarmuka dan Aset Grafis yang Terstruktur
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

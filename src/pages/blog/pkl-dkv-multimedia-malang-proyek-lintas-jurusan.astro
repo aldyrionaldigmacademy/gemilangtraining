@@ -1,0 +1,519 @@
+---
+// src/pages/blog/pkl-dkv-multimedia-malang-proyek-lintas-jurusan.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "PKL DKV di Malang: Proyek Digital Lintas Jurusan";
+const pageDesc = "Ikuti PKL DKV dan Multimedia di Malang bersama Gemilang Training, terlibat proyek lintas jurusan, dibimbing mentor, hasilkan portofolio. Daftar sekarang.";
+const publishDate = "2026-12-16";
+const publishIsoDate = "2026-12-16T09:00:00+07:00";
+const pageSlug = "/blog/pkl-dkv-multimedia-malang-proyek-lintas-jurusan";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/proyek-digital-lintas-jurusan-malang.webp";
+const img2Path = "/assets/img/kolaborasi-peserta-pkl-dkv-malang.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "kreativitas proyek lintas bidang DKV dan Multimedia, pkl dkv malang, pkl multimedia malang, proyek digital lintas jurusan, simulasi agile pkl, portofolio desain smk";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "PKL Desain Komunikasi Visual di Malang: Terlibat Langsung dalam Proyek Digital Lintas Jurusan",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "Course",
+      "@id": `${pageUrl}#course`,
+      "name": "Program PKL DKV dan Multimedia Gemilang Training",
+      "description": pageDesc,
+      "provider": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id"
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": ["onsite", "online", "blended"],
+        "duration": "P3M",
+        "location": {
+          "@type": "Place",
+          "name": "Gemilang Training Malang",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru",
+            "addressLocality": "Kota Malang",
+            "addressRegion": "Jawa Timur",
+            "postalCode": "65141",
+            "addressCountry": "ID"
+          }
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah peserta PKL DKV langsung mengerjakan proyek sejak minggu pertama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta mulai dikenalkan pada alur proyek sejak awal program melalui proyek latihan berskala kecil. Setelah memahami brief, pembagian peran, dan standar file, peserta masuk ke proyek tim lintas jurusan dengan pendampingan mentor pada setiap tahap pengerjaan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah peserta harus sudah mahir memakai aplikasi desain sebelum mendaftar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta tidak harus mahir sebelum mendaftar. Program diawali dengan pemetaan kemampuan, lalu peserta dibimbing bertahap dari dasar penggunaan aplikasi sampai produksi aset proyek. Kemauan belajar dan konsistensi mengikuti review jauh lebih menentukan hasil akhir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi program PKL di Gemilang Training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi program berlangsung selama 3 sampai 6 bulan menyesuaikan ketentuan sekolah atau kampus peserta. Selama periode tersebut peserta mengikuti beberapa siklus proyek, review mingguan bersama mentor, dan penyusunan portofolio secara bertahap sampai presentasi akhir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah program dapat diikuti secara WFH atau Hybrid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Program tersedia dalam skema WFH, Hybrid, dan Onsite di Mojolangu, Lowokwaru, Kota Malang. Skema dipilih berdasarkan kebutuhan peserta dan ketentuan sekolah, dengan target tugas, jadwal review, dan standar hasil yang sama pada setiap skema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan proyek lintas jurusan dengan tugas desain biasa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Proyek lintas jurusan dikerjakan bersama peserta dari jurusan lain dengan satu tujuan bersama, misalnya halaman program atau kampanye digital. Tugas desain biasa umumnya dikerjakan sendiri. Proyek lintas jurusan melatih komunikasi, pembagian peran, dan tanggung jawab tim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara mendaftar program PKL DKV dan Multimedia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pendaftaran dapat dimulai dengan konsultasi melalui WhatsApp resmi 0819-4343-1484. Calon peserta menyampaikan jurusan, durasi PKL yang dibutuhkan, dan skema yang diinginkan. Tim Gemilang Training kemudian menjelaskan alur pendaftaran dan jadwal mulai program."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Peserta PKL DKV mengerjakan proyek digital lintas jurusan"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta PKL DKV mengerjakan proyek digital lintas jurusan" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="PKL DKV &amp; Multimedia" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">PKL DKV &amp; Multimedia</span>
+            <time datetime={publishIsoDate}>16 Desember 2026 • 09:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            PKL Desain Komunikasi Visual di Malang: Terlibat Langsung dalam Proyek Digital Lintas Jurusan
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Kreativitas proyek lintas bidang DKV dan Multimedia berkembang ketika peserta PKL Malang mengerjakan proyek digital nyata bersama jurusan lain, dibimbing mentor, dan menghasilkan portofolio terukur.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Peserta PKL DKV mengerjakan proyek digital lintas jurusan" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta PKL DKV mengerjakan proyek digital lintas jurusan di Gemilang Training Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#pengertian-kreativitas" class="hover:text-tc-accent transition-colors">1. Kreativitas proyek lintas bidang bagi peserta DKV dan Multimedia</a></li>
+              <li><a href="#mengapa-proyek-nyata" class="hover:text-tc-accent transition-colors">2. Mengapa peserta PKL perlu terlibat langsung dalam proyek digital nyata?</a></li>
+              <li><a href="#alur-lintas-jurusan" class="hover:text-tc-accent transition-colors">3. Alur proyek lintas jurusan dari brief sampai presentasi</a></li>
+              <li><a href="#peran-peserta" class="hover:text-tc-accent transition-colors">4. Peran peserta dan rotasi tugas dalam satu tim proyek</a></li>
+              <li><a href="#simulasi-agile" class="hover:text-tc-accent transition-colors">5. Simulasi Agile, review mingguan, dan kesalahan umum</a></li>
+              <li><a href="#portofolio-hasil" class="hover:text-tc-accent transition-colors">6. Portofolio yang dihasilkan setelah menyelesaikan proyek</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">7. FAQ PKL DKV dan Multimedia di Malang</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Program Lintas Jurusan</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Peserta PKL DKV dan Multimedia terlibat langsung dalam proyek digital lintas jurusan sejak tahap brief sampai presentasi akhir.</li>
+              <li>Setiap proyek dijalankan dengan simulasi Agile, pembagian peran jelas, dan review mingguan bersama mentor praktik.</li>
+              <li>Hasil akhir proyek menjadi portofolio peserta yang siap ditunjukkan kepada sekolah, kampus, dan calon pemberi kerja.</li>
+              <li>Program berlangsung di Mojolangu, Lowokwaru, Kota Malang dengan skema WFH, Hybrid, dan Onsite selama 3 sampai 6 bulan.</li>
+            </ul>
+          </div>
+
+          <section id="pengertian-kreativitas" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa yang Dimaksud Kreativitas Proyek Lintas Bidang bagi Peserta DKV dan Multimedia?</h2>
+            <p>
+              Kreativitas proyek lintas bidang DKV dan Multimedia berarti peserta menggabungkan kemampuan visual, audio, dan gerak dengan kebutuhan jurusan lain dalam satu proyek digital secara utuh.
+            </p>
+            <p>
+              Kreativitas dalam konteks proyek lintas bidang bukan sekadar membuat desain yang menarik. Peserta Desain Komunikasi Visual belajar memahami tujuan proyek, membaca kebutuhan pengguna, lalu menerjemahkan kebutuhan tersebut menjadi tampilan visual yang komunikatif. Peserta Multimedia menambahkan kekuatan pada sisi video, animasi, dan pengolahan media digital sehingga hasil proyek terasa hidup.
+            </p>
+            <p>
+              Di Gemilang Training, pendekatan lintas bidang diterapkan sejak awal program. Peserta duduk dalam satu tim proyek bersama peserta dari jurusan lain, misalnya pengembang web dan penulis konten, lalu menyelesaikan satu target bersama meniru ritme kerja industri kreatif sesungguhnya. DataReportal dalam laporan Digital 2025 mencatat pengguna internet Indonesia mencapai 212 juta orang pada awal tahun 2025, menunjukkan pertumbuhan kebutuhan konten digital yang memberi peluang lebih luas bagi lulusan yang terbiasa bekerja lintas bidang.
+            </p>
+          </section>
+
+          <section id="mengapa-proyek-nyata" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Peserta PKL Perlu Terlibat Langsung dalam Proyek Digital Nyata?</h2>
+            <p>
+              Peserta PKL perlu terlibat langsung dalam proyek digital nyata karena praktik membentuk ketajaman desain, kecepatan eksekusi, dan tanggung jawab yang tidak diperoleh dari teori kelas. Proyek nyata memberi masalah yang benar-benar harus diselesaikan dengan brief, tenggat, dan penilaian mentor, sekaligus membangun cerita proses portofolio mulai dari riset, sketsa, revisi, sampai hasil akhir.
+            </p>
+            <p>
+              Panduan PKL yang diterbitkan Direktorat Jenderal Pendidikan Vokasi tahun 2024 menekankan pembelajaran berbasis praktik di dunia kerja sebagai jembatan antara kompetensi sekolah dan kebutuhan industri. Prinsip tersebut menjadi dasar penyusunan proyek di Gemilang Training, dan perbandingan pemilihan lokasi praktik dapat dibaca pula pada panduan <a href="/blog/tempat-magang-malang" class="text-tc-accent hover:underline">Tempat Magang di Malang dan Cara Memilihnya</a>.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Kolaborasi peserta PKL DKV dan Multimedia di Malang" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Kolaborasi peserta PKL DKV dan Multimedia di Malang bersama mentor dan tim lintas jurusan.
+            </figcaption>
+          </figure>
+
+          <section id="alur-lintas-jurusan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Alur Proyek Lintas Jurusan Dijalankan dari Brief sampai Presentasi?</h2>
+            <p>
+              Alur proyek lintas jurusan dijalankan melalui enam tahap, yaitu penerimaan brief, riset dan ideasi, konsep visual, produksi aset, review mentor, dan presentasi akhir proyek:
+            </p>
+            <ol class="list-decimal pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Penerimaan brief proyek:</strong> Peserta membaca tujuan, target audiens, pesan utama, dan batas waktu yang diberikan.</li>
+              <li><strong class="text-white">Riset dan ideasi:</strong> Mengumpulkan referensi visual, memetakan gaya desain, dan menyusun moodboard bersama tim.</li>
+              <li><strong class="text-white">Konsep visual:</strong> Membuat sketsa tampilan, memilih palet warna, dan menentukan tipografi. Pembahasan mendalam tahap ini dapat dipelajari di panduan <a href="/blog/mengubah-brief-proyek-menjadi-desain-antarmuka-aset-grafis" class="text-tc-accent hover:underline">mengubah brief proyek menjadi desain antarmuka dan aset grafis</a>.</li>
+              <li><strong class="text-white">Produksi aset:</strong> Konsep diubah menjadi desain antarmuka, aset grafis, video pendek, atau motion graphics sesuai pembagian peran.</li>
+              <li><strong class="text-white">Review mingguan bersama mentor:</strong> Mentor memberi catatan perbaikan spesifik, lalu peserta melakukan revisi terarah.</li>
+              <li><strong class="text-white">Presentasi akhir:</strong> Tim memaparkan hasil proyek, menjelaskan keputusan desain, dan menerima penilaian.</li>
+            </ol>
+          </section>
+
+          <section id="peran-peserta" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Peran Apa Saja yang Dijalankan Peserta dalam Satu Tim Proyek?</h2>
+            <p>
+              Peran peserta dalam tim proyek meliputi desainer visual, pembuat aset grafis, editor video, pembuat motion graphics, dan presenter, dengan rotasi peran untuk memperluas pengalaman peserta. Desainer visual fokus pada tampilan utama dan konsistensi identitas, pembuat aset grafis menyiapkan ikon dan ilustrasi pendukung, sementara editor video dan pembuat motion graphics mengolah media bergerak untuk kampanye digital dan presentasi.
+            </p>
+            <p>
+              Rotasi peran dilakukan pada proyek berikutnya agar peserta yang sebelumnya fokus pada desain statis dapat mencoba produksi video atau animasi (simak detailnya di artikel <a href="/blog/motion-graphics-kampanye-digital-presentasi-proyek" class="text-tc-accent hover:underline">eksplorasi motion graphics untuk kampanye digital dan presentasi</a>). Pemahaman lintas peran ini membuat komunikasi tim lebih lancar terkait batas waktu pengerjaan dan format file yang dibutuhkan jurusan lain.
+            </p>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/mengubah-brief-proyek-menjadi-desain-antarmuka-aset-grafis" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA PROSES DESAIN DKV</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Mengubah Ide Brief Proyek Menjadi Desain Antarmuka dan Aset Grafis yang Terstruktur &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="simulasi-agile" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Simulasi Agile dan Review Mingguan Membantu Peserta Berkembang?</h2>
+            <p>
+              Simulasi Agile dan review mingguan membantu peserta berkembang karena pekerjaan dipecah menjadi target mingguan (backlog), dipantau lewat pertemuan singkat agar hambatan terlihat lebih awal, dan diperbaiki berdasarkan catatan mentor yang terukur terkait ketepatan brief, kualitas visual, kerapian file, serta ketepatan waktu.
+            </p>
+            <p>
+              Peserta juga belajar mendokumentasikan alasan pemilihan warna, font, dan tata letak dalam catatan proyek singkat, yang ikut dilampirkan ke portofolio sebagai bukti kedewasaan proses berkarya. Kebiasaan bekerja dengan target mingguan ini membentuk disiplin profesional yang konsisten.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Kesalahan Umum Apa yang Sering Dilakukan Peserta pada Proyek Pertamanya?</h3>
+            <p>
+              Kesalahan umum peserta pada proyek pertama meliputi mendesain tanpa riset, mengabaikan detail brief (seperti ukuran output dan pesan utama), memakai terlalu banyak font dan warna dalam satu tampilan, menunda revisi sampai mendekati tenggat, serta menyimpan file tanpa penamaan rapi. Seluruh kesalahan tersebut dibahas terbuka saat review mingguan sehingga menjadi bahan belajar terarah.
+            </p>
+          </section>
+
+          <section id="portofolio-hasil" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Portofolio Apa yang Dihasilkan Peserta setelah Menyelesaikan Proyek?</h2>
+            <p>
+              Portofolio peserta berisi desain antarmuka, aset grafis kampanye, video pendek, motion graphics, dan dokumentasi proses mulai dari brief, moodboard, sketsa, hingga penjelasan keputusan desain. Setiap proyek lintas jurusan menambah satu studi kasus lengkap selama 3 sampai 6 bulan program dengan penamaan file rapi dan ukuran gambar yang sesuai. Contoh hasil proyek lintas jurusan juga dapat ditinjau di halaman <a href="/portofolio" class="text-tc-accent hover:underline">Portofolio Gemilang Training</a>.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan</p>
+              <p class="text-tc-muted text-xs italic">
+                Kreativitas proyek lintas bidang tumbuh dari pengalaman nyata. Melalui proyek digital bersama jurusan lain, simulasi Agile, dan review mingguan, peserta PKL DKV dan Multimedia di Gemilang Training membangun keterampilan sekaligus portofolio teruji. Cek detail jalur SMK di <a href="/program/pkl-smk" class="text-tc-accent hover:underline">Program PKL Siswa SMK</a> atau konsultasi lewat WhatsApp +62 819-4343-1484.
+              </p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan PKL DKV dan Multimedia di Gemilang Training Malang, ditinjau oleh Mentor Program DKV dan Multimedia.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Konsultasi PKL DKV &amp; Multimedia Lintas Jurusan di Malang</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Sampaikan jurusan, durasi PKL, dan pilihan skema WFH, Hybrid, atau Onsite sekolahmu melalui WhatsApp resmi Gemilang Training.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20PKL%20DKV%20dan%20Multimedia." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Daftar &amp; Konsultasi via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ PKL DKV dan Multimedia di Malang</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta PKL DKV langsung mengerjakan proyek sejak minggu pertama?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta mulai dikenalkan pada alur proyek sejak awal program melalui proyek latihan berskala kecil. Setelah memahami brief, pembagian peran, dan standar file, peserta masuk ke proyek tim lintas jurusan dengan pendampingan mentor pada setiap tahap pengerjaan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta harus sudah mahir memakai aplikasi desain sebelum mendaftar?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta tidak harus mahir sebelum mendaftar. Program diawali dengan pemetaan kemampuan, lalu peserta dibimbing bertahap dari dasar penggunaan aplikasi sampai produksi aset proyek. Kemauan belajar dan konsistensi mengikuti review jauh lebih menentukan hasil akhir.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi program PKL di Gemilang Training?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi program berlangsung selama 3 sampai 6 bulan menyesuaikan ketentuan sekolah atau kampus peserta. Selama periode tersebut peserta mengikuti beberapa siklus proyek, review mingguan bersama mentor, dan penyusunan portofolio secara bertahap sampai presentasi akhir.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah program dapat diikuti secara WFH atau Hybrid?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Program tersedia dalam skema WFH, Hybrid, dan Onsite di Mojolangu, Lowokwaru, Kota Malang. Skema dipilih berdasarkan kebutuhan peserta dan ketentuan sekolah, dengan target tugas, jadwal review, dan standar hasil yang sama pada setiap skema.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa perbedaan proyek lintas jurusan dengan tugas desain biasa?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Proyek lintas jurusan dikerjakan bersama peserta dari jurusan lain dengan satu tujuan bersama, misalnya halaman program atau kampanye digital. Tugas desain biasa umumnya dikerjakan sendiri. Proyek lintas jurusan melatih komunikasi, pembagian peran, dan tanggung jawab tim.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana cara mendaftar program PKL DKV dan Multimedia?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Pendaftaran dapat dimulai dengan konsultasi melalui WhatsApp resmi 0819-4343-1484. Calon peserta menyampaikan jurusan, durasi PKL yang dibutuhkan, dan skema yang diinginkan. Tim Gemilang Training kemudian menjelaskan alur pendaftaran dan jadwal mulai program.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">PKL DKV &amp; Multimedia</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Belajar kolaborasi tim kreatif lintas jurusan mulai dari brief, wireframe, aset grafis, hingga motion graphics.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20PKL%20DKV%20dan%20Multimedia." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/wireframe-aset-grafis-terstruktur-1.webp" alt="Peserta DKV membaca brief proyek desain antarmuka" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Desain UI &amp; Aset Grafis • 16 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/mengubah-brief-proyek-menjadi-desain-antarmuka-aset-grafis">
+                    Mengubah Ide Brief Proyek Menjadi Desain Antarmuka dan Aset Grafis yang Terstruktur
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/storyboard-presentasi-proyek-pkl.webp" alt="Storyboard motion graphics untuk presentasi proyek PKL" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Motion Graphics PKL • 16 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/motion-graphics-kampanye-digital-presentasi-proyek">
+                    Eksplorasi Motion Graphics untuk Mendukung Kampanye Digital dan Presentasi Proyek
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

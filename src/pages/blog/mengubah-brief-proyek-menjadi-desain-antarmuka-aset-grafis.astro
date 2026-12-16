@@ -1,0 +1,451 @@
+---
+// src/pages/blog/mengubah-brief-proyek-menjadi-desain-antarmuka-aset-grafis.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Mengubah Brief Proyek Menjadi Desain Antarmuka Rapi";
+const pageDesc = "Pelajari peserta PKL DKV mengubah brief menjadi desain antarmuka dan aset grafis terstruktur melalui riset, wireframe, dan review mentor. Simak tahapannya.";
+const publishDate = "2026-12-16";
+const publishIsoDate = "2026-12-16T11:00:00+07:00";
+const pageSlug = "/blog/mengubah-brief-proyek-menjadi-desain-antarmuka-aset-grafis";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/wireframe-aset-grafis-terstruktur-1.webp";
+const img2Path = "/assets/img/wireframe-aset-grafis-terstruktur-2.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "mengubah brief proyek menjadi desain antarmuka dan aset grafis, brief proyek, wireframe, moodboard, aset grafis pkl dkv, sistem desain";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Mengubah Ide Brief Proyek Menjadi Desain Antarmuka dan Aset Grafis yang Terstruktur",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${pageUrl}#howto`,
+      "name": "Tahapan Mengubah Brief Proyek Menjadi Desain Antarmuka",
+      "description": "Langkah terstruktur dari pembacaan brief proyek dan wireframe hingga desain antarmuka serta aset grafis siap pakai tim.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Bedah brief proyek dan konfirmasi pemahaman",
+          "text": "Identifikasi tujuan, target audiens, pesan utama, konten wajib, ukuran output, dan tenggat, lalu tulis ringkasan untuk dikonfirmasi mentor."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Susun moodboard, palet warna, dan tipografi",
+          "text": "Kumpulkan contoh gaya visual sesuai karakter proyek, lalu catat palet warna terbatas dan pasangan font yang mudah dibaca."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Buat wireframe berdasarkan prioritas pesan",
+          "text": "Susun kerangka kasar halaman dari informasi terpenting di atas menuju penjelasan pendukung dan tombol aksi."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Kembangkan desain resolusi tinggi dan aset grafis terorganisir",
+          "text": "Terapkan warna, tipografi, dan aset grafis dalam folder terstruktur dengan format SVG/PNG/JPG sesuai kebutuhan."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Lakukan pemeriksaan konsistensi bersama checklist",
+          "text": "Bandingkan konsistensi judul, warna tombol, ikon, konten wajib, dan penamaan file sebelum diserahkan ke tim."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan brief proyek dan moodboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brief proyek adalah dokumen kebutuhan yang memuat tujuan, audiens, pesan, dan tenggat. Moodboard adalah kumpulan referensi visual yang disusun peserta berdasarkan brief. Brief memberi arah kerja, sedangkan moodboard membantu menentukan gaya visual yang akan dipakai."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama waktu ideal untuk menyusun wireframe satu halaman?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Waktu penyusunan wireframe tergantung jumlah konten dan tingkat kesulitan halaman. Untuk halaman program sederhana, peserta umumnya menyelesaikan wireframe dalam satu sesi kerja terarah, lalu memperbaikinya setelah review. Kecepatan meningkat seiring pengalaman peserta mengerjakan proyek berikutnya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah aset grafis harus dibuat sendiri oleh peserta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta diutamakan membuat aset grafis sendiri agar keterampilan desain terlatih. Untuk kebutuhan tertentu, peserta dapat memakai aset pendukung yang diizinkan, lalu menyesuaikan warna dan gayanya. Setiap penggunaan aset dibahas bersama mentor agar hasil akhir tetap konsisten dan bertanggung jawab."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Peserta DKV membaca brief proyek desain antarmuka"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta DKV membaca brief proyek desain antarmuka" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Desain UI &amp; Aset Grafis" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Desain UI &amp; Aset Grafis</span>
+            <time datetime={publishIsoDate}>16 Desember 2026 • 11:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Mengubah Ide Brief Proyek Menjadi Desain Antarmuka dan Aset Grafis yang Terstruktur
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Mengubah brief proyek menjadi desain antarmuka dan aset grafis terstruktur dimulai dari membaca tujuan, memetakan kebutuhan pengguna, menyusun wireframe, lalu memproduksi aset secara konsisten.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Peserta DKV membaca brief proyek desain antarmuka" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta PKL DKV membaca dan membedah brief proyek sebelum membuat wireframe desain antarmuka.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#membaca-brief" class="hover:text-tc-accent transition-colors">1. Cara membaca brief proyek sebelum mulai mendesain</a></li>
+              <li><a href="#wireframe-awal" class="hover:text-tc-accent transition-colors">2. Mengapa wireframe dibuat sebelum desain visual dikerjakan?</a></li>
+              <li><a href="#tahap-antarmuka" class="hover:text-tc-accent transition-colors">3. Tahapan mengubah konsep menjadi desain antarmuka</a></li>
+              <li><a href="#susun-aset-grafis" class="hover:text-tc-accent transition-colors">4. Cara menyusun aset grafis agar mudah dipakai seluruh tim</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">5. Kesalahan saat mengolah brief menjadi desain dan checklist</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ Brief Desain &amp; Wireframe PKL DKV</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Proses Brief ke Aset Grafis</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Brief proyek dibaca sebagai peta kerja yang memuat tujuan, target audiens, pesan utama, dan batas waktu pengerjaan.</li>
+              <li>Wireframe menyusun urutan informasi halaman sebelum warna, font, dan elemen dekoratif ditambahkan.</li>
+              <li>Aset grafis disiapkan dengan ukuran, format, dan penamaan file yang konsisten agar mudah dipakai seluruh tim proyek.</li>
+              <li>Setiap tahap pengerjaan diperiksa melalui review mingguan bersama mentor di Gemilang Training.</li>
+            </ul>
+          </div>
+
+          <section id="membaca-brief" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Cara Membaca Brief Proyek sebelum Mulai Mendesain?</h2>
+            <p>
+              Cara membaca brief proyek adalah mengidentifikasi tujuan, target audiens, pesan utama, konten wajib, ukuran output, dan tenggat, lalu menuliskan pemahaman tersebut untuk dikonfirmasi pemberi tugas.
+            </p>
+            <p>
+              Banyak peserta pemula langsung membuka aplikasi desain setelah menerima brief, yang sering membuat hasil meleset. Di Gemilang Training, peserta dilatih membedah brief, menandai kalimat kebutuhan pengguna, memisahkan konten wajib dari konten pendukung, lalu menuliskan ringkasan pemahaman sendiri beserta pertanyaan yang perlu dikonfirmasi sejak awal bersama mentor. Langkah sederhana ini mencegah pengulangan desain di tengah pengerjaan.
+            </p>
+          </section>
+
+          <section id="wireframe-awal" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Wireframe Dibuat sebelum Desain Visual Dikerjakan?</h2>
+            <p>
+              Wireframe dibuat sebelum desain visual karena kerangka halaman membantu peserta mengatur urutan informasi, posisi elemen utama, dan alur baca pengguna tanpa terganggu pilihan warna dekoratif.
+            </p>
+            <p>
+              Wireframe adalah sketsa kasar tampilan halaman yang hanya memuat kotak konten, judul, gambar, dan tombol. Perubahan pada tahap wireframe jauh lebih cepat dibanding revisi setelah desain berwarna selesai. Peserta PKL DKV menyusun wireframe berdasarkan prioritas pesan dari atas ke bawah—informasi terpenting diletakkan di bagian atas diikuti penjelasan pendukung dan tombol aksi. Riset dari Massachusetts Institute of Technology (Potter dkk., 2014) menunjukkan otak manusia dapat mengenali gambar dalam waktu 13 milidetik, sehingga susunan visual yang jelas membantu pengguna menangkap pesan dengan sangat cepat.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Wireframe dan aset grafis terstruktur hasil peserta PKL" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Wireframe dan susunan aset grafis terstruktur hasil peserta PKL DKV sebelum diserahkan ke tim web.
+            </figcaption>
+          </figure>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/pkl-dkv-multimedia-malang-proyek-lintas-jurusan" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA GAMBARAN LENGKAP</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    PKL Desain Komunikasi Visual di Malang: Proyek Digital Lintas Jurusan &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="tahap-antarmuka" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Tahapan Apa Saja yang Mengubah Konsep Menjadi Desain Antarmuka?</h2>
+            <p>
+              Tahapan mengubah konsep menjadi desain antarmuka meliputi penyusunan moodboard, pemilihan palet warna dan tipografi, pembuatan desain resolusi tinggi, penambahan aset grafis, dan pemeriksaan konsistensi halaman.
+            </p>
+            <p>
+              Moodboard mengumpulkan contoh gaya visual sesuai karakter proyek agar peserta dapat memilih palet warna terbatas dan pasangan tipografi yang mudah dibaca. Selanjutnya, warna, font, dan gambar diterapkan pada wireframe yang sudah disetujui dengan jarak antar-elemen yang lega, lalu diperiksa konsistensinya di semua halaman mulai dari ukuran judul, warna tombol, hingga gaya ikon.
+            </p>
+          </section>
+
+          <section id="susun-aset-grafis" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Aset Grafis Disusun agar Mudah Dipakai Seluruh Tim?</h2>
+            <p>
+              Aset grafis disusun dengan mengelompokkan ikon, ilustrasi, foto, dan logo dalam folder bernama jelas (terpisah antara aset mentah, aset siap pakai, dan aset final), memakai pola penamaan file yang memuat nama elemen, ukuran, serta versi sehingga pengembang web dan penulis konten langsung menemukan file yang benar.
+            </p>
+            <p>
+              Pemilihan format ekspor juga diperhatikan: ikon dan logo diekspor sebagai SVG atau PNG transparan, foto sebagai gambar terkompresi (.jpg/.webp), dan elemen gerak sebagai GIF atau video pendek untuk menjaga ketajaman tampilan sekaligus kecepatan muat halaman.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Kesalahan Apa yang Sering Terjadi saat Mengolah Brief Menjadi Desain?</h2>
+            <p>
+              Kesalahan saat mengolah brief meliputi melewatkan riset, meniru referensi secara mentah tanpa penyesuaian karakter proyek, memakai warna berlebihan, mengabaikan hierarki teks (perbedaan ukuran judul, subjudul, dan isi), serta menyerahkan desain tanpa daftar periksa ulang terhadap kebutuhan brief dan folder penyimpanan file.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan</p>
+              <p class="text-tc-muted text-xs italic">
+                Brief yang dibaca dengan benar akan menghasilkan desain yang tepat sasaran. Melalui riset, wireframe, produksi aset, dan review mentor, peserta PKL DKV di Gemilang Training belajar bekerja terstruktur seperti tim profesional. Lihat detail program di <a href="/program/pkl-smk" class="text-tc-accent hover:underline">Program PKL Siswa SMK</a> atau hubungi WhatsApp +62 819-4343-1484.
+              </p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan teknis PKL DKV dan desain antarmuka terstruktur di Gemilang Training Malang, ditinjau oleh Mentor Program DKV dan Multimedia.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Mau Belajar Mengolah Brief Jadi Desain UI &amp; Aset Grafis Nyata?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Konsultasikan jadwal PKL SMK DKV sekolahmu dan tanyakan kuota penempatan langsung melalui WhatsApp resmi Gemilang Training.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20kuota%20PKL%20DKV%20dan%20Desain%20UI." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi PKL DKV via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Brief Desain &amp; Wireframe PKL DKV</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apa perbedaan brief proyek dan moodboard?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Brief proyek adalah dokumen kebutuhan yang memuat tujuan, audiens, pesan, dan tenggat. Moodboard adalah kumpulan referensi visual yang disusun peserta berdasarkan brief. Brief memberi arah kerja, sedangkan moodboard membantu menentukan gaya visual yang akan dipakai.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama waktu ideal untuk menyusun wireframe satu halaman?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Waktu penyusunan wireframe tergantung jumlah konten dan tingkat kesulitan halaman. Untuk halaman program sederhana, peserta umumnya menyelesaikan wireframe dalam satu sesi kerja terarah, lalu memperbaikinya setelah review. Kecepatan meningkat seiring pengalaman peserta mengerjakan proyek berikutnya.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah aset grafis harus dibuat sendiri oleh peserta?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta diutamakan membuat aset grafis sendiri agar keterampilan desain terlatih. Untuk kebutuhan tertentu, peserta dapat memakai aset pendukung yang diizinkan, lalu menyesuaikan warna dan gayanya. Setiap penggunaan aset dibahas bersama mentor agar hasil akhir tetap konsisten dan bertanggung jawab.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Desain UI &amp; Aset Grafis</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Dari bedah brief, moodboard, wireframe, hingga ekspor aset grafis siap integrasi ke halaman web.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20kuota%20PKL%20DKV." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/proyek-digital-lintas-jurusan-malang.webp" alt="Peserta PKL DKV mengerjakan proyek digital lintas jurusan" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">PKL DKV &amp; Multimedia • 16 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/pkl-dkv-multimedia-malang-proyek-lintas-jurusan">
+                    PKL Desain Komunikasi Visual di Malang: Proyek Digital Lintas Jurusan
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/storyboard-presentasi-proyek-pkl.webp" alt="Storyboard motion graphics untuk presentasi proyek PKL" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Motion Graphics PKL • 16 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/motion-graphics-kampanye-digital-presentasi-proyek">
+                    Eksplorasi Motion Graphics untuk Kampanye Digital dan Presentasi Proyek
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>
