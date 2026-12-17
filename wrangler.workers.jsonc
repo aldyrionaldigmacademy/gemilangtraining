@@ -1,0 +1,16 @@
+{
+  // Konfigurasi khusus Cloudflare Workers Static Assets untuk proyek Astro statis.
+  // Dipakai via: npx wrangler deploy -c wrangler.workers.jsonc
+  // Menggunakan nama file terpisah agar tidak memengaruhi build Cloudflare Pages.
+  "name": "gemilangtraining",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
