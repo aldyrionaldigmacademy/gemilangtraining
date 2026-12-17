@@ -1,0 +1,425 @@
+---
+// src/pages/blog/kebutuhan-pencari-informasi-artikel-promosi-digital.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Memahami Kebutuhan Pencari Informasi Promosi Digital";
+const pageDesc = "Pelajari cara memahami kebutuhan pencari informasi sebelum menulis promosi digital, dari riset pertanyaan audiens sampai pemetaan intent. Simak panduannya.";
+const publishDate = "2026-12-17";
+const publishIsoDate = "2026-12-17T11:00:00+07:00";
+const pageSlug = "/blog/kebutuhan-pencari-informasi-artikel-promosi-digital";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/riset-kebutuhan-pencari-informasi.webp";
+const img2Path = "/assets/img/pemetaan-intent-pencarian-konten.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "kebutuhan pencari informasi artikel promosi digital, search intent, riset kata kunci, pertanyaan audiens, konten promosi pkl";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Memahami Kebutuhan Pencari Informasi Sebelum Menulis Artikel Promosi Digital",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah riset kebutuhan pencari informasi harus memakai alat berbayar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Riset kebutuhan pencari informasi dapat dimulai tanpa alat berbayar. Peserta dapat memakai saran pencarian mesin pencari, pertanyaan yang masuk ke kanal resmi, dan pengamatan komentar audiens untuk memetakan kebutuhan awal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa banyak pertanyaan audiens yang perlu dikumpulkan sebelum menulis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jumlah pertanyaan menyesuaikan topik konten. Untuk satu konten promosi, kumpulkan pertanyaan sampai tema yang sama mulai berulang, lalu pilih pertanyaan yang paling relevan dengan intent dan tujuan konten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana mengetahui intent sebuah kata kunci?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Intent kata kunci dapat dibaca dari kata yang dipakai pencari dan hasil pencarian yang muncul. Kata seperti apa, bagaimana, dan cara menunjukkan intent informational, sedangkan kata seperti terbaik, biaya, dan daftar menunjukkan commercial investigation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah satu konten boleh menjawab dua intent sekaligus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Satu konten sebaiknya fokus pada satu intent utama agar pesan tetap tajam. Kebutuhan intent lain dapat dijawab melalui konten terpisah yang saling terhubung dengan tautan internal yang natural."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Peserta PKL meriset kebutuhan pencari informasi digital"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta PKL meriset kebutuhan pencari informasi digital" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Riset Intent &amp; Konten" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Riset Intent &amp; Konten</span>
+            <time datetime={publishIsoDate}>17 Desember 2026 • 11:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Memahami Kebutuhan Pencari Informasi Sebelum Menulis Artikel Promosi Digital
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Memahami kebutuhan pencari informasi sebelum menulis promosi digital berarti memetakan pertanyaan, tujuan, dan tahap keputusan audiens agar konten menjawab kebutuhan secara tepat sasaran.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Peserta PKL meriset kebutuhan pencari informasi digital" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta PKL meriset kebutuhan pencari informasi digital sebelum menyusun kerangka konten promosi.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#mengapa-riset-audiens" class="hover:text-tc-accent transition-colors">1. Mengapa kebutuhan pencari informasi harus dipahami sebelum menulis promosi?</a></li>
+              <li><a href="#mengumpulkan-pertanyaan" class="hover:text-tc-accent transition-colors">2. Cara mengumpulkan pertanyaan yang sering diajukan audiens</a></li>
+              <li><a href="#perbedaan-search-intent" class="hover:text-tc-accent transition-colors">3. Perbedaan search intent informational dan commercial investigation</a></li>
+              <li><a href="#riset-ke-kerangka" class="hover:text-tc-accent transition-colors">4. Langkah mengubah hasil riset menjadi kerangka tulisan</a></li>
+              <li><a href="#kesalahan-tanpa-riset" class="hover:text-tc-accent transition-colors">5. Kesalahan saat menulis promosi tanpa riset</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ Riset Kebutuhan Pencari Informasi</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Prinsip Riset Promosi Digital</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Konten promosi yang efektif dimulai dari pertanyaan pembaca, bukan dari keunggulan produk yang ingin disampaikan penulis.</li>
+              <li>Peserta PKL belajar memetakan search intent, mengelompokkan pertanyaan audiens, dan mengubahnya menjadi kerangka tulisan.</li>
+              <li>Riset kebutuhan pencari informasi mencegah konten yang terlalu umum, berulang, dan tidak menjawab pertanyaan utama pembaca.</li>
+              <li>Keterampilan riset ini dilatih melalui proyek nyata di Gemilang Training Malang dengan review mingguan bersama mentor.</li>
+            </ul>
+          </div>
+
+          <section id="mengapa-riset-audiens" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Kebutuhan Pencari Informasi Harus Dipahami sebelum Menulis Promosi?</h2>
+            <p>
+              Kebutuhan pencari informasi harus dipahami sebelum menulis promosi karena pembaca datang dengan pertanyaan spesifik (misalnya durasi program, skema WFH atau Onsite, lokasi, dan cara mendaftar) dan akan pergi bila jawabannya tidak ditemukan dengan cepat. Pola jawab dulu baru jelaskan di bagian awal membuat pembaca merasa dihargai waktunya.
+            </p>
+            <p>
+              DataReportal dalam laporan Digital 2025 mencatat 143 juta identitas pengguna media sosial di Indonesia pada Januari 2025 (setara 50,2 persen populasi), sehingga konten yang menjawab kebutuhan spesifik pembaca memiliki peluang lebih besar untuk dibaca tuntas dan dibagikan.
+            </p>
+          </section>
+
+          <section id="mengumpulkan-pertanyaan" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Cara Mengumpulkan Pertanyaan yang Sering Diajukan Audiens?</h2>
+            <p>
+              Cara mengumpulkan pertanyaan audiens adalah mencatat pertanyaan berulang dari calon peserta di kanal resmi (tanpa menampilkan data pribadi), mengamati komentar dan pesan media sosial, serta mempelajari saran pencarian kata kunci. Setelah terkumpul, pertanyaan dikelompokkan berdasarkan tema serta dipisahkan antara tahap belajar dan tahap siap bertindak agar gaya bahasa dan ajakan akhir tepat sasaran.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Pemetaan intent pencarian untuk konten promosi" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Pemetaan intent pencarian untuk menyusun kerangka konten promosi digital yang tepat sasaran.
+            </figcaption>
+          </figure>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/pkl-bisnis-digital-dan-pemasaran-malang" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA STRATEGI KONTEN</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    PKL Jurusan Bisnis Digital dan Pemasaran Belajar Strategi Konten &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="perbedaan-search-intent" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa Bedanya Search Intent Informational dan Commercial Investigation?</h2>
+            <p>
+              Search intent informational menunjukkan pembaca ingin belajar dan memahami topik lewat panduan edukatif yang tidak memaksa mendaftar, sedangkan commercial investigation menunjukkan pembaca sedang membandingkan skema, durasi, lokasi, hasil portofolio, dan kemudahan pendaftaran sebelum mengambil keputusan. Menentukan intent sebelum menulis mencegah ketidaksambungan antara materi edukasi dan ajakan bertindak.
+            </p>
+          </section>
+
+          <section id="riset-ke-kerangka" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Langkah Apa Saja yang Mengubah Hasil Riset Menjadi Kerangka Tulisan?</h2>
+            <ol class="list-decimal pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Tetapkan satu kata kunci utama:</strong> Mencegah dua halaman berebut kata kunci yang sama (keyword cannibalism).</li>
+              <li><strong class="text-white">Susun pertanyaan turunan:</strong> Diambil langsung dari kelompok pertanyaan audiens yang relevan.</li>
+              <li><strong class="text-white">Urutkan subjudul berpola pertanyaan natural:</strong> Dari kebutuhan paling mendasar menuju detail lanjutan.</li>
+              <li><strong class="text-white">Tetapkan ajakan akhir sesuai intent:</strong> Lalu bahas kerangka bersama mentor sebelum mulai menulis draf.</li>
+            </ol>
+          </section>
+
+          <section id="kesalahan-tanpa-riset" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Kesalahan Apa yang Sering Terjadi saat Menulis Promosi tanpa Riset?</h2>
+            <p>
+              Kesalahan menulis promosi tanpa riset meliputi topik terlalu umum tanpa sudut pandang spesifik, klaim berlebihan tanpa verifikasi fakta, struktur membingungkan yang menyulitkan pemindaian, serta ajakan yang tidak sesuai tahap keputusan pembaca.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan</p>
+              <p class="text-tc-muted text-xs italic">
+                Memahami kebutuhan pencari informasi adalah fondasi penulisan promosi digital yang etis dan efektif. Keterampilan ini dilatih dalam praktik di Gemilang Training (skema WFH, Hybrid, Onsite 3–6 bulan) yang dapat dilihat di halaman <a href="/program" class="text-tc-accent hover:underline">Daftar Program</a> atau dikonsultasikan via WhatsApp +62 819-4343-1484.
+              </p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan riset search intent dan konten promosi digital di Gemilang Training Malang, ditinjau oleh Mentor Program Bisnis Digital dan Pemasaran.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Ingin Berlatih Riset Intent &amp; Copywriting Konten di Proyek Nyata?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Konsultasikan kuota penerimaan PKL SMK maupun magang mahasiswa langsung ke admin Gemilang Training melalui WhatsApp.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20program%20PKL%20Bisnis%20Digital." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi Program via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Riset Kebutuhan Pencari Informasi</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah riset kebutuhan pencari informasi harus memakai alat berbayar?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Riset kebutuhan pencari informasi dapat dimulai tanpa alat berbayar. Peserta dapat memakai saran pencarian mesin pencari, pertanyaan yang masuk ke kanal resmi, dan pengamatan komentar audiens untuk memetakan kebutuhan awal.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa banyak pertanyaan audiens yang perlu dikumpulkan sebelum menulis?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Jumlah pertanyaan menyesuaikan topik konten. Untuk satu konten promosi, kumpulkan pertanyaan sampai tema yang sama mulai berulang, lalu pilih pertanyaan yang paling relevan dengan intent dan tujuan konten.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana mengetahui intent sebuah kata kunci?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Intent kata kunci dapat dibaca dari kata yang dipakai pencari dan hasil pencarian yang muncul. Kata seperti apa, bagaimana, dan cara menunjukkan intent informational, sedangkan kata seperti terbaik, biaya, dan daftar menunjukkan commercial investigation.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah satu konten boleh menjawab dua intent sekaligus?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Satu konten sebaiknya fokus pada satu intent utama agar pesan tetap tajam. Kebutuhan intent lain dapat dijawab melalui konten terpisah yang saling terhubung dengan tautan internal yang natural.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Riset Search Intent PKL</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Kuasai pemetaan pertanyaan audiens, pembedaan intent pencarian, dan penyusunan outline SEO yang menjawab kebutuhan pembaca.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20program%20PKL." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/pkl-bisnis-digital-pemasaran-malang.webp" alt="Peserta PKL Bisnis Digital menyusun strategi konten" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Strategi Konten PKL • 17 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/pkl-bisnis-digital-dan-pemasaran-malang">
+                    PKL Jurusan Bisnis Digital dan Pemasaran Belajar Strategi Konten
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/gemilang-training-malang.webp" alt="Peserta magang berdiskusi di Gemilang Training Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Inkubasi Magang Industri • 17 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/gemilang-training-malang-inkubasi-magang-proyek-industri">
+                    Mengenal Gemilang Training Malang Tempat Inkubasi Magang Berbasis Proyek Industri
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

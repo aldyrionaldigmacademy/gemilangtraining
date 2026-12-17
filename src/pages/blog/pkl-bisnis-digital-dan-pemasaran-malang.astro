@@ -1,0 +1,486 @@
+---
+// src/pages/blog/pkl-bisnis-digital-dan-pemasaran-malang.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "PKL Bisnis Digital dan Pemasaran di Malang";
+const pageDesc = "Ikuti PKL Bisnis Digital dan Pemasaran di Malang bersama Gemilang Training, belajar strategi konten, dibimbing mentor, hasilkan portofolio. Daftar sekarang.";
+const publishDate = "2026-12-17";
+const publishIsoDate = "2026-12-17T09:00:00+07:00";
+const pageSlug = "/blog/pkl-bisnis-digital-dan-pemasaran-malang";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/pkl-bisnis-digital-pemasaran-malang.webp";
+const img2Path = "/assets/img/strategi-konten-digital-marketing.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "pkl bisnis digital dan pemasaran, strategi konten, digital marketing smk, pemasaran online, portofolio pemasaran, pkl malang";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "PKL Jurusan Bisnis Digital dan Pemasaran Belajar Strategi Konten yang Mendatangkan Peluang",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "Course",
+      "@id": `${pageUrl}#course`,
+      "name": "Program PKL Bisnis Digital dan Pemasaran Gemilang Training",
+      "description": pageDesc,
+      "provider": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id"
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": ["onsite", "online", "blended"],
+        "duration": "P3M",
+        "location": {
+          "@type": "Place",
+          "name": "Gemilang Training Malang",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru",
+            "addressLocality": "Kota Malang",
+            "addressRegion": "Jawa Timur",
+            "postalCode": "65141",
+            "addressCountry": "ID"
+          }
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah peserta PKL langsung mengerjakan proyek konten sejak minggu pertama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta mulai dikenalkan pada alur proyek sejak awal program melalui tugas latihan berskala kecil. Setelah memahami riset audiens dan standar penulisan, peserta masuk ke proyek konten yang lebih besar bersama tim lintas jurusan dengan pendampingan mentor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah peserta harus sudah mahir digital marketing sebelum mendaftar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta tidak harus mahir sebelum mendaftar. Program diawali dengan pemetaan kemampuan awal, lalu peserta dibimbing bertahap dari konsep dasar strategi konten sampai praktik publikasi dan evaluasi hasil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi program PKL di Gemilang Training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi program berlangsung selama 3 sampai 6 bulan menyesuaikan ketentuan sekolah atau kampus peserta. Selama periode tersebut peserta menyelesaikan beberapa putaran proyek konten dengan review mingguan bersama mentor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah program dapat diikuti secara WFH atau Hybrid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Program tersedia dalam skema WFH, Hybrid, dan Onsite di Mojolangu, Lowokwaru, Kota Malang. Skema dipilih berdasarkan kebutuhan peserta, ketentuan sekolah atau kampus, dan kesepakatan dengan pihak program."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara mendaftar program PKL Bisnis Digital dan Pemasaran?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pendaftaran dapat dimulai dengan konsultasi melalui WhatsApp resmi 0819-4343-1484. Calon peserta menyampaikan jurusan, asal sekolah atau kampus, rencana durasi, dan skema yang diinginkan agar diarahkan ke langkah berikutnya."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Peserta PKL Bisnis Digital menyusun strategi konten"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta PKL Bisnis Digital menyusun strategi konten" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Strategi Konten PKL" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Strategi Konten PKL</span>
+            <time datetime={publishIsoDate}>17 Desember 2026 • 09:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            PKL Jurusan Bisnis Digital dan Pemasaran Belajar Strategi Konten yang Mendatangkan Peluang
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            PKL Bisnis Digital dan Pemasaran di Gemilang Training Malang melatih peserta menyusun strategi konten nyata, dibimbing mentor, dan menghasilkan portofolio pemasaran yang terukur.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Peserta PKL Bisnis Digital menyusun strategi konten" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta PKL Bisnis Digital menyusun strategi konten pemasaran terarah bersama mentor di Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#pengertian-strategi-konten" class="hover:text-tc-accent transition-colors">1. Apa yang dimaksud strategi konten dalam digital marketing bagi peserta PKL?</a></li>
+              <li><a href="#mengapa-proyek-nyata" class="hover:text-tc-accent transition-colors">2. Mengapa peserta PKL perlu belajar strategi konten melalui proyek nyata?</a></li>
+              <li><a href="#alur-praktik-konten" class="hover:text-tc-accent transition-colors">3. Alur praktik strategi konten dijalankan dari riset sampai evaluasi</a></li>
+              <li><a href="#peran-tim-pemasaran" class="hover:text-tc-accent transition-colors">4. Peran peserta dalam tim pemasaran digital dan simulasi Agile</a></li>
+              <li><a href="#kesalahan-umum" class="hover:text-tc-accent transition-colors">5. Kesalahan umum pada proyek konten pertama dan hasil portofolio</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ PKL Bisnis Digital &amp; Pemasaran</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Praktik Bisnis Digital &amp; Pemasaran</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Peserta PKL Bisnis Digital dan Pemasaran belajar strategi konten dari riset kebutuhan audiens sampai evaluasi hasil publikasi.</li>
+              <li>Setiap proyek dijalankan dengan simulasi kerja Agile lintas jurusan, pembagian peran jelas, dan review mingguan bersama mentor.</li>
+              <li>Hasil praktik peserta menjadi portofolio pemasaran yang siap ditunjukkan kepada sekolah, kampus, dan calon pemberi kerja.</li>
+              <li>Program berlangsung di Mojolangu, Lowokwaru, Kota Malang dengan skema WFH, Hybrid, dan Onsite selama 3 sampai 6 bulan.</li>
+            </ul>
+          </div>
+
+          <section id="pengertian-strategi-konten" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa yang Dimaksud Strategi Konten dalam Digital Marketing bagi Peserta PKL?</h2>
+            <p>
+              Strategi konten dalam digital marketing adalah rencana terarah untuk menentukan pesan, format, kanal, dan jadwal publikasi agar konten menjawab kebutuhan audiens secara konsisten. Strategi konten bukan sekadar rajin mengunggah materi promosi setiap hari. Peserta PKL Bisnis Digital dan Pemasaran belajar bahwa setiap konten harus memiliki tujuan yang jelas—memperkenalkan program, menjawab pertanyaan calon peserta, atau mengarahkan pembaca menuju halaman pendaftaran.
+            </p>
+            <p>
+              Di Gemilang Training, peserta memetakan siapa pembaca yang dituju, masalah apa yang dihadapi pembaca, dan informasi paling dibutuhkan sebelum mengambil keputusan (simak panduannya di <a href="/blog/kebutuhan-pencari-informasi-artikel-promosi-digital" class="text-tc-accent hover:underline">cara memahami kebutuhan pencari informasi</a>). DataReportal dalam laporan Digital 2025 mencatat pengguna internet Indonesia mencapai 212 juta orang pada awal tahun 2025 (setara 74,6 persen populasi), sehingga konten yang direncanakan strategis memiliki peluang lebih baik untuk ditemukan dan dipercaya.
+            </p>
+          </section>
+
+          <section id="mengapa-proyek-nyata" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Peserta PKL Perlu Belajar Strategi Konten melalui Proyek Nyata?</h2>
+            <p>
+              Peserta PKL perlu belajar strategi konten melalui proyek nyata karena praktik langsung membentuk kemampuan riset, penulisan, analisis, dan tanggung jawab terhadap hasil publikasi. Setiap konten memiliki cerita proses mulai dari riset kata kunci, penyusunan kerangka, penulisan draf, revisi mentor mingguan, sampai publikasi. Sejalan dengan Panduan PKL Direktorat Jenderal Pendidikan Vokasi 2024, praktik di dunia kerja menjembatani kompetensi sekolah dengan kebutuhan industri secara terukur.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Tim peserta PKL merencanakan konten pemasaran digital" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Tim peserta PKL merencanakan strategi konten pemasaran digital dari riset hingga publikasi.
+            </figcaption>
+          </figure>
+
+          <section id="alur-praktik-konten" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Alur Praktik Strategi Konten Dijalankan dari Riset sampai Evaluasi?</h2>
+            <p>
+              Alur praktik strategi konten dijalankan melalui enam tahap yang saling berkesinambungan:
+            </p>
+            <ol class="list-decimal pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Riset audiens dan kebutuhan informasi:</strong> Mempelajari pertanyaan yang sering diajukan calon peserta program lalu mengelompokkannya sesuai tingkat kebutuhan.</li>
+              <li><strong class="text-white">Pemetaan kata kunci:</strong> Menentukan kata kunci utama dan pendukung agar tidak terjadi perebutan kata kunci antarhalaman.</li>
+              <li><strong class="text-white">Penyusunan kerangka tulisan:</strong> Merancang judul, urutan subjudul, poin penting, dan ajakan di akhir konten.</li>
+              <li><strong class="text-white">Penulisan konten:</strong> Menulis draf dengan bahasa hangat yang mudah dipahami pelajar SMK maupun mahasiswa serta menyisipkan tautan internal secara natural.</li>
+              <li><strong class="text-white">Review mingguan bersama mentor:</strong> Memeriksa akurasi informasi, kejelasan struktur, dan kesesuaian pesan sebelum revisi terarah.</li>
+              <li><strong class="text-white">Evaluasi hasil setelah publikasi:</strong> Membaca respons pembaca dan mencatat perbaikan untuk konten berikutnya.</li>
+            </ol>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/blog/kebutuhan-pencari-informasi-artikel-promosi-digital" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">BACA JUGA RISET KONTEN</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Memahami Kebutuhan Pencari Informasi Sebelum Menulis Artikel Promosi Digital &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="peran-tim-pemasaran" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Peran Apa Saja yang Dijalankan Peserta dalam Tim Pemasaran Digital?</h2>
+            <p>
+              Peran peserta meliputi periset kata kunci, penulis konten, penyusun halaman penawaran, pengelola media sosial, dan analis hasil publikasi secara bergiliran. Rotasi peran dilakukan pada proyek berikutnya agar setiap peserta memahami keseluruhan alur pemasaran dan mampu berkolaborasi lintas peran secara profesional.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Simulasi Agile dan Review Mingguan Membantu Peserta Berkembang?</h3>
+            <p>
+              Proyek besar dipecah menjadi target mingguan dengan pemilik tugas dan tenggat jelas. Awal pekan menyepakati target, tengah pekan melaporkan kemajuan serta kendala, dan akhir pekan dievaluasi bersama mentor—melatih manajemen waktu, skala prioritas, dan keberanian memperbaiki draf tanpa takut salah.
+            </p>
+          </section>
+
+          <section id="kesalahan-umum" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Kesalahan Umum Apa yang Sering Dilakukan Peserta pada Proyek Konten Pertamanya?</h2>
+            <p>
+              Kesalahan umum meliputi langsung menulis tanpa riset audiens sehingga tulisan terasa seperti brosur satu arah, melebihkan klaim dengan angka yang belum terverifikasi, serta lupa menyertakan ajakan bertindak yang jelas menuju halaman pendaftaran seperti <a href="/alur-pendaftaran?jalur=smk" class="text-tc-accent hover:underline">alur pendaftaran PKL SMK</a> atau WhatsApp resmi.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Portofolio Apa yang Dihasilkan Peserta setelah Menyelesaikan Program?</h3>
+            <p>
+              Portofolio peserta berisi rencana strategi konten, tulisan promosi terpublikasi, halaman penawaran, materi media sosial, dan catatan evaluasi hasil—dilengkapi penjelasan tujuan, peran pribadi, serta pencapaian untuk memudahkan guru, dosen, dan perekrut menilai kesiapan kerja peserta.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan</p>
+              <p class="text-tc-muted text-xs italic">
+                Strategi konten yang mendatangkan peluang lahir dari riset kebutuhan audiens, penulisan akurat, struktur jelas, dan evaluasi jujur. Pelajari jalur praktiknya di <a href="/program/pkl-smk" class="text-tc-accent hover:underline">Program PKL Siswa SMK</a> atau konsultasi melalui WhatsApp +62 819-4343-1484.
+              </p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan PKL Bisnis Digital dan Pemasaran di Gemilang Training Malang, ditinjau oleh Mentor Program Bisnis Digital dan Pemasaran.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Siap Praktik Strategi Konten &amp; Pemasaran Digital di Malang?</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Sampaikan jurusan, sekolah atau kampus asal, serta rencana durasi PKL melalui WhatsApp resmi Gemilang Training.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20program%20PKL%20Bisnis%20Digital%20dan%20Pemasaran." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Konsultasi PKL via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ PKL Bisnis Digital &amp; Pemasaran</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta PKL langsung mengerjakan proyek konten sejak minggu pertama?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta mulai dikenalkan pada alur proyek sejak awal program melalui tugas latihan berskala kecil. Setelah memahami riset audiens dan standar penulisan, peserta masuk ke proyek konten yang lebih besar bersama tim lintas jurusan dengan pendampingan mentor.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta harus sudah mahir digital marketing sebelum mendaftar?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta tidak harus mahir sebelum mendaftar. Program diawali dengan pemetaan kemampuan awal, lalu peserta dibimbing bertahap dari konsep dasar strategi konten sampai praktik publikasi dan evaluasi hasil.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi program PKL di Gemilang Training?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi program berlangsung selama 3 sampai 6 bulan menyesuaikan ketentuan sekolah atau kampus peserta. Selama periode tersebut peserta menyelesaikan beberapa putaran proyek konten dengan review mingguan bersama mentor.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah program dapat diikuti secara WFH atau Hybrid?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Program tersedia dalam skema WFH, Hybrid, dan Onsite di Mojolangu, Lowokwaru, Kota Malang. Skema dipilih berdasarkan kebutuhan peserta, ketentuan sekolah atau kampus, dan kesepakatan dengan pihak program.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana cara mendaftar program PKL Bisnis Digital dan Pemasaran?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Pendaftaran dapat dimulai dengan konsultasi melalui WhatsApp resmi 0819-4343-1484. Calon peserta menyampaikan jurusan, asal sekolah atau kampus, rencana durasi, dan skema yang diinginkan agar diarahkan ke langkah berikutnya.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">PKL Bisnis Digital &amp; Pemasaran</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Belajar strategi konten, riset search intent, penulisan promosi akurat, dan review mingguan bersama mentor praktisi.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20konsultasi%20PKL%20Bisnis%20Digital." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/riset-kebutuhan-pencari-informasi.webp" alt="Peserta PKL meriset kebutuhan pencari informasi digital" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Riset Intent &amp; Konten • 17 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/kebutuhan-pencari-informasi-artikel-promosi-digital">
+                    Memahami Kebutuhan Pencari Informasi Sebelum Menulis Artikel Promosi Digital
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/gemilang-training-malang.webp" alt="Peserta magang berdiskusi di Gemilang Training Malang" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Inkubasi Magang Industri • 17 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/gemilang-training-malang-inkubasi-magang-proyek-industri">
+                    Mengenal Gemilang Training Malang Tempat Inkubasi Magang Berbasis Proyek Industri
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>

@@ -1,0 +1,486 @@
+---
+// src/pages/blog/gemilang-training-malang-inkubasi-magang-proyek-industri.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+
+const pageTitle = "Gemilang Training Malang Inkubasi Magang Proyek Industri";
+const pageDesc = "Kenali Gemilang Training Malang, tempat inkubasi magang berbasis proyek industri dengan mentor praktisi, simulasi Agile, dan portofolio. Konsultasi sekarang.";
+const publishDate = "2026-12-17";
+const publishIsoDate = "2026-12-17T13:00:00+07:00";
+const pageSlug = "/blog/gemilang-training-malang-inkubasi-magang-proyek-industri";
+const pageUrl = `https://infomagangmalang.web.id${pageSlug}`;
+const img1Path = "/assets/img/gemilang-training-malang.webp";
+const img2Path = "/assets/img/inkubasi-magang-berbasis-proyek.webp";
+const ogImageUrl = `https://infomagangmalang.web.id${encodeURI(img1Path)}`;
+const secondImageUrl = `https://infomagangmalang.web.id${encodeURI(img2Path)}`;
+const authorName = "Tim Redaksi Gemilang Training";
+const keywordsList = "gemilang training malang, inkubasi magang, proyek industri, simulasi Agile, mentor praktisi, portofolio peserta, pkl malang";
+
+const schemaArticle = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${pageUrl}#article`,
+      "isPartOf": {
+        "@id": pageUrl
+      },
+      "headline": "Mengenal Gemilang Training Malang Tempat Inkubasi Magang Berbasis Proyek Industri",
+      "description": pageDesc,
+      "keywords": keywordsList,
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": pageUrl
+      },
+      "datePublished": publishIsoDate,
+      "dateModified": publishIsoDate,
+      "author": {
+        "@type": "Organization",
+        "name": authorName,
+        "url": "https://infomagangmalang.web.id/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infomagangmalang.web.id/assets/img/beranda1.webp"
+        }
+      },
+      "image": [
+        ogImageUrl,
+        secondImageUrl
+      ]
+    },
+    {
+      "@type": "Course",
+      "@id": `${pageUrl}#course`,
+      "name": "Inkubasi Magang & PKL Berbasis Proyek Industri Gemilang Training Malang",
+      "description": pageDesc,
+      "provider": {
+        "@type": "EducationalOrganization",
+        "name": "Gemilang Training",
+        "url": "https://infomagangmalang.web.id"
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": ["onsite", "online", "blended"],
+        "duration": "P3M",
+        "location": {
+          "@type": "Place",
+          "name": "Gemilang Training Malang",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Simpang Candi Panggung No.37, Mojolangu, Kec. Lowokwaru",
+            "addressLocality": "Kota Malang",
+            "addressRegion": "Jawa Timur",
+            "postalCode": "65141",
+            "addressCountry": "ID"
+          }
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah peserta harus sudah mahir sebelum mengikuti program di Gemilang Training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta tidak harus mahir sebelum mengikuti program karena kemampuan awal akan dipetakan terlebih dahulu oleh mentor. Peserta kemudian dibimbing bertahap melalui tugas berskala kecil, proyek tim lintas jurusan, dan review mingguan sampai mampu mengerjakan tanggung jawab yang lebih besar secara mandiri dan percaya diri."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa lama durasi program PKL dan magang di Gemilang Training Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durasi program berlangsung selama 3 sampai 6 bulan menyesuaikan ketentuan sekolah atau kampus peserta. Dalam rentang waktu tersebut peserta menyelesaikan beberapa putaran proyek nyata, mengikuti review mingguan bersama mentor, melakukan revisi terarah, dan menyusun portofolio akhir yang menunjukkan perkembangan kemampuan selama masa program berlangsung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah program dapat diikuti dengan skema WFH atau Hybrid dari luar Malang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Program tersedia dalam skema WFH, Hybrid, dan Onsite di Mojolangu, Lowokwaru, Kota Malang. Skema dipilih berdasarkan kebutuhan peserta, ketentuan sekolah atau kampus, dan kesepakatan dengan pihak program. Standar target mingguan dan review mentor tetap sama pada setiap skema agar kualitas belajar peserta terjaga."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara peserta dinilai selama mengikuti program inkubasi magang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Peserta dinilai melalui review mingguan terhadap hasil proyek, ketepatan waktu penyelesaian tugas, kualitas revisi, dan sikap kolaborasi dalam tim lintas jurusan. Mentor memberikan masukan spesifik pada setiap review sehingga peserta memahami bagian yang sudah baik dan bagian yang masih perlu ditingkatkan pada pekan berikutnya."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara mendaftar atau mengajukan kerja sama program dengan Gemilang Training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pendaftaran dan pengajuan kerja sama dapat dimulai dengan konsultasi melalui WhatsApp resmi 0819-4343-1484. Calon peserta menyampaikan jurusan, asal sekolah atau kampus, rencana durasi, dan skema yang diinginkan. Pihak sekolah atau kampus dapat menyampaikan kebutuhan program agar diarahkan ke langkah berikutnya yang sesuai."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDesc} 
+  keywords={keywordsList}
+  image={encodeURI(img1Path)}
+  imageAlt="Peserta magang berdiskusi di Gemilang Training Malang"
+  type="article"
+  isHome={false}
+>
+  <Navbar slot="header" />
+
+  <head slot="head">
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Peserta magang berdiskusi di Gemilang Training Malang" />
+    <meta property="og:type" content="article" />
+    <meta property="article:published_time" content={publishIsoDate} />
+    <meta property="article:modified_time" content={publishIsoDate} />
+    <meta property="article:section" content="Inkubasi Magang Industri" />
+    <script type="application/ld+json" set:html={JSON.stringify(schemaArticle)} />
+  </head>
+
+  <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      
+      <!-- KONTEN UTAMA (KIRI) -->
+      <article class="lg:col-span-8 bg-tc-card p-6 md:p-10 rounded-3xl border border-tc-border space-y-8 shadow-xl">
+        
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-tc-muted">
+            <span class="bg-tc-accent text-slate-950 font-bold px-3 py-1 rounded-full uppercase">Inkubasi Magang Industri</span>
+            <time datetime={publishIsoDate}>17 Desember 2026 • 13:00 WIB</time>
+            <span>•</span>
+            <span>Oleh {authorName}</span>
+          </div>
+          <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+            Mengenal Gemilang Training Malang Tempat Inkubasi Magang Berbasis Proyek Industri
+          </h1>
+          <p class="text-tc-muted text-sm md:text-base leading-relaxed">
+            Gemilang Training Malang adalah tempat inkubasi magang berbasis proyek industri yang membimbing siswa dan mahasiswa melalui praktik nyata, mentor praktisi, dan portofolio terukur.
+          </p>
+        </header>
+
+        <!-- Gambar 1 -->
+        <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+          <img 
+            src={img1Path} 
+            alt="Peserta magang berdiskusi di Gemilang Training Malang" 
+            class="w-full h-auto max-h-[420px] object-cover"
+            loading="eager"
+          />
+          <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+            Peserta magang dan PKL berdiskusi mengenai target mingguan proyek di Gemilang Training Malang.
+          </figcaption>
+        </figure>
+
+        <!-- TOC -->
+        <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-3">
+          <button type="button" id="toc-toggle" class="w-full flex justify-between items-center text-tc-accent font-bold text-sm cursor-pointer">
+            <span>Daftar Isi Panduan</span>
+            <span id="toc-icon" class="text-xs font-bold" style="color: #eab308; font-variant-emoji: text;">▼</span>
+          </button>
+          <div id="toc-content" class="text-xs text-tc-muted space-y-2 pt-2 border-t border-tc-border/60">
+            <ul class="space-y-1.5 list-disc list-inside">
+              <li><a href="#inkubasi-proyek-industri" class="hover:text-tc-accent transition-colors">1. Inkubasi magang berbasis proyek industri di Gemilang Training</a></li>
+              <li><a href="#metode-proyek-nyata" class="hover:text-tc-accent transition-colors">2. Mengapa metode proyek nyata dipilih sebagai cara belajar utama?</a></li>
+              <li><a href="#alur-inkubasi" class="hover:text-tc-accent transition-colors">3. Alur inkubasi peserta dari awal sampai akhir program</a></li>
+              <li><a href="#peserta-dan-skema" class="hover:text-tc-accent transition-colors">4. Siapa yang bisa ikut serta skema WFH, Hybrid, dan Onsite</a></li>
+              <li><a href="#mentor-ekosistem" class="hover:text-tc-accent transition-colors">5. Peran mentor praktisi, ekosistem pengelolaan, dan portofolio</a></li>
+              <li><a href="#faq-section" class="hover:text-tc-accent transition-colors">6. FAQ Gemilang Training Malang</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-8 text-tc-muted text-sm md:text-base leading-relaxed">
+          <div class="bg-tc-bg p-5 rounded-2xl border border-tc-border space-y-2">
+            <h2 class="text-base md:text-lg font-bold text-white">Ringkasan Profil Inkubasi Magang</h2>
+            <ul class="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+              <li>Peserta belajar melalui proyek industri nyata, bukan hanya teori kelas, dengan target mingguan yang jelas dan terukur.</li>
+              <li>Simulasi kerja Agile lintas jurusan melatih kolaborasi, komunikasi, dan tanggung jawab peserta terhadap hasil kerja tim.</li>
+              <li>Review mingguan bersama mentor praktisi membantu peserta memperbaiki kualitas karya secara bertahap dan terarah.</li>
+              <li>Program di Mojolangu, Lowokwaru, Kota Malang tersedia dalam skema WFH, Hybrid, dan Onsite selama 3 sampai 6 bulan.</li>
+            </ul>
+          </div>
+
+          <section id="inkubasi-proyek-industri" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Apa yang Dimaksud Inkubasi Magang Berbasis Proyek Industri di Gemilang Training?</h2>
+            <p>
+              Inkubasi magang berbasis proyek industri adalah metode pendampingan peserta melalui pengerjaan proyek nyata secara bertahap, terstruktur, dan dievaluasi mentor sampai menghasilkan portofolio. Kemampuan awal peserta dipetakan lebih dahulu sebelum memegang tanggung jawab yang lebih besar.
+            </p>
+            <p>
+              DataReportal dalam laporan Digital 2025 mencatat pengguna internet Indonesia mencapai 212 juta orang (74,6 persen populasi) dan 143 juta identitas pengguna media sosial pada Januari 2025. Karena itu, lulusan membutuhkan bukti kemampuan nyata berupa portofolio proyek yang dikerjakan sungguhan dan siap ditunjukkan kepada sekolah, kampus, maupun perekrut.
+            </p>
+          </section>
+
+          <section id="metode-proyek-nyata" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Mengapa Metode Proyek Nyata Dipilih sebagai Cara Belajar Utama Peserta?</h2>
+            <p>
+              Metode proyek nyata dipilih karena peserta menghadapi persoalan, tenggat, dan standar kualitas sesungguhnya sehingga kemampuan teknis dan sikap kerja terbentuk bersamaan. Sejalan dengan Panduan PKL Direktorat Jenderal Pendidikan Vokasi 2024, pembelajaran berbasis praktik di dunia kerja membangun kepercayaan diri dan kesiapan kerja lulusan.
+            </p>
+          </section>
+
+          <!-- Gambar 2 -->
+          <figure class="rounded-2xl overflow-hidden border border-tc-border bg-tc-bg">
+            <img 
+              src={img2Path} 
+              alt="Tim peserta mengerjakan proyek industri bersama mentor" 
+              class="w-full h-auto max-h-[380px] object-cover"
+              loading="lazy"
+            />
+            <figcaption class="text-center text-tc-muted text-xs p-2.5 bg-tc-bg/80 border-t border-tc-border">
+              Tim peserta mengerjakan proyek industri lintas jurusan bersama mentor praktisi.
+            </figcaption>
+          </figure>
+
+          <section id="alur-inkubasi" class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Bagaimana Alur Inkubasi Peserta Dijalankan dari Awal sampai Akhir Program?</h2>
+            <ol class="list-decimal pl-5 space-y-2 text-xs md:text-sm">
+              <li><strong class="text-white">Pemetaan kemampuan awal dan pengenalan program:</strong> Menentukan peran awal yang menantang namun tetap realistis sesuai jurusan dan pengalaman peserta.</li>
+              <li><strong class="text-white">Pengerjaan proyek dalam simulasi Agile lintas jurusan:</strong> Proyek dipecah menjadi target mingguan dengan kolaborasi riset, desain, penulisan, pengembangan, dan evaluasi.</li>
+              <li><strong class="text-white">Review mingguan dan perbaikan berkelanjutan:</strong> Siklus kerjakan, tinjau, dan perbaiki berdasarkan masukan spesifik mentor tiap pekan.</li>
+              <li><strong class="text-white">Penyusunan portofolio dan refleksi akhir:</strong> Mengkurasi karya terbaik lengkap dengan peran dan proses pengerjaan.</li>
+            </ol>
+          </section>
+
+          <!-- BACA JUGA BOX SISIPAN -->
+          <div class="my-6">
+            <a 
+              href="/portofolio" 
+              class="block bg-tc-bg hover:bg-tc-card border-l-4 border-tc-accent p-5 rounded-2xl border border-tc-border transition-all shadow-lg group"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-bold text-tc-accent uppercase tracking-wider block mb-1">LIHAT KARYA &amp; KOLABORASI</span>
+                  <h4 class="text-white font-bold text-sm md:text-base group-hover:text-tc-accent transition-colors">
+                    Portofolio Aktivitas &amp; Studi Kasus Proyek Industri Gemilang Training &rarr;
+                  </h4>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <section id="peserta-dan-skema" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Siapa Saja yang Dapat Mengikuti Program PKL dan Magang di Gemilang Training?</h2>
+            <p>
+              Program PKL dan magang terbuka bagi siswa SMK maupun mahasiswa sesuai jurusan masing-masing dengan durasi 3 sampai 6 bulan mengikuti kalender sekolah atau kampus. Ragam jurusan justru memperkuat proyek tim karena mencerminkan kerja sama lintas keahlian di industri.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Skema WFH, Hybrid, dan Onsite Dijalankan Selama Masa Program?</h3>
+            <p>
+              Lokasi program berada di Mojolangu, Lowokwaru, Kota Malang untuk peserta Onsite, sedangkan Hybrid menggabungkan kehadiran tatap muka dan tugas mandiri, dan WFH menjalankan seluruh koordinasi secara daring. Ketiga skema memiliki target mingguan, pelaporan kemajuan tertulis, serta jadwal review mentor yang sama.
+            </p>
+          </section>
+
+          <section id="mentor-ekosistem" class="space-y-4">
+            <h2 class="text-xl md:text-2xl font-bold text-white">Peran Apa yang Dijalankan Mentor Praktisi dalam Proses Inkubasi Peserta?</h2>
+            <p>
+              Mentor praktisi berperan membimbing alur proyek, memberi masukan teknis, menjelaskan alasan di balik standar kerja, serta menilai hasil kerja peserta dalam review mingguan secara spesifik. Ulasan lebih lanjut mengenai ritme review mingguan mentor dapat dibaca di artikel <a href="/blog/magang-wfh-dari-luar-kota-malang-review-mingguan-mentor" class="text-tc-accent hover:underline">review mingguan mentor praktisi</a>.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Bagaimana Ekosistem Pengelolaan Program Mendukung Pengalaman Belajar Peserta?</h3>
+            <p>
+              Ekosistem pengelolaan yang tertib memisahkan peran pengelola administrasi penerimaan, mentor pembimbing, dan tim pendukung agar komunikasi dengan sekolah atau kampus berjalan lancar. Gemilang Training bersama ekosistem digitalnya (termasuk dukungan kolaborasi bersama PixxelPro Digital di Malang) menjaga alur pendaftaran, pendampingan, dan evaluasi tetap terstruktur, seperti dipaparkan pada halaman <a href="/tentang" class="text-tc-accent hover:underline">Tentang Gemilang Training</a>.
+            </p>
+
+            <h3 class="text-lg font-bold text-white">Portofolio Apa yang Dihasilkan Peserta setelah Menyelesaikan Program Inkubasi?</h3>
+            <p>
+              Portofolio peserta memuat karya proyek nyata, dokumentasi proses kerja, catatan revisi mentor dari draf awal sampai versi akhir, serta ringkasan peran pribadi yang membuktikan kesiapan kerja peserta.
+            </p>
+
+            <blockquote class="bg-tc-bg p-4 rounded-xl border-l-4 border-tc-accent space-y-1">
+              <p class="text-white font-semibold text-sm">Kesimpulan</p>
+              <p class="text-tc-muted text-xs italic">
+                Gemilang Training Malang menghadirkan inkubasi magang dengan proyek industri nyata sebagai pusat pembelajaran. Konsultasikan rencana PKL, magang, atau kerja sama sekolah/kampus melalui <a href="/program" class="text-tc-accent hover:underline">Daftar Program</a> atau WhatsApp +62 819-4343-1484.
+              </p>
+            </blockquote>
+          </section>
+        </div>
+
+        <!-- KOTAK AUTHOR (PENULIS) -->
+        <div class="my-8 p-6 bg-tc-bg border border-tc-border rounded-2xl flex flex-col sm:flex-row items-center gap-5">
+          <div class="w-16 h-16 rounded-full bg-tc-accent/20 border border-tc-accent flex items-center justify-center text-tc-accent font-bold text-xl shrink-0">
+            TR
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <h4 class="text-white font-bold text-base">{authorName}</h4>
+              <span class="bg-tc-accent/20 text-tc-accent text-[10px] font-semibold px-2 py-0.5 rounded-full border border-tc-accent/40">Editorial Team</span>
+            </div>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Tim penyusun panduan resmi metode inkubasi magang dan PKL berbasis proyek industri di Gemilang Training Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA PROMO WHATSAPP -->
+        <div class="bg-gradient-to-r from-tc-bg to-tc-card border border-tc-accent/50 rounded-3xl p-6 md:p-8 text-center space-y-4 shadow-2xl">
+          <h3 class="text-xl font-bold text-white">Konsultasi PKL, Magang Mahasiswa, atau Kerja Sama Sekolah/Kampus</h3>
+          <p class="text-tc-muted text-xs md:text-sm max-w-lg mx-auto">
+            Hubungi admin Gemilang Training via WhatsApp resmi untuk menanyakan ketersediaan kuota, jadwal penerjunan, dan skema program.
+          </p>
+          <a 
+            href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20program%20inkubasi%20Magang%20%26%20PKL." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="inline-flex items-center gap-2 bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold px-6 py-3 rounded-xl transition-all shadow-lg text-xs md:text-sm"
+          >
+            <span>Hubungi Admin via WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- FAQ ACCORDION SECTION -->
+        <section id="faq-section" class="border-t border-tc-border pt-8 space-y-4">
+          <h3 class="text-xl font-bold text-white">FAQ Gemilang Training Malang</h3>
+          <div class="space-y-3">
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah peserta harus sudah mahir sebelum mengikuti program di Gemilang Training?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta tidak harus mahir sebelum mengikuti program karena kemampuan awal akan dipetakan terlebih dahulu oleh mentor. Peserta kemudian dibimbing bertahap melalui tugas berskala kecil, proyek tim lintas jurusan, dan review mingguan sampai mampu mengerjakan tanggung jawab yang lebih besar secara mandiri dan percaya diri.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Berapa lama durasi program PKL dan magang di Gemilang Training Malang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Durasi program berlangsung selama 3 sampai 6 bulan menyesuaikan ketentuan sekolah atau kampus peserta. Dalam rentang waktu tersebut peserta menyelesaikan beberapa putaran proyek nyata, mengikuti review mingguan bersama mentor, melakukan revisi terarah, dan menyusun portofolio akhir.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Apakah program dapat diikuti dengan skema WFH atau Hybrid dari luar Malang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Program tersedia dalam skema WFH, Hybrid, dan Onsite di Mojolangu, Lowokwaru, Kota Malang. Skema dipilih berdasarkan kebutuhan peserta, ketentuan sekolah atau kampus, dan kesepakatan dengan pihak program, dengan standar target mingguan dan review mentor yang sama.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana cara peserta dinilai selama mengikuti program inkubasi magang?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Peserta dinilai melalui review mingguan terhadap hasil proyek, ketepatan waktu penyelesaian tugas, kualitas revisi, dan sikap kolaborasi dalam tim lintas jurusan. Mentor memberikan masukan spesifik pada setiap review sehingga peserta tahu bagian yang perlu ditingkatkan.
+              </p>
+            </details>
+
+            <details class="bg-tc-bg p-4 rounded-xl border border-tc-border group cursor-pointer">
+              <summary class="text-xs md:text-sm font-semibold text-white flex justify-between items-center list-none select-none">
+                <span>Bagaimana cara mendaftar atau mengajukan kerja sama program dengan Gemilang Training?</span>
+                <span class="text-tc-accent text-xs group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="text-tc-muted text-xs mt-2 border-t border-tc-border/40 pt-2 leading-relaxed">
+                Pendaftaran dan pengajuan kerja sama dapat dimulai dengan konsultasi melalui WhatsApp resmi 0819-4343-1484. Calon peserta menyampaikan jurusan, asal sekolah atau kampus, rencana durasi, dan skema yang diinginkan.
+              </p>
+            </details>
+          </div>
+        </section>
+
+      </article>
+
+      <!-- SIDEBAR (KANAN) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Box Fast Contact -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base">Inkubasi Magang &amp; PKL</h4>
+            <p class="text-tc-muted text-xs leading-relaxed">
+              Belajar melalui proyek industri nyata, simulasi Agile lintas jurusan, dan bimbingan mentor praktisi di Kota Malang.
+            </p>
+            <a 
+              href="https://wa.me/6281943431484?text=Halo%20Admin%20Gemilang%20Training%2C%20saya%20ingin%20tanya%20program%20Magang%20%26%20PKL." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block text-center bg-tc-accent hover:bg-tc-accentHover text-slate-950 font-bold py-2.5 rounded-xl text-xs transition-all"
+            >
+              Chat WA: +62 819-4343-1484
+            </a>
+          </div>
+
+          <!-- Card Artikel Rekomendasi -->
+          <div class="bg-tc-card p-6 rounded-3xl border border-tc-border space-y-4 shadow-xl">
+            <h4 class="text-white font-bold text-base border-b border-tc-border pb-3">Artikel Rekomendasi</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-2 group">
+                <img src="/assets/img/pkl-bisnis-digital-pemasaran-malang.webp" alt="Peserta PKL Bisnis Digital menyusun strategi konten" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Strategi Konten PKL • 17 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/pkl-bisnis-digital-dan-pemasaran-malang">
+                    PKL Jurusan Bisnis Digital dan Pemasaran Belajar Strategi Konten
+                  </a>
+                </h5>
+              </div>
+
+              <div class="space-y-2 group">
+                <img src="/assets/img/riset-kebutuhan-pencari-informasi.webp" alt="Peserta PKL meriset kebutuhan pencari informasi digital" class="w-full h-28 object-cover rounded-xl border border-tc-border" />
+                <span class="text-[10px] font-mono text-tc-accent uppercase">Riset Intent &amp; Konten • 17 Des 2026</span>
+                <h5 class="text-xs font-bold text-white group-hover:text-tc-accent transition-colors leading-snug">
+                  <a href="/blog/kebutuhan-pencari-informasi-artikel-promosi-digital">
+                    Memahami Kebutuhan Pencari Informasi Sebelum Menulis Artikel Promosi Digital
+                  </a>
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  const tocToggle = document.getElementById('toc-toggle');
+  const tocContent = document.getElementById('toc-content');
+  const tocIcon = document.getElementById('toc-icon');
+
+  if (tocToggle && tocContent) {
+    tocToggle.addEventListener('click', () => {
+      if (tocContent.style.display === 'none') {
+        tocContent.style.display = 'block';
+        if (tocIcon) {
+          tocIcon.textContent = '▼';
+          tocIcon.style.color = '#eab308';
+        }
+      } else {
+        tocContent.style.display = 'none';
+        if (tocIcon) {
+          tocIcon.textContent = '▸';
+          tocIcon.style.color = '#eab308';
+        }
+      }
+    });
+  }
+</script>
